@@ -1,0 +1,64 @@
+- generic [ref=e2]:
+  - link "본문 바로가기" [ref=e3] [cursor=pointer]:
+    - /url: "#content"
+  - main [ref=e5]:
+    - banner [ref=e6]:
+      - link [ref=e9] [cursor=pointer]:
+        - /url: https://www.naver.com
+        - heading "네이버" [level=1] [ref=e10]
+    - generic [ref=e12]:
+      - generic [ref=e13]:
+        - list [ref=e14]:
+          - listitem [ref=e15]:
+            - generic [ref=e16]:
+              - generic: 아이디 또는 전화번호
+              - textbox "아이디 또는 전화번호" [active] [ref=e18]:
+                - /placeholder: ""
+          - listitem [ref=e20]:
+            - generic [ref=e21]:
+              - generic: 비밀번호
+              - textbox "비밀번호" [ref=e23]
+        - generic [ref=e26]:
+          - generic [ref=e27]:
+            - checkbox "로그인 상태 유지" [ref=e28] [cursor=pointer]
+            - generic [ref=e29] [cursor=pointer]: 로그인 상태 유지
+          - generic [ref=e30]:
+            - generic [ref=e31]: IP 보안
+            - generic [ref=e32]:
+              - switch "IP 보안" [checked]
+              - generic [ref=e33] [cursor=pointer]: "ON"
+        - list [ref=e36]:
+          - listitem [ref=e37]:
+            - button "로그인" [ref=e38] [cursor=pointer]
+        - list [ref=e41]:
+          - listitem [ref=e42]:
+            - link "QR 코드 로그인" [ref=e43] [cursor=pointer]:
+              - /url: "#none"
+          - listitem [ref=e45]:
+            - link "일회용 번호 로그인" [ref=e46] [cursor=pointer]:
+              - /url: "#none"
+      - list [ref=e49]:
+        - listitem [ref=e50]:
+          - link "아이디 찾기" [ref=e51] [cursor=pointer]:
+            - /url: https://nid.naver.com/user2/api/route?m=routeIdInquiry&lang=ko_KR
+        - listitem [ref=e53]:
+          - link "비밀번호 찾기" [ref=e54] [cursor=pointer]:
+            - /url: https://nid.naver.com/user2/api/route?m=routePwInquiry&lang=ko_KR
+        - listitem [ref=e56]:
+          - link "회원가입" [ref=e57] [cursor=pointer]:
+            - /url: https://nid.naver.com/account/signup?lang=ko_KR&realname=N&rurl=https%3A%2F%2Fwww.naver.com
+      - iframe [ref=e62]:
+        - link [ref=f2e4] [cursor=pointer]:
+          - /url: https://tivan.naver.com/gc/101/xlyjjaQBonxbtDpom2ewzlJ2g61mDkFC53Dx77rYmvnpRelZjXhlIqwF2jv7umvmMJoc98gqQYndSalDUJ5RTXCzrc3ePyq4BAx46ict86m7lmaZ9Xzru5QCZw0yDhg-pdGc-gzoRcfrtW5iStn4sQGt9oUf0C-tJRKRaA5mD4qctzWRJQns3ACRalRJDYcMD8N842ei02Kyj6gSwc66k3iZkHReYLYYsLmHz5kT8LgLzAUPd8lPk0wmgSu01zvGQB2hOnSmTeNrrg9_pSR7AHpJht2P3HRUVOAvOeGZ-zPMOumr1xDkPxYHueGDTf4f_0xxsrBCtBtRYVQ9hfv4Tl8uRF9ZtuPeXM-c17f6oUfy1_7KGRzZcg3kCHCxp-Sq5QK-Xm7JUI2YsrOaIwWqFQsnc2nJfhELMeBe02mXExfae1w9uWLpmhaFUUva8fyNg5GfwQVU6d7NGu1nkVKn9HwbDVGuABGZUNIGWxV2BbVUxWvcHUxJIFaYMSSR4Yt8Ntg9IwqFc5g619lMmJVxBN6wLX-X_zcNuGcJFx5GS1EaeuokrDL9SN1Jkyg603XgrpWA8aRfpXbbdvEliVh-bMW7D9QrRczIQABqexVI0QtKiTPtLmYY62lKxrjXC407W6WZYxt0wlstHA61j-32psG-n6K4wsZXTLYmmlAFeY6LmwVJLm_N9ryGpAzY5PslZE_uU3wanUsUUXif6z07-yARphRC5JYg5KgkIsQYzzPmGIWJnbGS_HAQhg_NG2zgJLThwmrodfVH6dj9c0dym2gTBNrarCBf51L9JLgXB0WFiY-M_r-dLKVhqZkAnNyoiqHMCAI7O5lYsMr5zOmPWJD7gg28BXBE6gszqJ40ilwH8RofuivFO9IO7KE5xLvqmOfp7qj7MTaAGCyekoA7WxHSJF1UjY72Xq6HyFZ8BfazstD4PlgyzgoPxhxpHQb7jP7FaKc-eFHfHQJzNJqU_A/NE
+          - img "N 예약 맛집 예약할 때 ~2만원 할인 선착순 쿠폰 받으러 가기" [ref=f2e5]
+    - generic [ref=e63]:
+      - contentinfo [ref=e64]:
+        - listitem [ref=e65]:
+          - link "스마트봇 상담" [ref=e66] [cursor=pointer]:
+            - /url: https://nca.naver.com/chat/account/view
+        - listitem [ref=e67]:
+          - link "고객센터" [ref=e68] [cursor=pointer]:
+            - /url: https://help.naver.com/service/5640/category/bookmark?lang=ko
+        - listitem [ref=e69]:
+          - listbox "언어선택" [ref=e70] [cursor=pointer]: 한국어
+      - generic [ref=e71]: © NAVER Corp.

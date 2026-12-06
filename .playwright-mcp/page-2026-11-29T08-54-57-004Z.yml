@@ -1,0 +1,871 @@
+- generic [ref=e1]:
+  - generic:
+    - link "상단영역 바로가기" [ref=e2] [cursor=pointer]:
+      - /url: "#topAsideButton"
+    - link "서비스 메뉴 바로가기" [ref=e4] [cursor=pointer]:
+      - /url: "#shortcutArea"
+    - link "새소식 블록 바로가기" [ref=e6] [cursor=pointer]:
+      - /url: "#newsstand"
+    - link "쇼핑 블록 바로가기" [ref=e8] [cursor=pointer]:
+      - /url: "#shopping"
+    - link "관심사 블록 바로가기" [ref=e10] [cursor=pointer]:
+      - /url: "#feed"
+    - link "MY 영역 바로가기" [ref=e12] [cursor=pointer]:
+      - /url: "#account"
+    - link "위젯 보드 바로가기" [ref=e14] [cursor=pointer]:
+      - /url: "#widgetboard"
+    - link "보기 설정 바로가기" [ref=e16] [cursor=pointer]:
+      - /url: "#viewSetting"
+  - generic [ref=e18]:
+    - banner [ref=e19]:
+      - generic [ref=e20]:
+        - generic [ref=e24]:
+          - heading [level=1] [ref=e25]:
+            - link [ref=e26] [cursor=pointer]:
+              - /url: /
+              - img "NAVER" [ref=e27]
+            - link "NAVER" [ref=e28] [cursor=pointer]:
+              - /url: /
+          - search [ref=e33]:
+            - group "검색" [ref=e34]:
+              - combobox "검색어를 입력해 주세요." [active] [ref=e37]
+              - button "AI 검색" [ref=e38] [cursor=pointer]
+          - button "입력도구" [ref=e53] [cursor=pointer]
+        - navigation "주요 서비스" [ref=e55]:
+          - list [ref=e56]:
+            - listitem [ref=e57]:
+              - link "메일" [ref=e58] [cursor=pointer]:
+                - /url: https://mail.naver.com
+            - listitem [ref=e61]:
+              - link "카페" [ref=e62] [cursor=pointer]:
+                - /url: https://cafe.naver.com
+            - listitem [ref=e65]:
+              - link "블로그" [ref=e66] [cursor=pointer]:
+                - /url: https://blog.naver.com
+            - listitem [ref=e69]:
+              - link "쇼핑" [ref=e70] [cursor=pointer]:
+                - /url: https://shopping.naver.com/ns/home
+            - listitem [ref=e73]:
+              - link "뉴스" [ref=e74] [cursor=pointer]:
+                - /url: https://news.naver.com/
+            - listitem [ref=e77]:
+              - link "증권" [ref=e78] [cursor=pointer]:
+                - /url: https://stock.naver.com
+            - listitem [ref=e81]:
+              - link "부동산" [ref=e82] [cursor=pointer]:
+                - /url: https://fin.land.naver.com/
+            - listitem [ref=e85]:
+              - link "지도" [ref=e86] [cursor=pointer]:
+                - /url: https://map.naver.com
+            - listitem [ref=e89]:
+              - link "웹툰" [ref=e90] [cursor=pointer]:
+                - /url: https://comic.naver.com
+            - listitem [ref=e93]:
+              - link "치지직 치지직" [ref=e94] [cursor=pointer]:
+                - /url: https://chzzk.naver.com/?tracking_code=home_recommend
+                - img "치지직" [ref=e96]
+                - generic [ref=e97]: 치지직
+            - listitem [ref=e98]:
+              - button "바로가기 펼침" [ref=e99] [cursor=pointer]
+        - button "확장 영역" [ref=e103] [cursor=pointer]
+        - link "페이 바로가기" [ref=e106] [cursor=pointer]:
+          - /url: https://pay.naver.com
+        - button "알림" [ref=e109] [cursor=pointer]
+        - link "장바구니 알림" [ref=e112] [cursor=pointer]:
+          - /url: https://shopping.naver.com/cart
+          - generic [ref=e113]: 장바구니
+          - generic [ref=e114]: 알림
+    - main [ref=e115]:
+      - generic [ref=e117]:
+        - generic [ref=e118]:
+          - generic [ref=e120]:
+            - generic:
+              - iframe
+          - region "뉴스스탠드" [ref=e121]:
+            - tablist [ref=e124]:
+              - generic [ref=e125]:
+                - tab "뉴스스탠드" [selected] [ref=e126] [cursor=pointer]
+                - tab "언론사편집" [ref=e127] [cursor=pointer]
+              - tab "엔터" [ref=e128] [cursor=pointer]
+              - tab "스포츠 LIVE" [ref=e129] [cursor=pointer]:
+                - text: 스포츠
+                - generic [ref=e130]: LIVE
+              - tab "게임" [ref=e131] [cursor=pointer]
+              - tab "경제" [ref=e132] [cursor=pointer]
+            - generic [ref=e133]:
+              - button "전체언론사" [ref=e134] [cursor=pointer]
+              - generic [ref=e136]:
+                - link "연합뉴스" [ref=e137] [cursor=pointer]:
+                  - /url: https://news.naver.com/main/list.naver?mode=LPOD&mid=sec&sid1=001&sid2=140&oid=001&isYeonhapFlash=Y
+                - link "李대통령 \"핵심지 부동산 놀랄정도 떨어져…전월세 장기적 안정\"" [ref=e142] [cursor=pointer]:
+                  - /url: https://news.naver.com/main/list.naver?mode=LPOD&mid=sec&sid1=001&sid2=140&oid=001&isYeonhapFlash=Y&aid=0016469862
+              - generic [ref=e143]:
+                - link "뉴스스탠드" [ref=e144] [cursor=pointer]:
+                  - /url: https://newsstand.naver.com/
+                - link "뉴스홈" [ref=e145] [cursor=pointer]:
+                  - /url: https://news.naver.com/
+            - tabpanel [ref=e146]:
+              - generic [ref=e157]:
+                - link [ref=e159] [cursor=pointer]:
+                  - /url: "#"
+                  - img "한국경제TV" [ref=e160]
+                - link [ref=e162] [cursor=pointer]:
+                  - /url: "#"
+                  - img "서울신문" [ref=e163]
+                - link [ref=e165] [cursor=pointer]:
+                  - /url: "#"
+                  - img "조선비즈" [ref=e166]
+                - link [ref=e168] [cursor=pointer]:
+                  - /url: "#"
+                  - img "파이낸셜뉴스" [ref=e169]
+                - link [ref=e171] [cursor=pointer]:
+                  - /url: "#"
+                  - img "아시아경제" [ref=e172]
+                - link [ref=e174] [cursor=pointer]:
+                  - /url: "#"
+                  - img "한겨레" [ref=e175]
+                - link [ref=e177] [cursor=pointer]:
+                  - /url: "#"
+                  - img "세계일보" [ref=e178]
+                - link [ref=e180] [cursor=pointer]:
+                  - /url: "#"
+                  - img "한국일보" [ref=e181]
+                - link [ref=e183] [cursor=pointer]:
+                  - /url: "#"
+                  - img "프레시안" [ref=e184]
+                - link [ref=e186] [cursor=pointer]:
+                  - /url: "#"
+                  - img "코리아헤럴드" [ref=e187]
+                - link [ref=e189] [cursor=pointer]:
+                  - /url: "#"
+                  - img "전자신문" [ref=e190]
+                - link [ref=e192] [cursor=pointer]:
+                  - /url: "#"
+                  - img "머니투데이" [ref=e193]
+                - link [ref=e195] [cursor=pointer]:
+                  - /url: "#"
+                  - img "SBS" [ref=e196]
+                - link [ref=e198] [cursor=pointer]:
+                  - /url: "#"
+                  - img "조선일보" [ref=e199]
+                - link [ref=e201] [cursor=pointer]:
+                  - /url: "#"
+                  - img "뉴스타파" [ref=e202]
+                - link [ref=e204] [cursor=pointer]:
+                  - /url: "#"
+                  - img "그린포스트코리아" [ref=e205]
+                - link [ref=e207] [cursor=pointer]:
+                  - /url: "#"
+                  - img "스포츠동아" [ref=e208]
+                - link [ref=e210] [cursor=pointer]:
+                  - /url: "#"
+                  - img "TV조선" [ref=e211]
+                - link [ref=e213] [cursor=pointer]:
+                  - /url: "#"
+                  - img "바이라인네트워크" [ref=e214]
+                - link [ref=e216] [cursor=pointer]:
+                  - /url: "#"
+                  - img "미디어스" [ref=e217]
+                - link [ref=e219] [cursor=pointer]:
+                  - /url: "#"
+                  - img "데일리한국" [ref=e220]
+                - link [ref=e222] [cursor=pointer]:
+                  - /url: "#"
+                  - img "보안뉴스" [ref=e223]
+                - link [ref=e225] [cursor=pointer]:
+                  - /url: "#"
+                  - img "사이언스타임즈" [ref=e226]
+                - link [ref=e228] [cursor=pointer]:
+                  - /url: "#"
+                  - img "씨네21" [ref=e229]
+            - generic [ref=e230]:
+              - radiogroup [ref=e231]:
+                - radio "리스트형" [ref=e232] [cursor=pointer]
+                - radio "썸네일형" [checked] [ref=e234] [cursor=pointer]
+              - button "이전 페이지" [ref=e236] [cursor=pointer]
+              - generic [ref=e238]:
+                - generic [ref=e239]: 언론사 더보기
+                - generic [ref=e240]:
+                  - text: "1"
+                  - generic [ref=e241]: 페이지
+                - generic [ref=e242]:
+                  - generic [ref=e243]: 전체
+                  - text: /4
+              - button "다음 페이지" [ref=e244] [cursor=pointer]
+          - region "쇼핑" [ref=e246]:
+            - iframe [ref=e247]:
+              - generic [ref=f2e2]:
+                - tablist [ref=f2e5]:
+                  - tab "카테고리픽" [selected] [ref=f2e6] [cursor=pointer]
+                  - tab "지금뜨는" [ref=f2e7] [cursor=pointer]
+                  - tab "N+스토어 혜택" [ref=f2e8] [cursor=pointer]:
+                    - generic [ref=f2e9]: N+스토어
+                    - text: 혜택
+                  - tab "쇼핑라이브" [ref=f2e11] [cursor=pointer]
+                - generic [ref=f2e12]:
+                  - generic [ref=f2e13]:
+                    - generic [ref=f2e14]:
+                      - text: "1"
+                      - generic [ref=f2e15]: 페이지
+                    - generic [ref=f2e16]:
+                      - generic [ref=f2e17]: 전체
+                      - text: /9
+                  - button "이전 페이지" [ref=f2e18] [cursor=pointer]
+                  - button "다음 페이지" [ref=f2e21] [cursor=pointer]
+                - tabpanel [ref=f2e24]:
+                  - generic [ref=f2e25]:
+                    - generic [ref=f2e26]:
+                      - generic [ref=f2e27]: 몰 바로가기
+                      - generic [ref=f2e28]:
+                        - link "쿠팡" [ref=f2e29] [cursor=pointer]:
+                          - /url: https://link.coupang.com/re/AFNAVERHOME?lptag=AF_NAVER&subid=mallname&traceid=V0-181-0000000000000000
+                        - link "G마켓" [ref=f2e31] [cursor=pointer]:
+                          - /url: https://link.gmarket.co.kr/gate/channel?sub-id=50001&service-code=10033000&inventory-seq=44001&target-url=https%3A%2F%2Fwww.gmarket.co.kr%2F
+                        - link "옥션" [ref=f2e33] [cursor=pointer]:
+                          - /url: https://link.auction.co.kr/gate/channel?sub-id=9005&service-code=10009000&inventory-seq=5001&target-url=https%3A%2F%2Fwww.auction.co.kr%2F
+                      - generic [ref=f2e34]:
+                        - link "올리브영" [ref=f2e35] [cursor=pointer]:
+                          - /url: https://www.oliveyoung.co.kr/store/common/partner.do?chlNo=1&chlDtlNo=53&sndType=main&_CAD=nmall153&utm_source=naver&utm_medium=shopping_box&utm_campaign=onpro_emnet_main_0101_1231&utm_content=pc
+                        - link "11번가" [ref=f2e37] [cursor=pointer]:
+                          - /url: http://www.11st.co.kr/connect/Gateway.tmall?method=Xsite&tid=1000410452
+                      - generic [ref=f2e38]:
+                        - link "SSG닷컴" [ref=f2e39] [cursor=pointer]:
+                          - /url: https://www.ssg.com?ckwhere=naver_namead
+                        - link "하프클럽" [ref=f2e41] [cursor=pointer]:
+                          - /url: https://gate.halfclub.com?site_cd=1&type=home&partnerid=h_naver_mall
+                      - generic [ref=f2e42]:
+                        - link "이마트몰" [ref=f2e43] [cursor=pointer]:
+                          - /url: https://emart.ssg.com?ckwhere=enaver_namead
+                        - link "GSSHOP" [ref=f2e45] [cursor=pointer]:
+                          - /url: http://with.gsshop.com/jsp/jseis_withLGeshop.jsp?media=z9
+                      - link "패션플러스" [ref=f2e47] [cursor=pointer]:
+                        - /url: https://www.fashionplus.co.kr/?affiliate=naver_mn&utm_source=naver_mn&utm_medium=pc
+                    - list [ref=f2e48]:
+                      - listitem [ref=f2e49]:
+                        - link "주문배송" [ref=f2e50] [cursor=pointer]:
+                          - /url: http://new-m.pay.naver.com/pcpay?serviceGroup=SHOPPING&page=1
+                      - listitem [ref=f2e51]:
+                        - link "장바구니" [ref=f2e52] [cursor=pointer]:
+                          - /url: https://shopping.naver.com/cart
+                    - tablist [ref=f2e55]:
+                      - tab "#패션잡화" [selected] [ref=f2e56] [cursor=pointer]
+                      - tab "#디지털/가전" [ref=f2e58] [cursor=pointer]
+                      - tab "#화장품/미용" [ref=f2e60] [cursor=pointer]
+                      - tab "#패션의류" [ref=f2e62] [cursor=pointer]
+                      - tab "#출산/육아" [ref=f2e64] [cursor=pointer]
+                      - tab "#가구/인테리어" [ref=f2e66] [cursor=pointer]
+                      - tab "#스포츠/레저" [ref=f2e68] [cursor=pointer]
+                      - tab "#생활/건강" [ref=f2e70] [cursor=pointer]
+                      - tab "#식품" [ref=f2e72] [cursor=pointer]
+                  - list [ref=f2e75]:
+                    - listitem [ref=f2e76]:
+                      - link "14K~24K 특가 24K 순금 비휴 매듭 팔찌 50815 (0.38g) 4.7 리뷰 132" [ref=f2e77] [cursor=pointer]:
+                        - /url: https://ader.naver.com/v1/_Oxu2DMCmGR4TSzRSoWcRYUQHlaYG2D-_-YzemfJcLvI8MlbaHFmNpgH6QhuCq6vzSD0YIsPi6x2SdhZU0cheMAudYkRFUdc6umDBkQ5QtF1YrZf81E7QwGriXv9kLCMDqKZqxop5PRzlaxnmYrJFIdDde2W9AHqbyPXiwXyP4fWmt0umvIODZacrpAYgAcqW2obcGOq_iy_XMChXN77pYvmgw3kFi2WLJsPYj54ws4sIY1l1S9BdhZedwQTTV2axabFRL2qXgG-1OG_yroW02IHYnmSZogOoBYe5c_ZX_l8Sy98SR6YSvgEGKSZZV6FsHqs0CR2Kr5JuTGVsttgY1-YYuDx9bTGBBL15xOP25sjjQ0vEVPpDM3M7eXUOdDJYa_czFteFQfKXz97TffLKwq9mBNMCUUKzuRtExN6q_uCc9DRPWKDuZXiQQAC1D_XkUTjmVEjFHgafK2-nbS4tgkIquIlOFwmaIK1xpGOwunmvMw9f1jaqUzGgsN--WsJ?c=main.shoppingblock.category.pick&t=0
+                        - generic [ref=f2e80]:
+                          - generic [ref=f2e81]: 14K~24K 특가
+                          - generic [ref=f2e82]: 24K 순금 비휴 매듭 팔찌 50815 (0.38g)
+                          - generic [ref=f2e83]:
+                            - generic [ref=f2e84]: "4.7"
+                            - generic [ref=f2e85]: 리뷰 132
+                    - listitem [ref=f2e86]:
+                      - link "국내정품 레이벤 대디오 ORB2016 601/31 제니선글라스 DADDY-O" [ref=f2e87] [cursor=pointer]:
+                        - /url: https://ader.naver.com/v1/IRsoqpLxWAjHefxrykd1m9YKBukBMcZ7Kdi_meNifFgO26uO9WkpdueQh68tpxBbJC02szTpUN9oOHVo3WQtyZwmXM29ptPWTiOd31sqFWvfL6M-hm-JQIUq7d88DaaChZmBAsTnIDoSPcBFEkuXA-koJ9S-dkvaEf2UUdeq_-Ot0609X6zJfKRrn795NWB6zuIJtxgZhBoGICLWW3d9Nwm-5iIYYXOyqp8mgKDNagUVhptHhKA7C2vgECVxHSwUWUtXiNvWOdTxf-TmDi8v0GtRtL4S6kapyoczrckmR-8=?c=main.shoppingblock.category.pick&t=0
+                        - generic [ref=f2e90]:
+                          - generic [ref=f2e91]: 국내정품
+                          - generic [ref=f2e92]: 레이벤 대디오 ORB2016 601/31 제니선글라스 DADDY-O
+                    - listitem [ref=f2e93]:
+                      - link "클락스 왈라비 스웨이드 로퍼 메이플 261-55515" [ref=f2e94] [cursor=pointer]:
+                        - /url: https://ader.naver.com/v1/LlkxGTMXpwSDueZME7IVeiadNmnRpcZ7SgAnLu21F7Y0snRvYREda6pVL8ijvGQQkeoFfHJF8eFS0xgjtWpvP-X8pmFVN5uBUBFKfmXto1eXuOq0vGZd6gj2uIsmFqI3Tcc1Hd440wUjCKUaXRp39-sUHYILnpXCat2HfxFQn6yZwbqx_y8ECr-mYLMqtZPU4QtyUgHH7Y8ep_yimW5oIYnkJraVoTzGI7yKcoEwkl2SB9PDLNhUW73pVfMm0YycaIMnSenwlV86oLFWQyUC1cEsNplvVMFbdxWPc0yAsEmuCt2ng5POsb_3gJ1DHEx-FwF1EPBC1SpUPF1xg7yK5pjhrXqUqTn-kC9pXK4I7_Pm39_MzN9O3joSKWdf1_ibNrAmb2BOdRl5LTdhHfIYwvK04TXmZiGdFegy1LwwYFELAH3-UyLj42f9jJ135Rvkx2DJhm_gI8-uw-zM_zMIgczp58GTd6d05O4W9Nqp3zEJSTdL8oFpJemnmF-TslQ5?c=main.shoppingblock.category.pick&t=0
+                    - listitem [ref=f2e99]:
+                      - link "실버925 큐빅 원터치 이너컨츠링 귀걸이 4.74 리뷰 4,409" [ref=f2e100] [cursor=pointer]:
+                        - /url: https://ader.naver.com/v1/uuQFTEmNccWh3J50rMNmdCaqmNXAlcgk9eZzsIGyzE38i4tKIVWyn08lyD3P1B1Je1R8YiPJxZRibo65kmKJl0OEx8Wzka52tUIxjWYSWxMoZ7TqAI_-Mr-tZmpo8oUzEnlwPltoeoBAVB53ofHJsGNQLMbeUia_I6kGnE1M1t0Zp7XByxZ9gyM2KpnXOdRALCTBvdAEZALZpT6O4OSknHGkOelsP53iQyZ1wy0BK8VMziPmh5IW8bePxh3-6UT4txVtGWjoe4FjsXcmlbZYrdxsX0hEPhSTOm4kkjErBR752c-QpJ1jD7QS0pd7Y0U0IsTFbdE-PO7ikLk9HbNQ_Y21a24Tod8B0hEu7rPfvOny938-3R91TQ1K4h__9T86iRWK1zMuVF3uXO_T4aT_OA==?c=main.shoppingblock.category.pick&t=0
+                        - generic [ref=f2e103]:
+                          - generic [ref=f2e104]: 실버925 큐빅 원터치 이너컨츠링 귀걸이
+                          - generic [ref=f2e105]:
+                            - generic [ref=f2e106]: "4.74"
+                            - generic [ref=f2e107]: 리뷰 4,409
+                    - listitem [ref=f2e108]:
+                      - link "시안 무료 제작! 뱃지제작 핀버튼 소량 배지 만들기 캔뱃지 대량 주문 4.98 리뷰 728" [ref=f2e109] [cursor=pointer]:
+                        - /url: https://ader.naver.com/v1/XSBkMoW6GLE4zx88Ky_BNQx4nXqKDsNXD2voovIVehNKonL8fC-jwUYDDYoEpqkBhBtb1IMzqd5IuexiP1F9-XVwQQv0sjrvkCpPq4aj6uyzxyY7W384oRNFNwVfALl-_NSME3ZP-LkitLYlBfU_s7uKQRX_mgyPAGfg-r-Iyh2gs-UySg3FyQJCbbt2sDRyuVH4-LWYQEdnBT_vD1Cs0v50TaFi0E3zBbAtCdIIbFEA8a1iRDVTu19Wjz1zcOs7WT2LwNRBp_5_6PFPee1_EYLpgp6El_z9znaumlyekOc=?c=main.shoppingblock.category.pick&t=0
+                        - generic [ref=f2e112]:
+                          - generic [ref=f2e113]: 시안 무료 제작!
+                          - generic [ref=f2e114]: 뱃지제작 핀버튼 소량 배지 만들기 캔뱃지 대량 주문
+                          - generic [ref=f2e115]:
+                            - generic [ref=f2e116]: "4.98"
+                            - generic [ref=f2e117]: 리뷰 728
+                    - listitem [ref=f2e118]:
+                      - link "장안의 화제 맨발걷기 양말 베리굿 어싱슈즈 맨발 접지양말 4.68 리뷰 120" [ref=f2e119] [cursor=pointer]:
+                        - /url: https://ader.naver.com/v1/p3FJb4jBEiS_iGUTYqmgznX2kCvqQDTY_IivDi0f9rIwtbl-dri5PToyzg7m6BVrO6d_Mo6njTAwvTuaGnxZxvLD352Er-d_yHD6JwzRPXmcyFsXxZhJmzeeVnwyi4g3ZW2MeSsZTFW8_1mgYi8kAJ8Kfhpq5-uhXgpifJe1WQu9u-tNoUwF-ZKIqey3qXf9-BLlTP9crQF58ZrvEtHNzDCygQD8Ly7uaIPrCQcfnTquaam5Z97ee_bvTToGz2Qi4d3Le_p_91EgMm6W2sEKvmOp_zA7qYyz-d7JhVcfnYQ=?c=main.shoppingblock.category.pick&t=0
+                        - generic [ref=f2e122]:
+                          - generic [ref=f2e123]: 장안의 화제 맨발걷기 양말 베리굿 어싱슈즈 맨발 접지양말
+                          - generic [ref=f2e124]:
+                            - generic [ref=f2e125]: "4.68"
+                            - generic [ref=f2e126]: 리뷰 120
+                    - listitem [ref=f2e127]:
+                      - link "마리수 패딩 발토시 남자 기모 겨울 다리 토시 레그워머 4.79 리뷰 19" [ref=f2e128] [cursor=pointer]:
+                        - /url: https://ader.naver.com/v1/3ISLyozWrN3AMpGZCKZWhb0QCJKL2Wg1YiYFgRGwaUM2CEsIO8-6-Bnjb5dnc_Q7xXDr6bdrEaR7w7DdG0wBQrZa6y9EtXQj2rbcJVdUTAtXrJpyJGIuJqsYlGnJd6iwmvCV4hvG3itPgccxgdZGYuyXTU-DLc29YXNRMmc_GB_sOBFnSnBRdgAJN6AfwF_8i_4B63mEG9qXRDDK_eH4fErZaYwnNhp6PIFdu3i1CO41r_xifXqF4T0-z7fMJzcpoCfgCduf8rd_U_7is-WbB1irZsgWphqqX6U5B1nFpko=?c=main.shoppingblock.category.pick&t=0
+                        - generic [ref=f2e131]:
+                          - generic [ref=f2e132]: 마리수 패딩 발토시 남자 기모 겨울 다리 토시 레그워머
+                          - generic [ref=f2e133]:
+                            - generic [ref=f2e134]: "4.79"
+                            - generic [ref=f2e135]: 리뷰 19
+                    - listitem [ref=f2e136]:
+                      - link "할인특가+내일배송! 포렉스 족저근막 보호 깔창 4.5 리뷰 2" [ref=f2e137] [cursor=pointer]:
+                        - /url: https://ader.naver.com/v1/lQOtSqUiHTZ_Ceiz3ScofS3CPfaydBpeQkAAc4r7icC9goev-G2A2uXgo43tzf5JI--AQtsDHwOrgHFUJVkhoUnAPJWZoHgUm9xI8229b_gO7yQ3h7N9MF2HHeRhCOJYkqbJOJTgmPRQipfgFnz0siYv7UB7g4afO2UF6gYVUXubgdJZpG7SH63YCuZy6FQtsXcCKxLp-7YMgon34mP6uRk5R8mSTOMLOUkUTopRtX7RjJYrTZbdCE4FGzzpPKiIU1trcv179dWQ2Yq0nBshXDH5R-Wxy0WBKLMvC6XnpPGy1RBEOqht7RRCsVh-rZuC5EN_GNYQm5zWLYSzb-xhpzOBNXn6ALxr41eFKkNSnHGMzm5aV3Vsjsibgb-X-K4IcTHoAgLx3m_dzTl9hRoHIySl_9QqTbjFo3yvHYnvjeE=?c=main.shoppingblock.category.pick&t=0
+                        - generic [ref=f2e140]:
+                          - generic [ref=f2e141]: 할인특가+내일배송!
+                          - generic [ref=f2e142]: 포렉스 족저근막 보호 깔창
+                          - generic [ref=f2e143]:
+                            - generic [ref=f2e144]: "4.5"
+                            - generic [ref=f2e145]: 리뷰 2
+                - generic [ref=f2e146]:
+                  - button "이전 페이지" [ref=f2e147] [cursor=pointer]
+                  - generic [ref=f2e149]:
+                    - generic [ref=f2e150]: 카테고리픽 더보기
+                    - generic [ref=f2e151]:
+                      - text: "1"
+                      - generic [ref=f2e152]: 페이지
+                    - generic [ref=f2e153]:
+                      - generic [ref=f2e154]: 전체
+                      - text: /9
+                  - button "다음 페이지" [ref=f2e155] [cursor=pointer]
+                  - link "AD" [ref=f2e157] [cursor=pointer]:
+                    - /url: https://help.pay.naver.com/faq/content.help?faqId=12194
+          - region "추천 관심사" [ref=e248]:
+            - generic [ref=e250]:
+              - tablist [ref=e251]:
+                - tab "추천" [selected] [ref=e253] [cursor=pointer]
+                - tab "카테크" [ref=e254] [cursor=pointer]
+                - tab "웹툰" [ref=e255] [cursor=pointer]
+                - tab "패션뷰티" [ref=e256] [cursor=pointer]
+                - tab "리빙푸드" [ref=e257] [cursor=pointer]
+                - tab "책방" [ref=e258] [cursor=pointer]
+                - tab "지식" [ref=e259] [cursor=pointer]
+                - tab "건강" [ref=e260] [cursor=pointer]
+              - link "구독홈" [ref=e261] [cursor=pointer]:
+                - /url: https://m.naver.com/mysubs?mode=pc
+            - tabpanel [ref=e262]:
+              - list [ref=e264]:
+                - listitem [ref=e265]:
+                  - link [ref=e266] [cursor=pointer]:
+                    - /url: https://blog.naver.com/roomnumber_914/224496443850
+                    - generic [ref=e269]:
+                      - strong [ref=e270]: 블랙핑크 제니 수지와 함께한 인스타 속 38만원대 경량패딩 어디 거?
+                      - generic [ref=e271]: Aum
+                - listitem [ref=e274]:
+                  - 'link "재생시간 00:35 딸들이랑 유럽 자유여행 왔다가 후회 중인 아빠ㅋㅋㅋ #유럽여행 #이탈리아여행 #가족여행 거누파파네" [ref=e275] [cursor=pointer]':
+                    - /url: https://m.naver.com/shorts?serviceType=CLIP&mediaType=VOD&seedMediaId=9639EE7239383C3C69C3790E4819021B9324&recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%2245QGsEEcM7a8VJ35p5EL%22%2C%22open%22%3Atrue%7D
+                    - generic [ref=e279]:
+                      - generic [ref=e280]: 재생시간
+                      - text: 00:35
+                    - generic [ref=e281]:
+                      - strong [ref=e282]: "딸들이랑 유럽 자유여행 왔다가 후회 중인 아빠ㅋㅋㅋ #유럽여행 #이탈리아여행 #가족여행"
+                      - generic [ref=e283]: 거누파파네
+                - listitem [ref=e286]:
+                  - link "패션 요즘 MZ들이 명품패딩 입는 방식.. 에일리 인플루언서" [ref=e287] [cursor=pointer]:
+                    - /url: https://in.naver.com/ailee__k/contents/internal/1021145255463008
+                    - generic [ref=e288]: 패션
+                    - generic [ref=e291]:
+                      - strong [ref=e292]: 요즘 MZ들이 명품패딩 입는 방식..
+                      - generic [ref=e293]:
+                        - generic [ref=e294]: 에일리
+                        - generic [ref=e296]: 인플루언서
+                - listitem [ref=e297]:
+                  - link "기부 메주 할머니의 기둥, 열여덟 태우 초록우산" [ref=e298] [cursor=pointer]:
+                    - /url: https://happybean.naver.com/donations/H200000011337?p=p&s=nmrp
+                    - generic [ref=e299]: 기부
+                    - generic [ref=e302]:
+                      - strong [ref=e303]: 메주 할머니의 기둥, 열여덟 태우
+                      - generic [ref=e304]: 초록우산
+                - listitem [ref=e307]:
+                  - 'link "재생시간 00:40 선우용여와 이모님의 찐 우정 #순풍선우용여 #선우용여클립 #선우용여 #선우용녀 #부부 순풍 선우용여 official" [ref=e308] [cursor=pointer]':
+                    - /url: https://m.naver.com/shorts?serviceType=CLIP&mediaType=VOD&seedMediaId=726E552C903F8B884B594B4F0EF3D05D380B&recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22k22PyXbtzkwhlPFA5gTU%22%2C%22open%22%3Atrue%7D
+                    - generic [ref=e312]:
+                      - generic [ref=e313]: 재생시간
+                      - text: 00:40
+                    - generic [ref=e314]:
+                      - strong [ref=e315]: "선우용여와 이모님의 찐 우정 #순풍선우용여 #선우용여클립 #선우용여 #선우용녀 #부부"
+                      - generic [ref=e316]: 순풍 선우용여 official
+                - listitem [ref=e319]:
+                  - link "재생시간 01:20 한국인들이 오해하고 있는 일본 서민들의 진짜 생활 수준 (미즈키) 웅달책방" [ref=e320] [cursor=pointer]:
+                    - /url: https://m.naver.com/shorts?serviceType=CLIP&mediaType=VOD&seedMediaId=66F77271E838A960A479062E833F97B7DA2E&recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22UD-ZJKWFywWUGFwG1fp9%22%2C%22open%22%3Atrue%7D
+                    - generic [ref=e324]:
+                      - generic [ref=e325]: 재생시간
+                      - text: 01:20
+                    - generic [ref=e326]:
+                      - strong [ref=e327]: 한국인들이 오해하고 있는 일본 서민들의 진짜 생활 수준 (미즈키)
+                      - generic [ref=e328]: 웅달책방
+                - listitem [ref=e331]:
+                  - link "펀딩 청각장애 플로리스트의 일자리를 피우는 꽃 정기구독 플립플라워" [ref=e332] [cursor=pointer]:
+                    - /url: https://happybean.naver.com/fundings/detail/F3063?p=p&s=nmrp
+                    - generic [ref=e333]: 펀딩
+                    - generic [ref=e336]:
+                      - strong [ref=e337]: 청각장애 플로리스트의 일자리를 피우는 꽃 정기구독
+                      - generic [ref=e338]: 플립플라워
+                - listitem [ref=e341]
+                - listitem [ref=e342]:
+                  - link "재생시간 00:48 법이 만든 무적 10대 원더맨" [ref=e343] [cursor=pointer]:
+                    - /url: https://m.naver.com/shorts?serviceType=CLIP&mediaType=VOD&seedMediaId=6C654CB56512C1EF0DD31E09E1280602A841&recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22wonderpeople%22%2C%22open%22%3Atrue%7D
+                    - generic [ref=e347]:
+                      - generic [ref=e348]: 재생시간
+                      - text: 00:48
+                    - generic [ref=e349]:
+                      - strong [ref=e350]: 법이 만든 무적 10대
+                      - generic [ref=e351]: 원더맨
+                - listitem [ref=e354]:
+                  - 'link "재생시간 00:15 토끼산타걸 카리나 #아이돌 #에스파 #카리나 스피넬 직캠" [ref=e355] [cursor=pointer]':
+                    - /url: https://m.naver.com/shorts?serviceType=CLIP&mediaType=VOD&seedMediaId=5FDFDB576192811E0C499B5051667AA86F18&recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%22_JwIvS7K1ZrVEW0MLAAE%22%2C%22open%22%3Atrue%7D
+                    - generic [ref=e359]:
+                      - generic [ref=e360]: 재생시간
+                      - text: 00:15
+                    - generic [ref=e361]:
+                      - strong [ref=e362]: "토끼산타걸 카리나 #아이돌 #에스파 #카리나"
+                      - generic [ref=e363]: 스피넬 직캠
+                - listitem [ref=e366]:
+                  - link "펀딩 밀가루 없이 국산 통곡물로 채운 국수와 저당 소스 바밀" [ref=e367] [cursor=pointer]:
+                    - /url: https://happybean.naver.com/fundings/detail/F3117?p=p&s=nmrp
+                    - generic [ref=e368]: 펀딩
+                    - generic [ref=e371]:
+                      - strong [ref=e372]: 밀가루 없이 국산 통곡물로 채운 국수와 저당 소스
+                      - generic [ref=e373]: 바밀
+                - listitem [ref=e376]:
+                  - link [ref=e377] [cursor=pointer]:
+                    - /url: https://blog.naver.com/kdh5137000/224495729607
+                    - generic [ref=e380]:
+                      - strong [ref=e381]: "\"1억 7천만 원 제네시스의 기함 SUV\", 2027 GV90 일반형 전시차 실물 리뷰, 제원 정보 포토"
+                      - generic [ref=e382]: rookie9420
+                - listitem [ref=e385]:
+                  - 'link "재생시간 00:22 초간단 쫀득 수제비 👇 영상 속 제품정보는? 🫶 ✔️ 영상 왼쪽 하단에 보이는 ✔️ [ 제품정보 바로가기 ] 터치!! ✔️ 👉 < 229번 > 확인 해주세요🤍 #수제비 #노밀가루 #집밥레시피 #건강식단 #살림꿀팁 다일홈" [ref=e386] [cursor=pointer]':
+                    - /url: https://m.naver.com/shorts?serviceType=CLIP&mediaType=VOD&seedMediaId=3ABF7B41624117AD724359498E28E4722CA9&recType=CLIP_PC&recId=%7B%22targetProfileId%22%3A%222s9ut-_jKRTCN99uHYqw%22%2C%22open%22%3Atrue%7D
+                    - generic [ref=e390]:
+                      - generic [ref=e391]: 재생시간
+                      - text: 00:22
+                    - generic [ref=e392]:
+                      - strong [ref=e393]: "초간단 쫀득 수제비 👇 영상 속 제품정보는? 🫶 ✔️ 영상 왼쪽 하단에 보이는 ✔️ [ 제품정보 바로가기 ] 터치!! ✔️ 👉 < 229번 > 확인 해주세요🤍 #수제비 #노밀가루 #집밥레시피 #건강식단 #살림꿀팁"
+                      - generic [ref=e394]: 다일홈
+              - generic [ref=e397]:
+                - strong [ref=e399]: 매일 찾는 짧은 즐거움
+                - list [ref=e401]:
+                  - listitem [ref=e402]:
+                    - link "정체불명 외계 흔적? 과학자들이 만든 기묘한 접시 코코보라" [ref=e403] [cursor=pointer]:
+                      - /url: https://m.naver.com/shorts/?mediaId=FC4386223307B8E9D7E46819B8E09BCDA01A&serviceType=CLIP&recType=AIRS&panelType=home.pc
+                      - strong [ref=e406]: 정체불명 외계 흔적? 과학자들이 만든 기묘한 접시
+                      - generic [ref=e407]: 코코보라
+                  - listitem [ref=e409]:
+                    - 'link "온야드 준엽 / 프렌치펌 말리는 법 /# #머리손질팁 #프렌치펌 디자이너 김준엽" [ref=e410] [cursor=pointer]':
+                      - /url: https://m.naver.com/shorts/?mediaId=EA7076393C9D8AD5CC636F850D20745D59CD&serviceType=MOMENT&recType=AIRS&panelType=home.pc&blogId=dkoo92&docNo=16807247
+                      - strong [ref=e413]: "온야드 준엽 / 프렌치펌 말리는 법 /# #머리손질팁 #프렌치펌"
+                      - generic [ref=e414]: 디자이너 김준엽
+                  - listitem [ref=e416]:
+                    - 'link "입맛 까다로운 여에스더 이스탄불 길거리 음식 도전 #여에스더 #홍혜걸 #여홍부부 #이스탄불 #길거리음식 #음식 에스더TV" [ref=e417] [cursor=pointer]':
+                      - /url: https://m.naver.com/shorts/?mediaId=BE616564528A4E293ED3B21FA7062EFA1C02&serviceType=CLIP&recType=AIRS&panelType=home.pc
+                      - strong [ref=e420]: "입맛 까다로운 여에스더 이스탄불 길거리 음식 도전 #여에스더 #홍혜걸 #여홍부부 #이스탄불 #길거리음식 #음식"
+                      - generic [ref=e421]: 에스더TV
+                  - listitem [ref=e423]:
+                    - link "마마닭볶음탕?!!? 사피엔스스튜디오" [ref=e424] [cursor=pointer]:
+                      - /url: https://m.naver.com/shorts/?mediaId=ADB97A88893FA1F04B9087826D8DBAC4B319&serviceType=CLIP&recType=AIRS&panelType=home.pc
+                      - strong [ref=e427]: 마마닭볶음탕?!!?
+                      - generic [ref=e428]: 사피엔스스튜디오
+                  - listitem [ref=e430]:
+                    - 'link "그사친들을 향한 애정 듬뿍 담은 선물🎁 #그냥사람친구 EP.1 tvN Joy" [ref=e431] [cursor=pointer]':
+                      - /url: https://m.naver.com/shorts/?mediaId=3836E2743F3794C29D74977D5A4B782B3374&serviceType=NTV&recType=AIRS&panelType=home.pc
+                      - strong [ref=e434]: "그사친들을 향한 애정 듬뿍 담은 선물🎁 #그냥사람친구 EP.1"
+                      - generic [ref=e435]: tvN Joy
+                  - listitem [ref=e437]:
+                    - 'link "라스타가 나비에의 몰락을 기다린다고? 우리는 라스타의 몰락만 기다리면 되는거에요 🔥🔥 #재혼황후 #디즈니플러스 #클립크리에이터 #신민아 #이종석 👑 디즈니+ 화제작 <재혼 황후> 황후 나비에가 이혼을 받아들이고 재혼을 선언한다면? 원작 웹소설·웹툰의 인기 스토리가 드라마로! 📌 방영 정보: 2026.11.03~11.25 📺 디즈니+ 공개 / 총 10부작 ✨ 출연진: 신민아(나비에), 주지훈(소비에슈), 이종석(하인리), 이세영(라스타) 🎬 \"네이버 클립 크리에이터로서 저작권 허가를 받아 제작한 영 상입니다.\" \"출처 : 월트디즈니 컴퍼니 코리아, <재혼 황후>\" 지니버셜 그여자" [ref=e438] [cursor=pointer]':
+                      - /url: https://m.naver.com/shorts/?mediaId=9FB4A02BAF6786604AA60B1223B027256F80&serviceType=CLIP&recType=AIRS&panelType=home.pc
+                      - strong [ref=e441]: "라스타가 나비에의 몰락을 기다린다고? 우리는 라스타의 몰락만 기다리면 되는거에요 🔥🔥 #재혼황후 #디즈니플러스 #클립크리에이터 #신민아 #이종석 👑 디즈니+ 화제작 <재혼 황후> 황후 나비에가 이혼을 받아들이고 재혼을 선언한다면? 원작 웹소설·웹툰의 인기 스토리가 드라마로! 📌 방영 정보: 2026.11.03~11.25 📺 디즈니+ 공개 / 총 10부작 ✨ 출연진: 신민아(나비에), 주지훈(소비에슈), 이종석(하인리), 이세영(라스타) 🎬 \"네이버 클립 크리에이터로서 저작권 허가를 받아 제작한 영 상입니다.\" \"출처 : 월트디즈니 컴퍼니 코리아, <재혼 황후>\""
+                      - generic [ref=e442]: 지니버셜 그여자
+                  - listitem [ref=e444]:
+                    - 'link "8년 묵은 친구네 창문 저 혼자 닦고 왔어요. 가능한 이유는?#유리제로#창문청소 #살림꿀팁 #생활꿀팁 #창문청소 이현서" [ref=e445] [cursor=pointer]':
+                      - /url: https://m.naver.com/shorts/?mediaId=47B863F0E90F02010123D3B32D2F617EC61B&serviceType=MOMENT&recType=AIRS&panelType=home.pc&blogId=mijin2337&docNo=16878250
+                      - strong [ref=e448]: "8년 묵은 친구네 창문 저 혼자 닦고 왔어요. 가능한 이유는?#유리제로#창문청소 #살림꿀팁 #생활꿀팁 #창문청소"
+                      - generic [ref=e449]: 이현서
+                  - listitem [ref=e451]:
+                    - 'link "김윤아가 사람을 이렇게 울린다고…? 눈물 터져버린 설경구 #청룡영화상 #제47회청룡영화상 #BlueDragonFilmAwards #스포츠조선 #설경구 #신민아 #고아성 #이정은 #조여정 #정호연 스포츠조선" [ref=e452] [cursor=pointer]':
+                      - /url: https://m.naver.com/shorts/?mediaId=13254362781C31EA09EBB1B943DB31A9A2C7&serviceType=CLIP&recType=AIRS&panelType=home.pc
+                      - strong [ref=e455]: "김윤아가 사람을 이렇게 울린다고…? 눈물 터져버린 설경구 #청룡영화상 #제47회청룡영화상 #BlueDragonFilmAwards #스포츠조선 #설경구 #신민아 #고아성 #이정은 #조여정 #정호연"
+                      - generic [ref=e456]: 스포츠조선
+                  - listitem [ref=e458]:
+                    - 'link "''삼성 우승 카퍼레이드'' 핫한 대구 현장 분위기 #삼성카퍼레이드 #대구카퍼레이드 #삼성라이온즈 #야구 #스포츠 #프로야구 #이슈 #category_baseballlesson 크보톡 KBO Talk" [ref=e459] [cursor=pointer]':
+                      - /url: https://m.naver.com/shorts/?mediaId=30045B38D9427B68F2ED3EEDE749FF3FC015&serviceType=CLIP&recType=AIRS&panelType=home.pc
+                      - strong [ref=e462]: "'삼성 우승 카퍼레이드' 핫한 대구 현장 분위기 #삼성카퍼레이드 #대구카퍼레이드 #삼성라이온즈 #야구 #스포츠 #프로야구 #이슈 #category_baseballlesson"
+                      - generic [ref=e463]: 크보톡 KBO Talk
+                  - listitem [ref=e465]:
+                    - link "닭가슴살을 가장 맛있게 먹는 법 맛수령" [ref=e466] [cursor=pointer]:
+                      - /url: https://m.naver.com/shorts/?mediaId=9E86C530177821B8E24FE300A9B7110B6DD1&serviceType=CLIP&recType=AIRS&panelType=home.pc
+                      - strong [ref=e469]: 닭가슴살을 가장 맛있게 먹는 법
+                      - generic [ref=e470]: 맛수령
+                  - listitem [ref=e472]:
+                    - 'link "사랑한다는 말, 아이에게 얼마나 자주 하시나요? 빨리 움직여, 이렇게 해야지. 우리는 사랑한다는 말보다 아이가 잘 컸으면, 잘 가르쳐야한다는 마음이 앞서 정작 얼마나 소중한 존재인지 표현하는 걸 놓치는 것 같아요. 저는 매일 아침 엄마 아빠와 \"굿모닝, 사랑해\"를 나누며 자랐어요. 그래서 지금도 마음을 표현하는 게 어렵지 않아요. 훌쩍 컸어도 여전히 엄마 아빠의 막내딸 같고요. 지금도 늦지 않았어요. 오늘 아이에게 먼저 말해 주세요. 사랑해🤍 『아이의 마음을 통역합니다』 북콘서트 중에서 #아이의마음을통역합니다 #다니유치원 #다니쌤 #북콘서트 다니유치원 DANI" [ref=e473] [cursor=pointer]':
+                      - /url: https://m.naver.com/shorts/?mediaId=DF3FEF1A43C4CB4477A46EA768A8660CA661&serviceType=CLIP&recType=AIRS&panelType=home.pc
+                      - strong [ref=e476]: "사랑한다는 말, 아이에게 얼마나 자주 하시나요? 빨리 움직여, 이렇게 해야지. 우리는 사랑한다는 말보다 아이가 잘 컸으면, 잘 가르쳐야한다는 마음이 앞서 정작 얼마나 소중한 존재인지 표현하는 걸 놓치는 것 같아요. 저는 매일 아침 엄마 아빠와 \"굿모닝, 사랑해\"를 나누며 자랐어요. 그래서 지금도 마음을 표현하는 게 어렵지 않아요. 훌쩍 컸어도 여전히 엄마 아빠의 막내딸 같고요. 지금도 늦지 않았어요. 오늘 아이에게 먼저 말해 주세요. 사랑해🤍 『아이의 마음을 통역합니다』 북콘서트 중에서 #아이의마음을통역합니다 #다니유치원 #다니쌤 #북콘서트"
+                      - generic [ref=e477]: 다니유치원 DANI
+                  - listitem [ref=e479]:
+                    - 'link "요즘 다들 이렇게 먹는다길래 ..#아침메뉴 요즘 sns에 이게 자꾸 보이더라고요. 너무 궁금해서 저도 한번 만들어봤어요! 😊 사실 제작년에 이걸로 고구마 파이를 만들었다가 대차게 망한 적이 있어서 다시는 사지 말아야지 했거든요. 그런데 이게 다시 유행할 줄이야… 어허허허 😂 결국 또 사고 말았네요! 그나저나 생각보다 양이 너무 많아서 이걸 다 어떻게 먹어야 할지 갑자기 멘붕이 왔어요. ㅎㅎㅎ 필로 페이스트리 맛있게 활용할 수 있는 방법 아시는 분 계실까요? 맛있는 아이디어 좀 나눠주세요! ❤️ 🍳필로페스츄리 활용 🧂준비재료 : 필로페스츄리 계란 치즈 올리브오일(기름) 소금 살짝 꿀(알룰로스) 🍴만드는 법 : 1. 넓은 팬에 올리브오일 (기름)두른 뒤 필로페스츄리 한장 깔고 2. 계란 톡 까서 올린 뒤 소금 살짝 치즈 올려 필로페스츄리를 접는다 3. 불을 키우고 앞뒤로 노릇노릇 굽는다 👉 필로 페이스트리는 팬이 달궈진 상태에서 올리면 금방 익으면서 부서질 수 있어요. 불을 켜기 전에 먼저 모양을 잡아준 뒤 조리하거나, 다른 접시에서 모양을 만든 다음 팬으로 옮겨 구워주시면 조금 더 수월하게 만들 수 있어요. 😊 4. 접시에 옮겨 맛있게 먹는다 👉 생각보다 맛이 담백해요. 꿀 뿌려드시면 더 맛있네용! 👉속재료는 취향에 맞게 조절해드세용💕 #간단한아침 #집밥 #간단요리 #11월제철음식 정미야 밥먹자" [ref=e480] [cursor=pointer]':
+                      - /url: https://m.naver.com/shorts/?mediaId=9402408DFBC9C6BCE8E457AA820458275CD7&serviceType=CLIP&recType=AIRS&panelType=home.pc
+                      - strong [ref=e483]: "요즘 다들 이렇게 먹는다길래 ..#아침메뉴 요즘 sns에 이게 자꾸 보이더라고요. 너무 궁금해서 저도 한번 만들어봤어요! 😊 사실 제작년에 이걸로 고구마 파이를 만들었다가 대차게 망한 적이 있어서 다시는 사지 말아야지 했거든요. 그런데 이게 다시 유행할 줄이야… 어허허허 😂 결국 또 사고 말았네요! 그나저나 생각보다 양이 너무 많아서 이걸 다 어떻게 먹어야 할지 갑자기 멘붕이 왔어요. ㅎㅎㅎ 필로 페이스트리 맛있게 활용할 수 있는 방법 아시는 분 계실까요? 맛있는 아이디어 좀 나눠주세요! ❤️ 🍳필로페스츄리 활용 🧂준비재료 : 필로페스츄리 계란 치즈 올리브오일(기름) 소금 살짝 꿀(알룰로스) 🍴만드는 법 : 1. 넓은 팬에 올리브오일 (기름)두른 뒤 필로페스츄리 한장 깔고 2. 계란 톡 까서 올린 뒤 소금 살짝 치즈 올려 필로페스츄리를 접는다 3. 불을 키우고 앞뒤로 노릇노릇 굽는다 👉 필로 페이스트리는 팬이 달궈진 상태에서 올리면 금방 익으면서 부서질 수 있어요. 불을 켜기 전에 먼저 모양을 잡아준 뒤 조리하거나, 다른 접시에서 모양을 만든 다음 팬으로 옮겨 구워주시면 조금 더 수월하게 만들 수 있어요. 😊 4. 접시에 옮겨 맛있게 먹는다 👉 생각보다 맛이 담백해요. 꿀 뿌려드시면 더 맛있네용! 👉속재료는 취향에 맞게 조절해드세용💕 #간단한아침 #집밥 #간단요리 #11월제철음식"
+                      - generic [ref=e484]: 정미야 밥먹자
+                  - listitem [ref=e486]:
+                    - 'link "최성곤이 준 꽃다발 야무지게 기록하는 박지현 #청룡영화상 #제47회청룡영화상 #BlueDragonFilmAwards #스포츠조선 #오정세 #최성곤 #와일드씽 #박지현 스포츠조선" [ref=e487] [cursor=pointer]':
+                      - /url: https://m.naver.com/shorts/?mediaId=184FCF82BCB49B0D706118D00D22679809A4&serviceType=CLIP&recType=AIRS&panelType=home.pc
+                      - strong [ref=e490]: "최성곤이 준 꽃다발 야무지게 기록하는 박지현 #청룡영화상 #제47회청룡영화상 #BlueDragonFilmAwards #스포츠조선 #오정세 #최성곤 #와일드씽 #박지현"
+                      - generic [ref=e491]: 스포츠조선
+                  - listitem [ref=e493]:
+                    - 'link "용건식 유머를 곁들인 친구 정수 자랑☺️ #그냥사람친구 EP.0 tvN Joy" [ref=e494] [cursor=pointer]':
+                      - /url: https://m.naver.com/shorts/?mediaId=1204D7C290B991B8FBBA3EEDE749FF3FC015&serviceType=NTV&recType=AIRS&panelType=home.pc
+                      - strong [ref=e497]: "용건식 유머를 곁들인 친구 정수 자랑☺️ #그냥사람친구 EP.0"
+                      - generic [ref=e498]: tvN Joy
+                  - listitem [ref=e500]:
+                    - 'link "아니! 이 드레스는 뒷모습이 포인트잖아요?! 🎀 제47회 청룡영화상 레드카펫에서 만난 전미도 배우님! 😍 우아한 레이스 드레스를 입고 등장했는데요! 처음에는 단아한 분위기의 드레스인 줄 알았는데, 뒤로 돌아서는 순간 커다란 리본 장식이 눈에 확 들어오더라구요! 사랑스러운 미소와 따뜻한 손인사까지! 앞모습부터 뒷모습까지 매력 가득했던 전미도 배우님의 레드카펫 현장을 함께 감상해 보세요! ❤️ #제47회청룡영화상 #청룡영화상 #스포츠조선 #클립크리에이터 #전미도 제케비" [ref=e501] [cursor=pointer]':
+                      - /url: https://m.naver.com/shorts/?mediaId=8FCDA0931F84A7D04CCBBE8084A95E90AC3B&serviceType=CLIP&recType=AIRS&panelType=home.pc
+                      - strong [ref=e504]: "아니! 이 드레스는 뒷모습이 포인트잖아요?! 🎀 제47회 청룡영화상 레드카펫에서 만난 전미도 배우님! 😍 우아한 레이스 드레스를 입고 등장했는데요! 처음에는 단아한 분위기의 드레스인 줄 알았는데, 뒤로 돌아서는 순간 커다란 리본 장식이 눈에 확 들어오더라구요! 사랑스러운 미소와 따뜻한 손인사까지! 앞모습부터 뒷모습까지 매력 가득했던 전미도 배우님의 레드카펫 현장을 함께 감상해 보세요! ❤️ #제47회청룡영화상 #청룡영화상 #스포츠조선 #클립크리에이터 #전미도"
+                      - generic [ref=e505]: 제케비
+                - button "다음 페이지" [ref=e507] [cursor=pointer]
+            - button "펼쳐보기" [ref=e510] [cursor=pointer]
+        - generic [ref=e516]:
+          - region "로그인 정보" [ref=e517]:
+            - generic [ref=e518]:
+              - paragraph [ref=e519]: 네이버를 더 안전하고 편리하게 이용하세요
+              - link "NAVER 로그인" [ref=e520] [cursor=pointer]:
+                - /url: https://nid.naver.com/nidlogin.login?mode=form&url=https://www.naver.com/
+                - generic [ref=e521]: NAVER
+                - text: 로그인
+              - generic [ref=e523]:
+                - link "아이디 찾기" [ref=e524] [cursor=pointer]:
+                  - /url: https://nid.naver.com/user2/api/route?m=routeIdInquiry
+                - link "비밀번호 찾기" [ref=e525] [cursor=pointer]:
+                  - /url: https://nid.naver.com/user2/api/route?m=routePwInquiry
+                - link "회원가입" [ref=e526] [cursor=pointer]:
+                  - /url: https://nid.naver.com/nidregister.form?url=https%3A%2F%2Fwww.naver.com
+          - iframe [ref=e532]:
+            - generic:
+              - main
+              - alert [ref=f3e1]
+          - region "날씨" [ref=e533]:
+            - generic [ref=e534]:
+              - generic [ref=e535]:
+                - link "날씨" [ref=e536] [cursor=pointer]:
+                  - /url: https://weather.naver.com/
+                - link "예보 비교" [ref=e537] [cursor=pointer]:
+                  - /url: https://weather.naver.com/compare/09680101
+                - generic [ref=e538]: 서울시 역삼동
+              - generic [ref=e539]:
+                - generic [ref=e540]:
+                  - link "5.8° 맑음 최저기온 -1° 최고기온 8°" [ref=e541] [cursor=pointer]:
+                    - /url: https://weather.naver.com/today/09680101?cpName=KMA
+                    - generic [ref=e544]:
+                      - text: 5.8°
+                      - generic [ref=e545]: 맑음
+                    - generic [ref=e546]:
+                      - generic [ref=e547]:
+                        - generic [ref=e548]: 최저기온
+                        - text: "-1°"
+                      - generic [ref=e549]:
+                        - generic [ref=e550]: 최고기온
+                        - text: 8°
+                  - link "미세좋음 초미세좋음" [ref=e551] [cursor=pointer]:
+                    - /url: https://weather.naver.com/air/09680101?cpName=KMA
+                    - generic [ref=e552]: 미세좋음
+                    - generic [ref=e553]: 초미세좋음
+                - link "18시 맑음 6° 20 구름많음 4° 22 구름많음 4° 0 맑음 4° 2 구름많음 4°" [ref=e555] [cursor=pointer]:
+                  - /url: https://weather.naver.com/today/09680101?cpName=KMA
+                  - list [ref=e558]:
+                    - listitem [ref=e559]:
+                      - generic [ref=e560]: 18시
+                      - generic [ref=e561]: 맑음
+                      - generic [ref=e563]: 6°
+                    - listitem [ref=e564]:
+                      - generic [ref=e565]: "20"
+                      - generic [ref=e566]: 구름많음
+                      - generic [ref=e568]: 4°
+                    - listitem [ref=e569]:
+                      - generic [ref=e570]: "22"
+                      - generic [ref=e571]: 구름많음
+                      - generic [ref=e573]: 4°
+                    - listitem [ref=e574]:
+                      - generic [ref=e575]: "0"
+                      - generic [ref=e576]: 맑음
+                      - generic [ref=e578]: 4°
+                    - listitem [ref=e579]:
+                      - generic [ref=e580]: "2"
+                      - generic [ref=e581]: 구름많음
+                      - generic [ref=e583]: 4°
+          - region "증시" [ref=e584]:
+            - generic [ref=e585]:
+              - generic [ref=e586]:
+                - link "증시" [ref=e587] [cursor=pointer]:
+                  - /url: https://stock.naver.com/
+                - button "정보 더보기" [ref=e588] [cursor=pointer]
+                - generic [ref=e590]:
+                  - text: 11.29. 17:54
+                  - button "새로고침" [ref=e591] [cursor=pointer]
+              - generic [ref=e593]:
+                - link "다우존스 50,774.94 상승 591.99+1.18%" [ref=e597] [cursor=pointer]:
+                  - /url: https://stock.naver.com/worldstock/index/.DJI
+                  - generic [ref=e598]:
+                    - generic [ref=e599]: 다우존스
+                    - generic [ref=e600]: 50,774.94
+                    - generic [ref=e601]:
+                      - generic [ref=e602]: 상승
+                      - text: "591.99"
+                      - generic [ref=e604]: +1.18%
+                - list [ref=e607]:
+                  - listitem [ref=e608]:
+                    - link "삼성전자 상승 4.79% 179,500" [ref=e609] [cursor=pointer]:
+                      - /url: https://stock.naver.com/domestic/stock/005930
+                      - generic [ref=e610]: 삼성전자
+                      - generic [ref=e611]:
+                        - generic [ref=e612]: 상승
+                        - generic [ref=e614]: 4.79%
+                        - text: 179,500
+                  - listitem [ref=e615]:
+                    - link "SK하이닉스 상승 5.51% 1,111,000" [ref=e616] [cursor=pointer]:
+                      - /url: https://stock.naver.com/domestic/stock/000660
+                      - generic [ref=e617]: SK하이닉스
+                      - generic [ref=e618]:
+                        - generic [ref=e619]: 상승
+                        - generic [ref=e621]: 5.51%
+                        - text: 1,111,000
+                  - listitem [ref=e622]:
+                    - link "삼성전기 상승 4.97% 823,000" [ref=e623] [cursor=pointer]:
+                      - /url: https://stock.naver.com/domestic/stock/009150
+                      - generic [ref=e624]: 삼성전기
+                      - generic [ref=e625]:
+                        - generic [ref=e626]: 상승
+                        - generic [ref=e628]: 4.97%
+                        - text: 823,000
+                  - listitem [ref=e629]:
+                    - link "인기종목 더보기" [ref=e630] [cursor=pointer]:
+                      - /url: https://stock.naver.com/market/stock/kr/stocklist/top
+          - region "위젯" [ref=e631]:
+            - generic [ref=e632]: 위젯 보드
+            - generic [ref=e633]:
+              - generic [ref=e634]:
+                - generic [ref=e635]:
+                  - generic [ref=e636]:
+                    - generic [ref=e637]: 캘린더
+                    - generic [ref=e640]:
+                      - text: "11.29"
+                      - generic [ref=e641]: 일
+                    - link "로그인하기":
+                      - /url: https://nid.naver.com/nidlogin.login?mode=form&url=https://www.naver.com/?to=widget
+                    - link [ref=e643] [cursor=pointer]:
+                      - /url: https://nid.naver.com/nidlogin.login?mode=form&url=https://www.naver.com/?to=widget
+                      - table "2026년 11월 캘린더 - 이번 달의 일정을 날짜별로 확인할 수 있는 표입니다. 각 셀에는 날짜와 해당 일정이 포함됩니다." [ref=e644]:
+                        - caption [ref=e645]: 2026년 11월 캘린더 - 이번 달의 일정을 날짜별로 확인할 수 있는 표입니다. 각 셀에는 날짜와 해당 일정이 포함됩니다.
+                        - rowgroup [ref=e646]:
+                          - row [ref=e647]:
+                            - columnheader "일" [ref=e648]
+                            - columnheader "월" [ref=e649]
+                            - columnheader "화" [ref=e650]
+                            - columnheader "수" [ref=e651]
+                            - columnheader "목" [ref=e652]
+                            - columnheader "금" [ref=e653]
+                            - columnheader "토" [ref=e654]
+                        - rowgroup [ref=e655]:
+                          - row [ref=e656]:
+                            - cell "1" [ref=e657]
+                            - cell "2" [ref=e658]
+                            - cell "3" [ref=e659]
+                            - cell "4" [ref=e660]
+                            - cell "5" [ref=e661]
+                            - cell "6" [ref=e662]
+                            - cell "7" [ref=e663]
+                          - row [ref=e664]:
+                            - cell "8" [ref=e665]
+                            - cell "9" [ref=e666]
+                            - cell "10" [ref=e667]
+                            - cell "11" [ref=e668]
+                            - cell "12" [ref=e669]
+                            - cell "13" [ref=e670]
+                            - cell "14" [ref=e671]
+                          - row [ref=e672]:
+                            - cell "15" [ref=e673]
+                            - cell "16" [ref=e674]
+                            - cell "17" [ref=e675]
+                            - cell "18" [ref=e676]
+                            - cell "19" [ref=e677]
+                            - cell "20" [ref=e678]
+                            - cell "21" [ref=e679]
+                          - row [ref=e680]:
+                            - cell "22" [ref=e681]
+                            - cell "23" [ref=e682]
+                            - cell "24" [ref=e683]
+                            - cell "25" [ref=e684]
+                            - cell "26" [ref=e685]
+                            - cell "27" [ref=e686]
+                            - cell "28" [ref=e687]
+                          - row [ref=e688]:
+                            - cell "29" [ref=e689]
+                            - cell "30" [ref=e690]
+                            - cell "1" [ref=e691]
+                            - cell "2" [ref=e692]
+                            - cell "3" [ref=e693]
+                            - cell "4" [ref=e694]
+                            - cell "5" [ref=e695]
+                  - generic [ref=e696]:
+                    - generic [ref=e697]:
+                      - generic [ref=e698]: VIBE
+                      - generic [ref=e700]: 마인드셋해볼까요
+                      - button "다른 추천 보기" [ref=e701] [cursor=pointer]
+                    - list [ref=e702]:
+                      - listitem [ref=e703]:
+                        - link "회사에서 힘들어하는 사람을 살리는 최고의 방법 | 백종우 경희대 정신건강의학과 교수 재생" [ref=e704] [cursor=pointer]:
+                          - /url: https://vibe.naver.com/audio_player?curationId=1160&contentId=CH_315_EP_1111&audioContentId=CH_315_EP_1111
+                          - strong [ref=e706]: 회사에서 힘들어하는 사람을 살리는 최고의 방법 | 백종우 경희대 정신건강의학과 교수
+                          - generic [ref=e707]: 재생
+                      - listitem [ref=e709]:
+                        - link "인생은 꼬여야 풀린다 | 장동선 뇌과학자, 한양대 교수 재생" [ref=e710] [cursor=pointer]:
+                          - /url: https://vibe.naver.com/audio_player?curationId=1160&contentId=CH_315_EP_1018&audioContentId=CH_315_EP_1018
+                          - strong [ref=e712]: 인생은 꼬여야 풀린다 | 장동선 뇌과학자, 한양대 교수
+                          - generic [ref=e713]: 재생
+                      - listitem [ref=e715]:
+                        - link "외로울 때 사랑보다 필요한 것들 재생" [ref=e716] [cursor=pointer]:
+                          - /url: https://vibe.naver.com/audio_player?curationId=1160&contentId=CH_315_EP_982&audioContentId=CH_315_EP_982
+                          - strong [ref=e718]: 외로울 때 사랑보다 필요한 것들
+                          - generic [ref=e719]: 재생
+                - generic [ref=e721]:
+                  - generic [ref=e722]:
+                    - generic [ref=e723]:
+                      - link "영어사전" [ref=e724] [cursor=pointer]:
+                        - /url: https://en.dict.naver.com/#/mini/main
+                      - link "It’s about a 30-minute bus ride from where I live." [ref=e725] [cursor=pointer]:
+                        - /url: https://learn.dict.naver.com/m/endic/today/conversation.dict
+                    - link "단어 검색하기" [ref=e728] [cursor=pointer]:
+                      - /url: https://en.dict.naver.com/#/mini/main
+                  - link "papago 번역하기" [ref=e729] [cursor=pointer]:
+                    - /url: https://papago.naver.com/?sk=ko&st=&tk=en
+                    - generic [ref=e730]: papago
+                    - generic [ref=e732]: 번역하기
+                  - link "메모 로그인하기" [ref=e733] [cursor=pointer]:
+                    - /url: https://nid.naver.com/nidlogin.login?mode=form&url=https://www.naver.com/?to=widget
+                    - generic [ref=e734]: 메모
+                    - list [ref=e737]:
+                      - listitem [ref=e738]
+                      - listitem [ref=e739]
+                      - listitem [ref=e740]:
+                        - generic [ref=e741]: 로그인하기
+              - button "다음 페이지" [ref=e742] [cursor=pointer]
+            - link [ref=e744] [cursor=pointer]:
+              - /url: https://m.naver.com/
+              - strong [ref=e745]: 모바일 네이버 메인
+              - text: 열기
+        - generic [ref=e748]:
+          - button "최상단으로 이동" [ref=e749] [cursor=pointer]
+          - button "홈 설정" [ref=e751] [cursor=pointer]
+    - contentinfo [ref=e753]:
+      - generic [ref=e754]:
+        - generic [ref=e755]:
+          - iframe [ref=e758]:
+            - link "광고 이미지 광고 밀알복지재단 커져가는 종양, 13살 채원이 작은 종양은 계속 자라나 아이의 얼굴을 덮었습니다" [ref=f4e3] [cursor=pointer]:
+              - /url: https://siape.veta.naver.com/fxclick?eu=EU10043568&calp=-&oj=cQgn6aire5MOnC6WBYbmb%2Fj6PeJgP4xFsbeYUb7m9hubTCKAv6zHzWx%2FhcG054wnDKPlpe8g0UzlUFIhRktEZl5I0f5gNs4j1z1uWpb1dBa1uPpqpxZKJOhDlvS3zE0bD4bjPyZd2eU&ac=9343085&src=8278202&br=5002304&evtcd=P901&x_ti=1529&tb=&oid=&sid1=&sid2=&rk=VhTxyrP8HLQzUY6PHElKwQ&eltts=NuK7QTGiPSz%2FZNI2C78HPw%3D%3D&brs=Y&
+              - generic [ref=f4e4]:
+                - img "광고 이미지" [ref=f4e5]
+                - generic "광고" [ref=f4e6]
+              - generic [ref=f4e7]:
+                - strong [ref=f4e8]: 밀알복지재단
+                - strong [ref=f4e9]: 커져가는 종양, 13살 채원이
+                - generic [ref=f4e10]: 작은 종양은 계속 자라나
+                - generic [ref=f4e11]: 아이의 얼굴을 덮었습니다
+          - iframe [ref=e761]:
+            - link "광고 이미지 광고 월드비전 목걸이를 했으니 넌 내 아내야 가난 때문에 푼돈에 팔려 8살에 결혼해야 하는 리나를 도와주세요" [ref=f5e3] [cursor=pointer]:
+              - /url: https://siape.veta.naver.com/fxclick?eu=EU10043569&calp=-&oj=cQgn6aire5Nx8cfS51TDuvj6PeJgP4xFsbeYUb7m9hubTCKAv6zHzWx%2FhcG054wnDKPlpe8g0UzlUFIhRktEZl5I0f5gNs4j1z1uWpb1dBa1uPpqpxZKJOhDlvS3zE0bD4bjPyZd2eU&ac=9343332&src=8300940&br=5010397&evtcd=P901&x_ti=1529&tb=&oid=&sid1=&sid2=&rk=hl1Mxb4r-q1dcO_0qeaS4w&eltts=NuK7QTGiPSz%2FZNI2C78HPw%3D%3D&brs=Y&
+              - generic [ref=f5e4]:
+                - img "광고 이미지" [ref=f5e5]
+                - generic "광고" [ref=f5e6]
+              - generic [ref=f5e7]:
+                - strong [ref=f5e8]: 월드비전
+                - strong [ref=f5e9]: 목걸이를 했으니 넌 내 아내야
+                - generic [ref=f5e10]: 가난 때문에 푼돈에 팔려 8살에
+                - generic [ref=f5e11]: 결혼해야 하는 리나를 도와주세요
+          - iframe [ref=e764]:
+            - link "광고 이미지 안양만안경찰서 청소년 중독성 범죄 자진신고 11. 16.~12. 15. 지금 멈춰야 내일이 있습니다!" [ref=f6e3] [cursor=pointer]:
+              - /url: https://siape.veta.naver.com/fxclick?eu=EU10043570&calp=-&oj=9gPJTdEI4gHf40n3ktJ9%2FPj6PeJgP4xFsbeYUb7m9hubTCKAv6zHzWx%2FhcG054wnDKPlpe8g0UzlUFIhRktEZl5I0f5gNs4j1z1uWpb1dBa1uPpqpxZKJOhDlvS3zE0bD4bjPyZd2eU&ac=9346275&src=8310138&br=5014069&evtcd=P901&x_ti=1507&tb=&oid=&sid1=&sid2=&rk=bNmPS3KXdl47JSdM2pCOqQ&eltts=NuK7QTGiPSz%2FZNI2C78HPw%3D%3D&brs=Y&
+              - img "광고 이미지" [ref=f6e5]
+              - generic [ref=f6e6]:
+                - strong [ref=f6e7]: 안양만안경찰서
+                - strong [ref=f6e8]: 청소년 중독성 범죄 자진신고
+                - generic [ref=f6e9]: 11. 16.~12. 15.
+                - generic [ref=f6e10]: 지금 멈춰야 내일이 있습니다!
+        - generic [ref=e765]:
+          - heading [level=3] [ref=e767]:
+            - link "공지사항" [ref=e768] [cursor=pointer]:
+              - /url: https://www.naver.com/NOTICE
+          - link "서비스 전체보기" [ref=e769] [cursor=pointer]:
+            - /url: /more.html
+        - generic [ref=e770]:
+          - generic [ref=e771]:
+            - generic [ref=e772]:
+              - heading "Partners" [level=3] [ref=e773]
+              - link "네이버애즈" [ref=e774] [cursor=pointer]:
+                - /url: https://naver.me/FJO6jm6w
+              - link "스마트스토어센터" [ref=e775] [cursor=pointer]:
+                - /url: https://naver.me/GsBOYhte
+              - link "스마트플레이스" [ref=e776] [cursor=pointer]:
+                - /url: https://naver.me/FRoWm3Ei
+              - link "비즈니스 스쿨" [ref=e777] [cursor=pointer]:
+                - /url: https://naver.me/5K6OWByt
+              - link "네이버 임팩트" [ref=e778] [cursor=pointer]:
+                - /url: https://naver.me/551yFEFD
+            - generic [ref=e779]:
+              - heading "Developers" [level=3] [ref=e780]
+              - link "네이버 개발자 센터" [ref=e781] [cursor=pointer]:
+                - /url: https://developers.naver.com/
+              - link "오픈 API" [ref=e782] [cursor=pointer]:
+                - /url: https://developers.naver.com/docs/common/openapiguide/#/apilist.md
+              - link "오픈소스" [ref=e783] [cursor=pointer]:
+                - /url: https://naver.github.io/
+              - link "네이버 D2" [ref=e784] [cursor=pointer]:
+                - /url: https://d2.naver.com/
+              - link "네이버 D2SF" [ref=e785] [cursor=pointer]:
+                - /url: http://d2startup.com/
+              - link "네이버 랩스" [ref=e786] [cursor=pointer]:
+                - /url: https://www.naverlabs.com/
+          - generic [ref=e787]:
+            - generic [ref=e788]:
+              - link [ref=e789] [cursor=pointer]:
+                - /url: http://whale.naver.com/
+                - img "웨일 브라우저" [ref=e790]
+              - generic [ref=e791]:
+                - strong [ref=e792]: 웨일 브라우저
+                - link "이용안내" [ref=e793] [cursor=pointer]:
+                  - /url: http://whale.naver.com/
+            - generic [ref=e794]:
+              - link [ref=e795] [cursor=pointer]:
+                - /url: https://www.navercorp.com
+                - img "기업 사이트" [ref=e796]
+              - generic [ref=e797]:
+                - strong [ref=e798]: 기업 사이트
+                - link "바로가기" [ref=e799] [cursor=pointer]:
+                  - /url: https://www.navercorp.com
+        - generic [ref=e800]:
+          - heading "네이버 정책 및 약관" [level=3] [ref=e801]
+          - list [ref=e802]:
+            - listitem [ref=e803]:
+              - link "회사소개" [ref=e804] [cursor=pointer]:
+                - /url: https://www.navercorp.com/
+            - listitem [ref=e805]:
+              - link "인재채용" [ref=e806] [cursor=pointer]:
+                - /url: https://recruit.navercorp.com/
+            - listitem [ref=e807]:
+              - link "제휴제안" [ref=e808] [cursor=pointer]:
+                - /url: https://www.navercorp.com/company/partnership
+            - listitem [ref=e809]:
+              - link "이용약관" [ref=e810] [cursor=pointer]:
+                - /url: https://www.naver.com/policy/service.html
+            - listitem [ref=e811]:
+              - link [ref=e812] [cursor=pointer]:
+                - /url: https://www.naver.com/policy/privacy.html
+                - strong [ref=e813]: 개인정보처리방침
+            - listitem [ref=e814]:
+              - link "청소년보호정책" [ref=e815] [cursor=pointer]:
+                - /url: https://www.naver.com/policy/youthpolicy.html
+            - listitem [ref=e816]:
+              - link "네이버 정책" [ref=e817] [cursor=pointer]:
+                - /url: https://policy.naver.com/policy/service_group.html
+            - listitem [ref=e818]:
+              - link "고객센터" [ref=e819] [cursor=pointer]:
+                - /url: https://help.naver.com/
+          - link "ⓒ NAVER Corp." [ref=e821] [cursor=pointer]:
+            - /url: https://www.navercorp.com/

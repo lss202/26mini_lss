@@ -1,0 +1,1229 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e5]:
+      - link "본문으로 바로가기" [ref=e6] [cursor=pointer]:
+        - /url: "#content"
+      - generic [ref=e8]:
+        - generic [ref=e9]:
+          - link "매일 3번 리워드 뽑기 추가적립 기회를 확인하세요 지금 확인" [ref=e10] [cursor=pointer]:
+            - /url: https://plus-store.naver.com/PoFq/8azgiozw
+            - generic [ref=e11]:
+              - generic [ref=e12]: 매일 3번 리워드 뽑기
+              - generic [ref=e13]: 추가적립 기회를 확인하세요
+            - generic [ref=e14]: 지금 확인
+          - button "배너 닫기" [ref=e15] [cursor=pointer]
+        - generic [ref=e19]:
+          - generic [ref=e21]:
+            - heading [level=1] [ref=e24]:
+              - link "네이버플러스 스토어" [ref=e25] [cursor=pointer]:
+                - /url: https://shopping.naver.com/ns/home
+            - generic [ref=e32]:
+              - button "검색"
+              - button "장바구니" [ref=e34] [cursor=pointer]
+          - generic [ref=e40]:
+            - generic [ref=e44]: 검색어 입력
+            - textbox "검색어 입력" [ref=e45]:
+              - /placeholder: 검색어를 입력해 주세요
+      - button "맨위로가기" [disabled] [ref=e48] [cursor=pointer]
+      - generic [ref=e53]:
+        - link "홈 선택됨" [ref=e54] [cursor=pointer]:
+          - /url: https://shopping.naver.com/ns/home
+          - generic [ref=e57]: 홈
+          - generic [ref=e58]: 선택됨
+        - button "카테고리" [ref=e59] [cursor=pointer]
+        - button "검색" [ref=e63] [cursor=pointer]
+        - link "마이쇼핑" [ref=e67] [cursor=pointer]:
+          - /url: https://shopping.naver.com/my/home
+        - button "네이버" [ref=e72] [cursor=pointer]
+    - generic [ref=e82]:
+      - generic [ref=e83]:
+        - generic [ref=e85]:
+          - generic [ref=e87]:
+            - button "자동 재생 정지" [ref=e88] [cursor=pointer]
+            - generic [ref=e92]:
+              - generic [ref=e93]: 배너 번호지표
+              - generic [ref=e94]:
+                - generic [ref=e95]: 현재 배너
+                - text: "1"
+                - generic [ref=e96]: 페이지
+              - text: /
+              - generic [ref=e97]: 전체 배너
+              - text: "24"
+              - generic [ref=e98]: 페이지
+          - list [ref=e100]:
+            - listitem [ref=e101]:
+              - generic [ref=e102]:
+                - img "샤넬 가장 특별한 마음을 담은 선물" [ref=e104]
+                - generic [ref=e105]:
+                  - strong [ref=e106]:
+                    - generic [ref=e107]: CHANEL
+                    - generic [ref=e108]: 홀리데이 컬렉션
+                  - paragraph [ref=e109]: 단 하루 특별 혜택
+                - link "샤넬 가장 특별한 마음을 담은 선물 CHANEL 홀리데이 컬렉션 단 하루 특별 혜택 자세히 보러 가기" [ref=e110] [cursor=pointer]:
+                  - /url: https://shopping.naver.com/highend/beauty
+                  - generic [ref=e111]: 자세히 보러 가기
+            - listitem [ref=e112]:
+              - generic [ref=e113]:
+                - img "스포츠 블랙프라이데이" [ref=e115]
+                - generic [ref=e116]:
+                  - img "스포츠메가위크" [ref=e118]
+                  - paragraph [ref=e119]: 스포츠 블랙프라이데이
+                  - list [ref=e120]:
+                    - listitem [ref=e121]:
+                      - img "[스노우피크 어패럴] 랜드 여성 후드 경량 다운 자켓 (S26WWGDJ51)" [ref=e123]
+                    - listitem [ref=e124]:
+                      - img "디스커버리 남성 숏패딩 다운패딩 올튼 DMDJ5K056" [ref=e126]
+                - link "스포츠 블랙프라이데이 스포츠메가위크 스포츠 블랙프라이데이 [스노우피크 어패럴] 랜드 여성 후드 경량 다운 자켓 (S26WWGDJ51) 디스커버리 남성 숏패딩 다운패딩 올튼 DMDJ5K056 자세히 보러 가기" [ref=e127] [cursor=pointer]:
+                  - /url: https://shopping.naver.com/event/6abb8884d466d222314b8c8b
+                  - generic [ref=e128]: 자세히 보러 가기
+            - listitem [ref=e129]:
+              - generic [ref=e130]:
+                - generic [ref=e132]:
+                  - img "주말 배송" [ref=e134]
+                  - paragraph [ref=e135]: 배송 걱정 없는 주말 선착순 혜택
+                - link "주말 배송 배송 걱정 없는 주말 선착순 혜택 자세히 보러 가기" [ref=e136] [cursor=pointer]:
+                  - /url: https://mkt.naver.com/p1/atrb?channel_id=nps_homebanner_app&campaign_id=2607-shopping-024&target=https%3A%2F%2Fshopping.naver.com%2Fevent%2F6ae922e1a231930f2ae0c826%3Fdtm_source%3Dnps_homebanner_app%26dtm_medium%3Dmktatrb%26dtm_campaign%3D2607-shopping-024
+                  - generic [ref=e137]: 자세히 보러 가기
+            - listitem [ref=e138]:
+              - generic [ref=e139]:
+                - generic [ref=e141]:
+                  - strong [ref=e142]:
+                    - generic [ref=e143]: 매일 11시, 오늘끝딜
+                  - paragraph [ref=e144]: 무료배송에 최대 혜택까지!
+                  - list [ref=e145]:
+                    - listitem [ref=e146]:
+                      - img "낭만부부 치즈 몽땅 떡볶이 밀키트 옛날 어린시절 떡복이 500g 2봉" [ref=e148]
+                    - listitem [ref=e149]:
+                      - img "[훈장골] 총2kg (500g x 4팩) 갈비명가 양념 돼지왕구이 밀키트" [ref=e151]
+                - link "매일 11시, 오늘끝딜 무료배송에 최대 혜택까지! 낭만부부 치즈 몽땅 떡볶이 밀키트 옛날 어린시절 떡복이 500g 2봉 [훈장골] 총2kg (500g x 4팩) 갈비명가 양념 돼지왕구이 밀키트 자세히 보러 가기" [ref=e152] [cursor=pointer]:
+                  - /url: https://shopping.naver.com/promotion
+                  - generic [ref=e153]: 자세히 보러 가기
+            - listitem [ref=e154]:
+              - generic [ref=e155]:
+                - generic [ref=e157]:
+                  - strong [ref=e158]:
+                    - generic [ref=e159]: 겨울 스포츠 인기템
+                    - generic [ref=e160]: 빠르게 N배송!
+                  - paragraph [ref=e161]: 매일 10% 선착순 쿠폰
+                - link "겨울 스포츠 인기템 빠르게 N배송! 매일 10% 선착순 쿠폰 자세히 보러 가기" [ref=e162] [cursor=pointer]:
+                  - /url: https://shopping.naver.com/event/6abdc3876bd75204c2ac2bcb
+                  - generic [ref=e163]: 자세히 보러 가기
+            - listitem [ref=e164]:
+              - generic [ref=e165]:
+                - generic [ref=e167]:
+                  - strong [ref=e168]:
+                    - generic [ref=e169]: TOP브랜드 초특가전
+                  - paragraph [ref=e170]: 오늘의 대표브랜드 헤일리온
+                  - list [ref=e171]:
+                    - listitem [ref=e172]:
+                      - img "[슈퍼적립][국내생산/광폭] 크리넥스 데코&소프트 와이드 화이트 33m 24롤, 2팩" [ref=e174]
+                    - listitem [ref=e175]:
+                      - img "[한정판] 카누 바리스타 전용캡슐 위스퍼드 캐롤, 10개입, 4개" [ref=e177]
+                - link "TOP브랜드 초특가전 오늘의 대표브랜드 헤일리온 [슈퍼적립][국내생산/광폭] 크리넥스 데코&소프트 와이드 화이트 33m 24롤, 2팩 [한정판] 카누 바리스타 전용캡슐 위스퍼드 캐롤, 10개입, 4개 자세히 보러 가기" [ref=e178] [cursor=pointer]:
+                  - /url: https://mkt.naver.com/p1/atrb?channel_id=newsp_mohome&campaign_id=2603-shopping-016&target=https%3A%2F%2Fshopping.naver.com%2Ffesta%2Fonsale%2F699ceb9398f1530c6f40ef49%3Fdtm_source%3Dnewsp_mohome%26dtm_medium%3Dmktatrb%26dtm_campaign%3D2603-shopping-016
+                  - generic [ref=e179]: 자세히 보러 가기
+            - listitem [ref=e180]:
+              - generic [ref=e181]:
+                - generic [ref=e183]:
+                  - strong [ref=e184]:
+                    - generic [ref=e185]: 설레는 크리스마스
+                  - paragraph [ref=e186]: 트리부터 소품까지!
+                  - list [ref=e187]:
+                    - listitem [ref=e188]:
+                      - img "아티파티 2way 호텔식 미니트리 크리스마스 팟트리 PE100 45cm 커버포함 소형" [ref=e190]
+                    - listitem [ref=e191]:
+                      - img "아티파티 PE100 스칸디 대형 슬림 팟트리 화분포함 무장식 크리스마스 트리나무" [ref=e193]
+                - link "설레는 크리스마스 트리부터 소품까지! 아티파티 2way 호텔식 미니트리 크리스마스 팟트리 PE100 45cm 커버포함 소형 아티파티 PE100 스칸디 대형 슬림 팟트리 화분포함 무장식 크리스마스 트리나무 자세히 보러 가기" [ref=e194] [cursor=pointer]:
+                  - /url: https://shopping.naver.com/event/6acde8996bd75204c2b90269
+                  - generic [ref=e195]: 자세히 보러 가기
+            - listitem [ref=e196]:
+              - generic [ref=e197]:
+                - generic [ref=e199]:
+                  - strong [ref=e200]:
+                    - generic [ref=e201]: 노크잇
+                    - generic [ref=e202]: KNOCKDOWN
+                  - paragraph [ref=e203]: 1년 중 최대 할인 마지막 득템 찬스
+                - link "노크잇 KNOCKDOWN 1년 중 최대 할인 마지막 득템 찬스 자세히 보러 가기" [ref=e204] [cursor=pointer]:
+                  - /url: https://shopping.naver.com/event/groups/6ae2ae21f1b8f355639e4999
+                  - generic [ref=e205]: 자세히 보러 가기
+            - listitem [ref=e206]:
+              - generic [ref=e207]:
+                - generic [ref=e209]:
+                  - strong [ref=e210]:
+                    - generic [ref=e211]: 신성한위크
+                  - paragraph [ref=e212]: 겨울 시즌 역대급 최대 할인
+                  - list [ref=e213]:
+                    - listitem [ref=e214]:
+                      - img "지오지아 26FW 울 캐시미어 코트 2종" [ref=e216]
+                    - listitem [ref=e217]:
+                      - img "탑텐 남성 ON AIR 플레인 터틀넥 스웨터_MSF4EU1921" [ref=e219]
+                - link "신성한위크 겨울 시즌 역대급 최대 할인 지오지아 26FW 울 캐시미어 코트 2종 탑텐 남성 ON AIR 플레인 터틀넥 스웨터_MSF4EU1921 자세히 보러 가기" [ref=e220] [cursor=pointer]:
+                  - /url: https://shopping.naver.com/event/6ac5b59a14c78778b154dfb7
+                  - generic [ref=e221]: 자세히 보러 가기
+            - listitem [ref=e222]:
+              - generic [ref=e223]:
+                - generic [ref=e225]:
+                  - strong [ref=e226]:
+                    - generic [ref=e227]: 레저X테니스
+                  - paragraph [ref=e228]: THE SIX 매치와 함께하는 이벤트
+                  - list [ref=e229]:
+                    - listitem [ref=e230]:
+                      - img "요넥스 테니스화 소닉케이지 올코트 와이드 공용 여성 2025 2026 SONICAGE" [ref=e232]
+                    - listitem [ref=e233]:
+                      - img "요넥스 테니스화 AD 엑셀 2026 클레이코트 와이드 공용 SHT-AAWGEX AD-ACCEL" [ref=e235]
+                - link "레저X테니스 THE SIX 매치와 함께하는 이벤트 요넥스 테니스화 소닉케이지 올코트 와이드 공용 여성 2025 2026 SONICAGE 요넥스 테니스화 AD 엑셀 2026 클레이코트 와이드 공용 SHT-AAWGEX AD-ACCEL 자세히 보러 가기" [ref=e236] [cursor=pointer]:
+                  - /url: https://shopping.naver.com/event/6aeadd5e99587a3115c3bf32
+                  - generic [ref=e237]: 자세히 보러 가기
+            - listitem [ref=e238]:
+              - generic [ref=e239]:
+                - generic [ref=e241]:
+                  - strong [ref=e242]:
+                    - generic [ref=e243]: 잡화 TOP 셀러전
+                  - paragraph [ref=e244]: 한정기간 10% 쿠폰 혜택
+                  - list [ref=e245]:
+                    - listitem [ref=e246]:
+                      - img "[락포트] 여성 데스틴 첼시 BLACK (RW0262)" [ref=e248]
+                    - listitem [ref=e249]:
+                      - img "[락포트] 여성 앤 첼시 BLACK (RW0260)" [ref=e251]
+                - link "잡화 TOP 셀러전 한정기간 10% 쿠폰 혜택 [락포트] 여성 데스틴 첼시 BLACK (RW0262) [락포트] 여성 앤 첼시 BLACK (RW0260) 자세히 보러 가기" [ref=e252] [cursor=pointer]:
+                  - /url: https://shopping.naver.com/event/6ac5f15f6bd75204c2b220ab
+                  - generic [ref=e253]: 자세히 보러 가기
+            - listitem [ref=e254]:
+              - generic [ref=e255]:
+                - generic [ref=e257]:
+                  - strong [ref=e258]:
+                    - generic [ref=e259]: 겨울맞이 난방가전
+                  - paragraph [ref=e260]: 따뜻한 겨울을 위한 필수템
+                  - list [ref=e261]:
+                    - listitem [ref=e262]:
+                      - img "귀뚜라미 카본매트 탄소 전기매트 KMF-11 싱글 온열매트 전기요 캠핑 리모컨" [ref=e264]
+                    - listitem [ref=e265]:
+                      - img "몽비오스 전기매트 카본 탄소 거실 전기장판 카페트매트 중형 IoT 콰이어트룸 27년형" [ref=e267]
+                - link "겨울맞이 난방가전 따뜻한 겨울을 위한 필수템 귀뚜라미 카본매트 탄소 전기매트 KMF-11 싱글 온열매트 전기요 캠핑 리모컨 몽비오스 전기매트 카본 탄소 거실 전기장판 카페트매트 중형 IoT 콰이어트룸 27년형 자세히 보러 가기" [ref=e268] [cursor=pointer]:
+                  - /url: https://shopping.naver.com/event/6acc279207b88360a28046e5
+                  - generic [ref=e269]: 자세히 보러 가기
+            - listitem [ref=e270]:
+              - generic [ref=e271]:
+                - generic [ref=e273]:
+                  - strong [ref=e274]:
+                    - generic [ref=e275]: 인텔 코어 울트라
+                  - paragraph [ref=e276]: 더 빠르고 강력하게
+                  - list [ref=e277]:
+                    - listitem [ref=e278]:
+                      - img "베이직스 노트북 베이직북16 울트라5 사무용 업무용 고성능 영상편집 게이밍 AI 주식용" [ref=e280]
+                    - listitem [ref=e281]:
+                      - img "[287만]LG그램프로 16ZD90U-KX7BK 32GB 512GB" [ref=e283]
+                - link "인텔 코어 울트라 더 빠르고 강력하게 베이직스 노트북 베이직북16 울트라5 사무용 업무용 고성능 영상편집 게이밍 AI 주식용 [287만]LG그램프로 16ZD90U-KX7BK 32GB 512GB 자세히 보러 가기" [ref=e284] [cursor=pointer]:
+                  - /url: https://shopping.naver.com/event/6abb4ec30390045c9a6c8869
+                  - generic [ref=e285]: 자세히 보러 가기
+            - listitem [ref=e286]:
+              - generic [ref=e287]:
+                - generic [ref=e289]:
+                  - strong [ref=e290]:
+                    - generic [ref=e291]: 먼슬리 패션 베스트
+                  - paragraph [ref=e292]: 주목할 만한 이달의 인기 아이템
+                  - list [ref=e293]:
+                    - listitem [ref=e294]:
+                      - img "[아테즈] AERO 테크 후드 경량 패딩 자켓" [ref=e296]
+                    - listitem [ref=e297]:
+                      - img "NEW LOGO EMIS CAP(RENEWAL)-NAVY" [ref=e299]
+                - link "먼슬리 패션 베스트 주목할 만한 이달의 인기 아이템 [아테즈] AERO 테크 후드 경량 패딩 자켓 NEW LOGO EMIS CAP(RENEWAL)-NAVY 자세히 보러 가기" [ref=e300] [cursor=pointer]:
+                  - /url: https://shopping.naver.com/event/6ae00e7e372af778e5ea52b5
+                  - generic [ref=e301]: 자세히 보러 가기
+            - listitem [ref=e302]:
+              - generic [ref=e303]:
+                - generic [ref=e305]:
+                  - strong [ref=e306]:
+                    - generic [ref=e307]: 원하는 날 희망일 배송
+                  - paragraph [ref=e308]: 약속한 날 도착&설치까지 보장
+                  - list [ref=e309]:
+                    - listitem [ref=e310]:
+                      - img "더매직 허리 환자가 만든 국내생산 포켓스프링 매트리스 28cm, Q(퀸), 미디엄하드" [ref=e312]
+                    - listitem [ref=e313]:
+                      - img "[리뷰이벤트] 까사미아 캄포 구스30 슬림 소파 스툴포함, 아이보리, 4인용" [ref=e315]
+                - link "원하는 날 희망일 배송 약속한 날 도착&설치까지 보장 더매직 허리 환자가 만든 국내생산 포켓스프링 매트리스 28cm, Q(퀸), 미디엄하드 [리뷰이벤트] 까사미아 캄포 구스30 슬림 소파 스툴포함, 아이보리, 4인용 자세히 보러 가기" [ref=e316] [cursor=pointer]:
+                  - /url: https://shopping.naver.com/event/6ab35688f4d485672885d7a3
+                  - generic [ref=e317]: 자세히 보러 가기
+            - listitem [ref=e318]:
+              - generic [ref=e319]:
+                - generic [ref=e321]:
+                  - strong [ref=e322]:
+                    - generic [ref=e323]: 인기 푸드 빅세일
+                  - paragraph [ref=e324]: 일별 최대 50% 할인
+                  - list [ref=e325]:
+                    - listitem [ref=e326]:
+                      - img "[광동 직영] 삼다수 무라벨 2L 6개+6개 (총 12개) (유무라벨 랜덤발송)" [ref=e328]
+                    - listitem [ref=e329]:
+                      - img "테이크핏 맥스 버라이어티팩 250ml, 20개" [ref=e331]
+                - link "인기 푸드 빅세일 일별 최대 50% 할인 [광동 직영] 삼다수 무라벨 2L 6개+6개 (총 12개) (유무라벨 랜덤발송) 테이크핏 맥스 버라이어티팩 250ml, 20개 자세히 보러 가기" [ref=e332] [cursor=pointer]:
+                  - /url: https://mkt.naver.com/p1/atrb?channel_id=newsp_mohome&campaign_id=2611-shopping-016&material=hotdeal_internal_shopping&target=https%3A%2F%2Fshopping.naver.com%2Fevent%2F6ac7321c6bd75204c2b3f775%3Fdtm_detail%3Dhotdeal_internal_shopping%26dtm_source%3Dnewsp_mohome%26dtm_medium%3Dmktatrb%26dtm_campaign%3D2611-shopping-016
+                  - generic [ref=e333]: 자세히 보러 가기
+            - listitem [ref=e334]:
+              - generic [ref=e335]:
+                - generic [ref=e337]:
+                  - strong [ref=e338]:
+                    - generic [ref=e339]: 여행용품대전
+                  - paragraph [ref=e340]: 인기 캐리어&선착순 20% 쿠폰
+                  - list [ref=e341]:
+                    - listitem [ref=e342]:
+                      - img "론 1+1 캐리어 2종세트 유럽여행 큰 대형 연예인 PC 5박6일 트렁크" [ref=e344]
+                    - listitem [ref=e345]:
+                      - img "[네이버단독] 만다리나덕 크로스백 HUNTER LIT99651" [ref=e347]
+                - link "여행용품대전 인기 캐리어&선착순 20% 쿠폰 론 1+1 캐리어 2종세트 유럽여행 큰 대형 연예인 PC 5박6일 트렁크 [네이버단독] 만다리나덕 크로스백 HUNTER LIT99651 자세히 보러 가기" [ref=e348] [cursor=pointer]:
+                  - /url: https://shopping.naver.com/event/6ac5f0f107b88360a27c337a
+                  - generic [ref=e349]: 자세히 보러 가기
+            - listitem [ref=e350]:
+              - generic [ref=e351]:
+                - generic [ref=e353]:
+                  - strong [ref=e354]:
+                    - generic [ref=e355]: 설레는 연말
+                    - generic [ref=e356]: 전국 숙소 모아보기
+                  - paragraph [ref=e357]: 선착순 10% / 7% 쿠폰
+                - link "설레는 연말 전국 숙소 모아보기 선착순 10% / 7% 쿠폰 자세히 보러 가기" [ref=e358] [cursor=pointer]:
+                  - /url: https://shopping.naver.com/event/6afbbdca75b4ac3a5c5acc36
+                  - generic [ref=e359]: 자세히 보러 가기
+            - listitem [ref=e360]:
+              - generic [ref=e361]:
+                - generic [ref=e363]:
+                  - img "네이버여행 슈퍼위크" [ref=e365]
+                  - paragraph [ref=e366]: 여행 초특가 대방출 ~11.29
+                - link "네이버여행 슈퍼위크 여행 초특가 대방출 ~11.29 자세히 보러 가기" [ref=e367] [cursor=pointer]:
+                  - /url: https://shopping.naver.com/festa/onsale/692848786f1afd11fcaf4ce4
+                  - generic [ref=e368]: 자세히 보러 가기
+            - listitem [ref=e369]:
+              - generic [ref=e370]:
+                - generic [ref=e372]:
+                  - strong [ref=e373]:
+                    - generic [ref=e374]: 라이프위크 OPEN
+                    - generic [ref=e375]: 인기 리빙&주방템
+                  - paragraph [ref=e376]: 10% 선착순 쿠폰 놓치지 마세요!
+                - link "라이프위크 OPEN 인기 리빙&주방템 10% 선착순 쿠폰 놓치지 마세요! 자세히 보러 가기" [ref=e377] [cursor=pointer]:
+                  - /url: https://shopping.naver.com/event/6ad72d1d372af778e5c311fd
+                  - generic [ref=e378]: 자세히 보러 가기
+            - listitem [ref=e379]:
+              - generic [ref=e380]:
+                - generic [ref=e382]:
+                  - img "엔배송 번쩍 위크" [ref=e384]
+                  - paragraph [ref=e385]: 반짝 하는 할인, 번쩍 오는 배송
+                - link "엔배송 번쩍 위크 반짝 하는 할인, 번쩍 오는 배송 자세히 보러 가기" [ref=e386] [cursor=pointer]:
+                  - /url: https://shopping.naver.com/event/6ac6fd3e07b88360a27d3186
+                  - generic [ref=e387]: 자세히 보러 가기
+            - listitem [ref=e388]:
+              - generic [ref=e389]:
+                - generic [ref=e391]:
+                  - img "슈퍼적립" [ref=e393]
+                  - paragraph [ref=e394]: 놓칠 수 없는 10% 적립 특가
+                - link "슈퍼적립 놓칠 수 없는 10% 적립 특가 자세히 보러 가기" [ref=e395] [cursor=pointer]:
+                  - /url: https://mkt.naver.com/p1/atrb?channel_id=newsp_mohome&campaign_id=2502-shopping-008&material=261125_living&target=https%3A%2F%2Fshopping.naver.com%2Fsuper-point%2Fhome%3Fdtm_detail%3D261125_living%26dtm_source%3Dnewsp_mohome%26dtm_medium%3Dmktatrb%26dtm_campaign%3D2502-shopping-008
+                  - generic [ref=e396]: 자세히 보러 가기
+            - listitem [ref=e397]:
+              - generic [ref=e398]:
+                - generic [ref=e400]:
+                  - strong [ref=e401]:
+                    - generic [ref=e402]: 장보기하고
+                    - generic [ref=e403]: 포인트 적립 받기
+                  - paragraph [ref=e404]: 컬리N마트
+                - link "장보기하고 포인트 적립 받기 컬리N마트 자세히 보러 가기" [ref=e405] [cursor=pointer]:
+                  - /url: https://mkt.naver.com/p1/atrb?channel_id=newsp_mohome&campaign_id=2605-shopping-015&target=https%3A%2F%2Fmkt.naver.com%2Fkurlynmart_new%3Fdtm_source%3Dnewsp_mohome%26dtm_medium%3Dmktatrb%26dtm_campaign%3D2605-shopping-015
+                  - generic [ref=e406]: 자세히 보러 가기
+            - listitem [ref=e407]:
+              - generic [ref=e408]:
+                - img "김장대전 김장, 김치 선착순 쿠폰 받기" [ref=e410]
+                - generic [ref=e411]:
+                  - img "김장대전" [ref=e413]
+                  - paragraph [ref=e414]: 김장, 김치 선착순 쿠폰 받기
+                  - list [ref=e415]:
+                    - listitem [ref=e416]:
+                      - img "[김장대전] 해썹 절임배추 강원도 고랭지 영월 평창 절인배추 김장 양념 세트 20kg" [ref=e418]
+                    - listitem [ref=e419]:
+                      - img "청담채 괴산 절임배추20kg 90일배추 국산 천일염으로 절인" [ref=e421]
+                - link "김장대전 김장, 김치 선착순 쿠폰 받기 김장대전 김장, 김치 선착순 쿠폰 받기 [김장대전] 해썹 절임배추 강원도 고랭지 영월 평창 절인배추 김장 양념 세트 20kg 청담채 괴산 절임배추20kg 90일배추 국산 천일염으로 절인 자세히 보러 가기" [ref=e422] [cursor=pointer]:
+                  - /url: https://mkt.naver.com/p1/atrb?channel_id=newsp_mohome&campaign_id=2611-shopping-005&target=https%3A%2F%2Fshopping.naver.com%2Fevent%2F6ad72776e8740741dce48058%3Fdtm_source%3Dnewsp_mohome%26dtm_medium%3Dmktatrb%26dtm_campaign%3D2611-shopping-005
+                  - generic [ref=e423]: 자세히 보러 가기
+        - generic [ref=e424]:
+          - paragraph [ref=e428]:
+            - emphasis [ref=e429]: 로그인
+            - text: 하고 맞춤 혜택 받으세요
+          - button "로그인하기" [ref=e430] [cursor=pointer]
+      - list [ref=e436]:
+        - listitem [ref=e437]:
+          - link "주말배송" [ref=e438] [cursor=pointer]:
+            - /url: https://mkt.naver.com/p1/atrb?channel_id=ns_quick&campaign_id=2607-shopping-024&target=https%3A%2F%2Fshopping.naver.com%2Fevent%2F6ae922e1a231930f2ae0c826%3Fdtm_source%3Dns_quick%26dtm_medium%3Dmktatrb%26dtm_campaign%3D2607-shopping-024
+        - listitem [ref=e441]:
+          - link "스포츠블프" [ref=e442] [cursor=pointer]:
+            - /url: https://shopping.naver.com/event/6aed38e599587a3115ce183c
+        - listitem [ref=e445]:
+          - link "오늘리워드" [ref=e446] [cursor=pointer]:
+            - /url: https://mkt.naver.com/p1/atrb?channel_id=ns_quick&campaign_id=2606-shopping-018&target=https%3A%2F%2Fpages.shopping.naver.com%2Fevent%2Freward%3Fdtm_source%3Dns_quick%26dtm_medium%3Dmktatrb%26dtm_campaign%3D2606-shopping-018
+        - listitem [ref=e449]:
+          - link "오늘끝딜" [ref=e450] [cursor=pointer]:
+            - /url: https://mkt.naver.com/p1/atrb?channel_id=ns_quick&campaign_id=2602-shopping-013&material=13752725945&target=https%3A%2F%2Fshopping.naver.com%2Fpromotion%3Ftype%3DWAFFLE%26index%3D0%26dtm_detail%3D13752725945%26dtm_source%3Dns_quick%26dtm_medium%3Dmktatrb%26dtm_campaign%3D2602-shopping-013
+        - listitem [ref=e453]:
+          - link "컬리N마트" [ref=e454] [cursor=pointer]:
+            - /url: https://shopping.naver.com/kurlynmart/home
+        - listitem [ref=e457]:
+          - link "노크잇" [ref=e458] [cursor=pointer]:
+            - /url: https://shopping.naver.com/knockit/home
+        - listitem [ref=e461]:
+          - link "지금배달" [ref=e462] [cursor=pointer]:
+            - /url: https://shopping.naver.com/market/home
+        - listitem [ref=e465]:
+          - link "슈퍼특가" [ref=e466] [cursor=pointer]:
+            - /url: https://shopping.naver.com/event/6ad1e2c672af0a691fd0ebed
+        - listitem [ref=e469]:
+          - link "실시간랭킹" [ref=e470] [cursor=pointer]:
+            - /url: https://shopping.naver.com/promotion?type=RANKING
+        - listitem [ref=e473]:
+          - link "쇼핑라이브" [ref=e474] [cursor=pointer]:
+            - /url: https://shoppinglive.naver.com/home
+        - listitem [ref=e477]:
+          - link "N배송특가" [ref=e478] [cursor=pointer]:
+            - /url: https://shopping.naver.com/event/6ac6fd3e07b88360a27d3186
+        - listitem [ref=e481]:
+          - link "N여행핫딜" [ref=e482] [cursor=pointer]:
+            - /url: https://shopping.naver.com/festa/onsale/692848786f1afd11fcaf4ce4
+        - listitem [ref=e485]:
+          - link "슈퍼적립" [ref=e486] [cursor=pointer]:
+            - /url: https://shopping.naver.com/super-point/home
+        - listitem [ref=e489]:
+          - link "하이엔드" [ref=e490] [cursor=pointer]:
+            - /url: https://shopping.naver.com/highend/home
+        - listitem [ref=e493]:
+          - link "패션타운" [ref=e494] [cursor=pointer]:
+            - /url: https://shopping.naver.com/window/main/fashion-group
+        - listitem [ref=e497]:
+          - link "나란히가게" [ref=e498] [cursor=pointer]:
+            - /url: https://shopping.naver.com/festa/onsale/643f57faa50dc72573b5dfa6
+        - listitem [ref=e501]:
+          - link "선물샵" [ref=e502] [cursor=pointer]:
+            - /url: https://shopping.naver.com/gift/home
+        - listitem [ref=e505]:
+          - link "해외직구" [ref=e506] [cursor=pointer]:
+            - /url: https://shopping.naver.com/event/6abb4a21d466d222314a9e60
+        - listitem [ref=e509]:
+          - link "베스트" [ref=e510] [cursor=pointer]:
+            - /url: https://snxbest.naver.com/home
+        - listitem [ref=e513]:
+          - button "전체보기" [ref=e514] [cursor=pointer]
+      - generic [ref=e521]:
+        - generic [ref=e522]:
+          - heading "오늘의 행사 놓치지 마세요!" [level=3] [ref=e523]
+          - link "전체보기" [ref=e525] [cursor=pointer]:
+            - /url: https://shopping.naver.com/promotion?type=RANKING
+        - generic [ref=e528]:
+          - list [ref=e529]:
+            - listitem [ref=e530]:
+              - generic [ref=e531]:
+                - strong [ref=e536]: 브랜드DAY
+                - strong [ref=e538]: 언더아머 ~68% 세일+전 상품 무배
+                - link "브랜드DAY 언더아머 ~68% 세일+전 상품 무배 상세페이지 바로가기" [ref=e539] [cursor=pointer]:
+                  - /url: https://shopping.naver.com/event/6acde51a07b88360a283dcb0
+                  - generic [ref=e540]: 상세페이지 바로가기
+            - listitem [ref=e541]:
+              - generic [ref=e542]:
+                - strong [ref=e547]:
+                  - emphasis [ref=e548]: NEW
+                  - text: 시야쥬 페이크 무스탕 블루종 공개
+                - link "NEW 시야쥬 페이크 무스탕 블루종 공개 상세페이지 바로가기" [ref=e549] [cursor=pointer]:
+                  - /url: https://shopping.naver.com/event/6acdc54a14c78778b15db37a
+                  - generic [ref=e550]: 상세페이지 바로가기
+            - listitem [ref=e551]:
+              - generic [ref=e552]:
+                - strong [ref=e557]: 오늘끝딜
+                - strong [ref=e559]: 치즈 떡볶이 밀키트 2봉 13,900원
+                - link "오늘끝딜 치즈 떡볶이 밀키트 2봉 13,900원 상세페이지 바로가기" [ref=e560] [cursor=pointer]:
+                  - /url: https://shopping.naver.com/promotion?type=WAFFLE&index=0&layerId=6afba10a07a3840841be12dd&itemGroupId=6b03f390f60c23634e4e1462&first=9511519851
+                  - generic [ref=e561]: 상세페이지 바로가기
+            - listitem [ref=e562]:
+              - generic [ref=e563]:
+                - strong [ref=e568]: 백화점가
+                - strong [ref=e570]: 비지트인뉴욕 핸드메이드 코트 22%↓
+                - link "백화점가 비지트인뉴욕 핸드메이드 코트 22%↓ 상세페이지 바로가기" [ref=e571] [cursor=pointer]:
+                  - /url: https://shopping.naver.com/event/6acd75da14c78778b15cebf9?layerId=6afd313e444ac3649652d991&itemGroupId=6afd319f75b4ac3a5c5ee1d0&first=13828483296
+                  - generic [ref=e572]: 상세페이지 바로가기
+            - listitem [ref=e573]:
+              - generic [ref=e574]:
+                - strong [ref=e579]:
+                  - emphasis [ref=e580]: 24시간만
+                  - text: 픽서 인기 라인업 ~51% 찬스
+                - link "24시간만 픽서 인기 라인업 ~51% 찬스 상세페이지 바로가기" [ref=e581] [cursor=pointer]:
+                  - /url: https://shopping.naver.com/event/6acdda8207b88360a283acbe
+                  - generic [ref=e582]: 상세페이지 바로가기
+            - listitem [ref=e583]:
+              - generic [ref=e584]:
+                - strong [ref=e589]:
+                  - emphasis [ref=e590]: 자정까지
+                  - text: 좋은느낌 ~55%↓+상품별 사은품
+                - link "자정까지 좋은느낌 ~55%↓+상품별 사은품 상세페이지 바로가기" [ref=e591] [cursor=pointer]:
+                  - /url: https://shopping.naver.com/event/6acdc9c914c78778b15dc0c1
+                  - generic [ref=e592]: 상세페이지 바로가기
+          - list [ref=e593]:
+            - listitem [ref=e594]:
+              - generic [ref=e595]:
+                - strong [ref=e600]:
+                  - emphasis [ref=e601]: 한정
+                  - text: 패딩 스커트 50% 특가 Get
+                - link "한정 패딩 스커트 50% 특가 Get 상세페이지 바로가기" [ref=e602] [cursor=pointer]:
+                  - /url: https://shopping.naver.com/event/6abb8884d466d222314b8c8b?layerId=6afbec046a03a20af6f52381&itemGroupId=6afbedfb07a3840841bf6d58&first=12552736646
+                  - generic [ref=e603]: 상세페이지 바로가기
+            - listitem [ref=e604]:
+              - generic [ref=e605]:
+                - strong [ref=e610]: 단하루
+                - strong [ref=e612]: 센텔리안24 다시없는 ~78% 가격파괴
+                - link "단하루 센텔리안24 다시없는 ~78% 가격파괴 상세페이지 바로가기" [ref=e613] [cursor=pointer]:
+                  - /url: https://shopping.naver.com/event/6aebe49c99587a3115c6cbf5
+                  - generic [ref=e614]: 상세페이지 바로가기
+            - listitem [ref=e615]:
+              - generic [ref=e616]:
+                - strong [ref=e621]: 슈퍼적립
+                - strong [ref=e623]: 드시모네 캡슐 플러스 2박스 47%↓
+                - link "슈퍼적립 드시모네 캡슐 플러스 2박스 47%↓ 상세페이지 바로가기" [ref=e624] [cursor=pointer]:
+                  - /url: https://shopping.naver.com/super-point/category?first=11810132964
+                  - generic [ref=e625]: 상세페이지 바로가기
+            - listitem [ref=e626]:
+              - generic [ref=e627]:
+                - strong [ref=e632]: 신상위크
+                - strong [ref=e634]: 디디에 두보 26FW X-MAS 출시
+                - link "신상위크 디디에 두보 26FW X-MAS 출시 상세페이지 바로가기" [ref=e635] [cursor=pointer]:
+                  - /url: https://shopping.naver.com/event/6acdc56314c78778b15db386
+                  - generic [ref=e636]: 상세페이지 바로가기
+            - listitem [ref=e637]:
+              - generic [ref=e638]:
+                - strong [ref=e643]: 주말배송
+                - strong [ref=e645]: 신세계푸드 마라탕 총 4팩 1만 원대
+                - link "주말배송 신세계푸드 마라탕 총 4팩 1만 원대 상세페이지 바로가기" [ref=e646] [cursor=pointer]:
+                  - /url: https://shopping.naver.com/event/6ae922e1a231930f2ae0c826?layerId=6ae922e1a231930f2ae0c859&itemGroupId=6ae922e1a231930f2ae0c88e&first=9737700017
+                  - generic [ref=e647]: 상세페이지 바로가기
+            - listitem [ref=e648]:
+              - generic [ref=e649]:
+                - strong [ref=e654]: 역대급
+                - strong [ref=e656]: 바디프랜드 최대 40만 포인트 증정
+                - link "역대급 바디프랜드 최대 40만 포인트 증정 상세페이지 바로가기" [ref=e657] [cursor=pointer]:
+                  - /url: https://shopping.naver.com/event/6acdcabb14c78778b15dc0f8
+                  - generic [ref=e658]: 상세페이지 바로가기
+      - generic [ref=e660]:
+        - generic [ref=e661]:
+          - heading "오늘만 이 가격 한정수량 특가" [level=3] [ref=e662]
+          - link "전체보기" [ref=e664] [cursor=pointer]:
+            - /url: https://shopping.naver.com/promotion
+        - generic [ref=e667]: 네플스 전용 특가 상품을 무료배송으로 만나보세요
+        - generic [ref=e669]:
+          - list [ref=e670]:
+            - listitem [ref=e671]:
+              - generic [ref=e672]:
+                - link "상세페이지 바로가기 17시간 3분 20초 남음 낭만부부 치즈 몽땅 떡볶이 밀키트 옛날 어린시절 떡복이 500g 2봉 원가 19,000 원 할인율 26% 13,900 원 별점 4.86 리뷰 수 (3,507)" [ref=e673] [cursor=pointer]:
+                  - /url: https://smartstore.naver.com/inflow/outlink/product?p=9511519851&tr=nshtdd
+                  - generic [ref=e674]: 상세페이지 바로가기
+                - strong [ref=e679]:
+                  - time [ref=e680]:
+                    - generic [aria-hidden] [ref=e681]:
+                      - generic [ref=e682]: "1"
+                      - generic [ref=e683]: "7"
+                      - generic [ref=e684]: ":"
+                      - generic [ref=e685]: "0"
+                      - generic [ref=e686]: "3"
+                      - generic [ref=e687]: ":"
+                      - generic [ref=e688]: "2"
+                      - generic [ref=e689]: "0"
+                      - text: 남음
+                - generic [ref=e690]:
+                  - strong [ref=e691]: 낭만부부 치즈 몽땅 떡볶이 밀키트 옛날 어린시절 떡복이 500g 2봉
+                  - generic [ref=e692]:
+                    - generic [ref=e694]:
+                      - generic [ref=e695]: 원가
+                      - generic [ref=e696]: 19,000
+                      - generic [ref=e697]: 원
+                    - generic [ref=e700]:
+                      - emphasis [ref=e701]:
+                        - generic [ref=e702]: 할인율
+                        - text: 26%
+                      - strong [ref=e703]:
+                        - generic [ref=e704]: 13,900
+                        - generic [ref=e705]: 원
+                    - generic [ref=e706]:
+                      - generic [ref=e709]: 별점
+                      - generic [ref=e710]: "4.86"
+                      - generic [ref=e711]: 리뷰 수
+                      - generic [ref=e712]: (3,507)
+            - listitem [ref=e713]:
+              - generic [ref=e714]:
+                - link "상세페이지 바로가기 17시간 3분 20초 남음 [닥터리브 X 오늘끝딜] 10포 이상 구매시 10포 더! 사과 비트 당근 착즙주스 클린하게 야채 채소 ABC주스 1포 원가 3,000 원 할인율 33% 2,000 원 별점 4.85 리뷰 수 (20)" [ref=e715] [cursor=pointer]:
+                  - /url: https://smartstore.naver.com/inflow/outlink/product?p=13805727769&tr=nshtdd
+                  - generic [ref=e716]: 상세페이지 바로가기
+                - strong [ref=e721]:
+                  - time [ref=e722]:
+                    - generic [aria-hidden] [ref=e723]:
+                      - generic [ref=e724]: "1"
+                      - generic [ref=e725]: "7"
+                      - generic [ref=e726]: ":"
+                      - generic [ref=e727]: "0"
+                      - generic [ref=e728]: "3"
+                      - generic [ref=e729]: ":"
+                      - generic [ref=e730]: "2"
+                      - generic [ref=e731]: "0"
+                      - text: 남음
+                - generic [ref=e732]:
+                  - strong [ref=e733]: "[닥터리브 X 오늘끝딜] 10포 이상 구매시 10포 더! 사과 비트 당근 착즙주스 클린하게 야채 채소 ABC주스 1포"
+                  - generic [ref=e734]:
+                    - generic [ref=e736]:
+                      - generic [ref=e737]: 원가
+                      - generic [ref=e738]: 3,000
+                      - generic [ref=e739]: 원
+                    - generic [ref=e742]:
+                      - emphasis [ref=e743]:
+                        - generic [ref=e744]: 할인율
+                        - text: 33%
+                      - strong [ref=e745]:
+                        - generic [ref=e746]: 2,000
+                        - generic [ref=e747]: 원
+                    - generic [ref=e748]:
+                      - generic [ref=e751]: 별점
+                      - generic [ref=e752]: "4.85"
+                      - generic [ref=e753]: 리뷰 수
+                      - generic [ref=e754]: (20)
+            - listitem [ref=e755]:
+              - generic [ref=e756]:
+                - link "상세페이지 바로가기 17시간 3분 20초 남음 [슈퍼적립]티젠 애플사이다비니거+더블비니거+배사비 90스틱 (애사비) 와인비니거 원가 63,000 원 할인율 60% 24,980 원 별점 4.9 리뷰 수 (1,557)" [ref=e757] [cursor=pointer]:
+                  - /url: https://smartstore.naver.com/inflow/outlink/product?p=12737145475&tr=nshtdd
+                  - generic [ref=e758]: 상세페이지 바로가기
+                - strong [ref=e763]:
+                  - time [ref=e764]:
+                    - generic [aria-hidden] [ref=e765]:
+                      - generic [ref=e766]: "1"
+                      - generic [ref=e767]: "7"
+                      - generic [ref=e768]: ":"
+                      - generic [ref=e769]: "0"
+                      - generic [ref=e770]: "3"
+                      - generic [ref=e771]: ":"
+                      - generic [ref=e772]: "2"
+                      - generic [ref=e773]: "0"
+                      - text: 남음
+                - generic [ref=e774]:
+                  - strong [ref=e775]: "[슈퍼적립]티젠 애플사이다비니거+더블비니거+배사비 90스틱 (애사비) 와인비니거"
+                  - generic [ref=e776]:
+                    - generic [ref=e778]:
+                      - generic [ref=e779]: 원가
+                      - generic [ref=e780]: 63,000
+                      - generic [ref=e781]: 원
+                    - generic [ref=e784]:
+                      - emphasis [ref=e785]:
+                        - generic [ref=e786]: 할인율
+                        - text: 60%
+                      - strong [ref=e787]:
+                        - generic [ref=e788]: 24,980
+                        - generic [ref=e789]: 원
+                    - generic [ref=e790]:
+                      - generic [ref=e793]: 별점
+                      - generic [ref=e794]: "4.9"
+                      - generic [ref=e795]: 리뷰 수
+                      - generic [ref=e796]: (1,557)
+            - listitem [ref=e797]:
+              - generic [ref=e798]:
+                - link "상세페이지 바로가기 17시간 3분 20초 남음 [아테즈] 소프트 기모 코듀로이 와이드 밴딩 팬츠 원가 39,000 원 할인율 44% 21,800 원 별점 4.71 리뷰 수 (2,971)" [ref=e799] [cursor=pointer]:
+                  - /url: https://smartstore.naver.com/inflow/outlink/product?p=12410254221&tr=nshtdd
+                  - generic [ref=e800]: 상세페이지 바로가기
+                - strong [ref=e805]:
+                  - time [ref=e806]:
+                    - generic [aria-hidden] [ref=e807]:
+                      - generic [ref=e808]: "1"
+                      - generic [ref=e809]: "7"
+                      - generic [ref=e810]: ":"
+                      - generic [ref=e811]: "0"
+                      - generic [ref=e812]: "3"
+                      - generic [ref=e813]: ":"
+                      - generic [ref=e814]: "2"
+                      - generic [ref=e815]: "0"
+                      - text: 남음
+                - generic [ref=e816]:
+                  - strong [ref=e817]: "[아테즈] 소프트 기모 코듀로이 와이드 밴딩 팬츠"
+                  - generic [ref=e818]:
+                    - generic [ref=e820]:
+                      - generic [ref=e821]: 원가
+                      - generic [ref=e822]: 39,000
+                      - generic [ref=e823]: 원
+                    - generic [ref=e826]:
+                      - emphasis [ref=e827]:
+                        - generic [ref=e828]: 할인율
+                        - text: 44%
+                      - strong [ref=e829]:
+                        - generic [ref=e830]: 21,800
+                        - generic [ref=e831]: 원
+                    - generic [ref=e832]:
+                      - generic [ref=e835]: 별점
+                      - generic [ref=e836]: "4.71"
+                      - generic [ref=e837]: 리뷰 수
+                      - generic [ref=e838]: (2,971)
+          - list [ref=e839]:
+            - listitem [ref=e840]:
+              - generic [ref=e841]:
+                - link "상세페이지 바로가기 17시간 3분 20초 남음 [훈장골] 총2kg (500g x 4팩) 갈비명가 양념 돼지왕구이 밀키트 원가 72,000 원 할인율 55% 31,900 원 별점 4.82 리뷰 수 (19,114)" [ref=e842] [cursor=pointer]:
+                  - /url: https://smartstore.naver.com/inflow/outlink/product?p=9700867019&tr=nshtdd
+                  - generic [ref=e843]: 상세페이지 바로가기
+                - strong [ref=e848]:
+                  - time [ref=e849]:
+                    - generic [aria-hidden] [ref=e850]:
+                      - generic [ref=e851]: "1"
+                      - generic [ref=e852]: "7"
+                      - generic [ref=e853]: ":"
+                      - generic [ref=e854]: "0"
+                      - generic [ref=e855]: "3"
+                      - generic [ref=e856]: ":"
+                      - generic [ref=e857]: "2"
+                      - generic [ref=e858]: "0"
+                      - text: 남음
+                - generic [ref=e859]:
+                  - strong [ref=e860]: "[훈장골] 총2kg (500g x 4팩) 갈비명가 양념 돼지왕구이 밀키트"
+                  - generic [ref=e861]:
+                    - generic [ref=e863]:
+                      - generic [ref=e864]: 원가
+                      - generic [ref=e865]: 72,000
+                      - generic [ref=e866]: 원
+                    - generic [ref=e869]:
+                      - emphasis [ref=e870]:
+                        - generic [ref=e871]: 할인율
+                        - text: 55%
+                      - strong [ref=e872]:
+                        - generic [ref=e873]: 31,900
+                        - generic [ref=e874]: 원
+                    - generic [ref=e875]:
+                      - generic [ref=e878]: 별점
+                      - generic [ref=e879]: "4.82"
+                      - generic [ref=e880]: 리뷰 수
+                      - generic [ref=e881]: (19,114)
+            - listitem [ref=e882]:
+              - generic [ref=e883]:
+                - link "상세페이지 바로가기 17시간 3분 20초 남음 올센느 니치 퍼퓸 종이방향제 사쉐 옷장 현관 샤쉐 화이트머스크 원가 4,800 원 할인율 59% 1,950 원" [ref=e884] [cursor=pointer]:
+                  - /url: https://smartstore.naver.com/inflow/outlink/product?p=13848834051&tr=nshtdd
+                  - generic [ref=e885]: 상세페이지 바로가기
+                - strong [ref=e890]:
+                  - time [ref=e891]:
+                    - generic [aria-hidden] [ref=e892]:
+                      - generic [ref=e893]: "1"
+                      - generic [ref=e894]: "7"
+                      - generic [ref=e895]: ":"
+                      - generic [ref=e896]: "0"
+                      - generic [ref=e897]: "3"
+                      - generic [ref=e898]: ":"
+                      - generic [ref=e899]: "2"
+                      - generic [ref=e900]: "0"
+                      - text: 남음
+                - generic [ref=e901]:
+                  - strong [ref=e902]: 올센느 니치 퍼퓸 종이방향제 사쉐 옷장 현관 샤쉐 화이트머스크
+                  - generic [ref=e903]:
+                    - generic [ref=e905]:
+                      - generic [ref=e906]: 원가
+                      - generic [ref=e907]: 4,800
+                      - generic [ref=e908]: 원
+                    - generic [ref=e911]:
+                      - emphasis [ref=e912]:
+                        - generic [ref=e913]: 할인율
+                        - text: 59%
+                      - strong [ref=e914]:
+                        - generic [ref=e915]: 1,950
+                        - generic [ref=e916]: 원
+            - listitem [ref=e917]:
+              - generic [ref=e918]:
+                - link "상세페이지 바로가기 멤버십 전용 [올바르고 반듯한] 슈퍼크런치 치킨텐더 원가 8,960 원 할인율 30% 6,270 원 배송비 별도 별점 4.86 리뷰 수 (4,760)" [ref=e919] [cursor=pointer]:
+                  - /url: https://smartstore.naver.com/inflow/outlink/product?p=12274347011&tr=nshtdd
+                  - generic [ref=e920]: 상세페이지 바로가기
+                - strong [ref=e925]: 멤버십 전용
+                - generic [ref=e926]:
+                  - strong [ref=e927]: "[올바르고 반듯한] 슈퍼크런치 치킨텐더"
+                  - generic [ref=e928]:
+                    - generic [ref=e930]:
+                      - generic [ref=e931]: 원가
+                      - generic [ref=e932]: 8,960
+                      - generic [ref=e933]: 원
+                    - generic [ref=e934]:
+                      - generic [ref=e936]:
+                        - emphasis [ref=e937]:
+                          - generic [ref=e938]: 할인율
+                          - text: 30%
+                        - strong [ref=e939]:
+                          - generic [ref=e940]: 6,270
+                          - generic [ref=e941]: 원
+                      - button "배송비 별도" [ref=e943] [cursor=pointer]
+                    - generic [ref=e947]:
+                      - generic [ref=e950]: 별점
+                      - generic [ref=e951]: "4.86"
+                      - generic [ref=e952]: 리뷰 수
+                      - generic [ref=e953]: (4,760)
+            - listitem [ref=e954]:
+              - generic [ref=e955]:
+                - link "상세페이지 바로가기 멤버십 전용 [오설록] 차의 정원 9종 선물세트 원가 54,000 원 할인율 30% 37,800 원 배송비 별도 별점 4.94 리뷰 수 (98)" [ref=e956] [cursor=pointer]:
+                  - /url: https://smartstore.naver.com/inflow/outlink/product?p=12701674955&tr=nshtdd
+                  - generic [ref=e957]: 상세페이지 바로가기
+                - strong [ref=e962]: 멤버십 전용
+                - generic [ref=e963]:
+                  - strong [ref=e964]: "[오설록] 차의 정원 9종 선물세트"
+                  - generic [ref=e965]:
+                    - generic [ref=e967]:
+                      - generic [ref=e968]: 원가
+                      - generic [ref=e969]: 54,000
+                      - generic [ref=e970]: 원
+                    - generic [ref=e971]:
+                      - generic [ref=e973]:
+                        - emphasis [ref=e974]:
+                          - generic [ref=e975]: 할인율
+                          - text: 30%
+                        - strong [ref=e976]:
+                          - generic [ref=e977]: 37,800
+                          - generic [ref=e978]: 원
+                      - button "배송비 별도" [ref=e980] [cursor=pointer]
+                    - generic [ref=e984]:
+                      - generic [ref=e987]: 별점
+                      - generic [ref=e988]: "4.94"
+                      - generic [ref=e989]: 리뷰 수
+                      - generic [ref=e990]: (98)
+          - list [ref=e991]:
+            - listitem [ref=e992]:
+              - generic [ref=e993]:
+                - link "상세페이지 바로가기 17시간 3분 20초 남음 [오늘끝딜X스페셜체험딜] 한입은 그립감이 좋다 바르닭 한입 닭가슴살 1팩 외 전상품 원가 4,400 원 할인율 63% 1,600 원 별점 4.73 리뷰 수 (260)" [ref=e994] [cursor=pointer]:
+                  - /url: https://smartstore.naver.com/inflow/outlink/product?p=12279754154&tr=nshtdd
+                  - generic [ref=e995]: 상세페이지 바로가기
+                - strong [ref=e1000]:
+                  - time [ref=e1001]:
+                    - generic [aria-hidden] [ref=e1002]:
+                      - generic [ref=e1003]: "1"
+                      - generic [ref=e1004]: "7"
+                      - generic [ref=e1005]: ":"
+                      - generic [ref=e1006]: "0"
+                      - generic [ref=e1007]: "3"
+                      - generic [ref=e1008]: ":"
+                      - generic [ref=e1009]: "2"
+                      - generic [ref=e1010]: "0"
+                      - text: 남음
+                - generic [ref=e1011]:
+                  - strong [ref=e1012]: "[오늘끝딜X스페셜체험딜] 한입은 그립감이 좋다 바르닭 한입 닭가슴살 1팩 외 전상품"
+                  - generic [ref=e1013]:
+                    - generic [ref=e1015]:
+                      - generic [ref=e1016]: 원가
+                      - generic [ref=e1017]: 4,400
+                      - generic [ref=e1018]: 원
+                    - generic [ref=e1021]:
+                      - emphasis [ref=e1022]:
+                        - generic [ref=e1023]: 할인율
+                        - text: 63%
+                      - strong [ref=e1024]:
+                        - generic [ref=e1025]: 1,600
+                        - generic [ref=e1026]: 원
+                    - generic [ref=e1027]:
+                      - generic [ref=e1030]: 별점
+                      - generic [ref=e1031]: "4.73"
+                      - generic [ref=e1032]: 리뷰 수
+                      - generic [ref=e1033]: (260)
+            - listitem [ref=e1034]:
+              - generic [ref=e1035]:
+                - link "상세페이지 바로가기 17시간 3분 20초 남음 모스스토리 분말육수 오리지널 140g 가루 육수 만능 코인 분말 스틱 멸치 덱스트린 없는 원가 15,900 원 할인율 27% 11,500 원 별점 4.89 리뷰 수 (11,928)" [ref=e1036] [cursor=pointer]:
+                  - /url: https://smartstore.naver.com/inflow/outlink/product?p=9122745603&tr=nshtdd
+                  - generic [ref=e1037]: 상세페이지 바로가기
+                - strong [ref=e1042]:
+                  - time [ref=e1043]:
+                    - generic [aria-hidden] [ref=e1044]:
+                      - generic [ref=e1045]: "1"
+                      - generic [ref=e1046]: "7"
+                      - generic [ref=e1047]: ":"
+                      - generic [ref=e1048]: "0"
+                      - generic [ref=e1049]: "3"
+                      - generic [ref=e1050]: ":"
+                      - generic [ref=e1051]: "2"
+                      - generic [ref=e1052]: "0"
+                      - text: 남음
+                - generic [ref=e1053]:
+                  - strong [ref=e1054]: 모스스토리 분말육수 오리지널 140g 가루 육수 만능 코인 분말 스틱 멸치 덱스트린 없는
+                  - generic [ref=e1055]:
+                    - generic [ref=e1057]:
+                      - generic [ref=e1058]: 원가
+                      - generic [ref=e1059]: 15,900
+                      - generic [ref=e1060]: 원
+                    - generic [ref=e1063]:
+                      - emphasis [ref=e1064]:
+                        - generic [ref=e1065]: 할인율
+                        - text: 27%
+                      - strong [ref=e1066]:
+                        - generic [ref=e1067]: 11,500
+                        - generic [ref=e1068]: 원
+                    - generic [ref=e1069]:
+                      - generic [ref=e1072]: 별점
+                      - generic [ref=e1073]: "4.89"
+                      - generic [ref=e1074]: 리뷰 수
+                      - generic [ref=e1075]: (11,928)
+            - listitem [ref=e1076]:
+              - generic [ref=e1077]:
+                - link "상세페이지 바로가기 17시간 3분 20초 남음 1개입 퓨리피아 메타바이옴 바운스 크림 50ml 원가 45,320 원 할인율 45% 24,900 원 별점 4.0 리뷰 수 (2)" [ref=e1078] [cursor=pointer]:
+                  - /url: https://shopping.naver.com/outlink/itemdetail/12320769977?tr=nshtdd
+                  - generic [ref=e1079]: 상세페이지 바로가기
+                - strong [ref=e1084]:
+                  - time [ref=e1085]:
+                    - generic [aria-hidden] [ref=e1086]:
+                      - generic [ref=e1087]: "1"
+                      - generic [ref=e1088]: "7"
+                      - generic [ref=e1089]: ":"
+                      - generic [ref=e1090]: "0"
+                      - generic [ref=e1091]: "3"
+                      - generic [ref=e1092]: ":"
+                      - generic [ref=e1093]: "2"
+                      - generic [ref=e1094]: "0"
+                      - text: 남음
+                - generic [ref=e1095]:
+                  - strong [ref=e1096]: 1개입 퓨리피아 메타바이옴 바운스 크림 50ml
+                  - generic [ref=e1097]:
+                    - generic [ref=e1099]:
+                      - generic [ref=e1100]: 원가
+                      - generic [ref=e1101]: 45,320
+                      - generic [ref=e1102]: 원
+                    - generic [ref=e1105]:
+                      - emphasis [ref=e1106]:
+                        - generic [ref=e1107]: 할인율
+                        - text: 45%
+                      - strong [ref=e1108]:
+                        - generic [ref=e1109]: 24,900
+                        - generic [ref=e1110]: 원
+                    - generic [ref=e1111]:
+                      - generic [ref=e1114]: 별점
+                      - generic [ref=e1115]: "4.0"
+                      - generic [ref=e1116]: 리뷰 수
+                      - generic [ref=e1117]: (2)
+            - listitem [ref=e1118]:
+              - generic [ref=e1119]:
+                - link "상세페이지 바로가기 17시간 3분 20초 남음 산과들에 하루건자두 20봉 박스 / 20g x40봉 (푸룬) 원가 12,000 원 할인율 24% 9,100 원 별점 4.77 리뷰 수 (19,777)" [ref=e1120] [cursor=pointer]:
+                  - /url: https://smartstore.naver.com/inflow/outlink/product?p=217543518&tr=nshtdd
+                  - generic [ref=e1121]: 상세페이지 바로가기
+                - strong [ref=e1126]:
+                  - time [ref=e1127]:
+                    - generic [aria-hidden] [ref=e1128]:
+                      - generic [ref=e1129]: "1"
+                      - generic [ref=e1130]: "7"
+                      - generic [ref=e1131]: ":"
+                      - generic [ref=e1132]: "0"
+                      - generic [ref=e1133]: "3"
+                      - generic [ref=e1134]: ":"
+                      - generic [ref=e1135]: "2"
+                      - generic [ref=e1136]: "0"
+                      - text: 남음
+                - generic [ref=e1137]:
+                  - strong [ref=e1138]: 산과들에 하루건자두 20봉 박스 / 20g x40봉 (푸룬)
+                  - generic [ref=e1139]:
+                    - generic [ref=e1141]:
+                      - generic [ref=e1142]: 원가
+                      - generic [ref=e1143]: 12,000
+                      - generic [ref=e1144]: 원
+                    - generic [ref=e1147]:
+                      - emphasis [ref=e1148]:
+                        - generic [ref=e1149]: 할인율
+                        - text: 24%
+                      - strong [ref=e1150]:
+                        - generic [ref=e1151]: 9,100
+                        - generic [ref=e1152]: 원
+                    - generic [ref=e1153]:
+                      - generic [ref=e1156]: 별점
+                      - generic [ref=e1157]: "4.77"
+                      - generic [ref=e1158]: 리뷰 수
+                      - generic [ref=e1159]: (19,777)
+      - generic [ref=e1162]:
+        - generic [ref=e1165]:
+          - strong [ref=e1167]:
+            - generic [ref=e1168]: 홈카페의 풍미를 더하는 크래프트 원두커피
+          - button "AI 생성 툴팁 보기" [ref=e1171] [cursor=pointer]:
+            - text: AI 생성
+            - generic [ref=e1175]: 툴팁 보기
+        - list [ref=e1178]:
+          - listitem [ref=e1179]:
+            - generic [ref=e1180]:
+              - strong [ref=e1181]:
+                - text: "1"
+                - generic [ref=e1182]: 위
+              - link [ref=e1183] [cursor=pointer]:
+                - /url: https://smartstore.naver.com/coboccoffee
+              - link [ref=e1185] [cursor=pointer]:
+                - /url: https://smartstore.naver.com/coboccoffee
+                - strong [ref=e1186]: 커피볶는집
+              - generic [ref=e1189]: 당일 로스팅한 신선한 원두커피를 만나보세요
+              - button "커피볶는집 스토어 접기" [expanded] [ref=e1190] [cursor=pointer]
+            - list [ref=e1195]:
+              - listitem [ref=e1196]:
+                - generic [ref=e1198]:
+                  - link "상세페이지 바로가기 커볶 당일로스팅 원두커피 1kg 갓볶은 맛있는 고소한 원두 홀빈 콩 인도 카피로얄 원가 37,200 원 할인율 38% 22,900 원 배송비 3,000 원" [ref=e1199] [cursor=pointer]:
+                    - /url: https://smartstore.naver.com/inflow/outlink/product?p=680791171&tr=nshm
+                    - generic [ref=e1200]: 상세페이지 바로가기
+                  - generic [ref=e1204]:
+                    - strong [ref=e1205]: 커볶 당일로스팅 원두커피 1kg 갓볶은 맛있는 고소한 원두 홀빈 콩 인도 카피로얄
+                    - generic [ref=e1206]:
+                      - generic [ref=e1208]:
+                        - generic [ref=e1209]: 원가
+                        - generic [ref=e1210]: 37,200
+                        - generic [ref=e1211]: 원
+                      - generic [ref=e1214]:
+                        - emphasis [ref=e1215]:
+                          - generic [ref=e1216]: 할인율
+                          - text: 38%
+                        - strong [ref=e1217]:
+                          - generic [ref=e1218]: 22,900
+                          - generic [ref=e1219]: 원
+                        - generic [ref=e1220]:
+                          - generic [ref=e1225]: 배송비
+                          - generic [ref=e1226]: 3,000
+                          - text: 원
+              - listitem [ref=e1227]:
+                - generic [ref=e1229]:
+                  - link "상세페이지 바로가기 커볶 원두커피 500g 당일로스팅 구수한 아메리카노 콜드브루 내려먹는 인도 카피로얄 원가 22,300 원 할인율 37% 13,900 원 배송비 3,000 원" [ref=e1230] [cursor=pointer]:
+                    - /url: https://smartstore.naver.com/inflow/outlink/product?p=679129795&tr=nshm
+                    - generic [ref=e1231]: 상세페이지 바로가기
+                  - generic [ref=e1235]:
+                    - strong [ref=e1236]: 커볶 원두커피 500g 당일로스팅 구수한 아메리카노 콜드브루 내려먹는 인도 카피로얄
+                    - generic [ref=e1237]:
+                      - generic [ref=e1239]:
+                        - generic [ref=e1240]: 원가
+                        - generic [ref=e1241]: 22,300
+                        - generic [ref=e1242]: 원
+                      - generic [ref=e1245]:
+                        - emphasis [ref=e1246]:
+                          - generic [ref=e1247]: 할인율
+                          - text: 37%
+                        - strong [ref=e1248]:
+                          - generic [ref=e1249]: 13,900
+                          - generic [ref=e1250]: 원
+                        - generic [ref=e1251]:
+                          - generic [ref=e1256]: 배송비
+                          - generic [ref=e1257]: 3,000
+                          - text: 원
+              - listitem [ref=e1258]:
+                - generic [ref=e1260]:
+                  - link "상세페이지 바로가기 커볶 원두커피 250g 당일로스팅 고소한 홀빈 핸드드립 에스프레소 분쇄 가루 인도 카피로얄 7,900 원 배송비 3,000 원" [ref=e1261] [cursor=pointer]:
+                    - /url: https://smartstore.naver.com/inflow/outlink/product?p=7850184078&tr=nshm
+                    - generic [ref=e1262]: 상세페이지 바로가기
+                  - generic [ref=e1266]:
+                    - strong [ref=e1267]: 커볶 원두커피 250g 당일로스팅 고소한 홀빈 핸드드립 에스프레소 분쇄 가루 인도 카피로얄
+                    - generic [ref=e1271]:
+                      - strong [ref=e1272]:
+                        - generic [ref=e1273]: 7,900
+                        - generic [ref=e1274]: 원
+                      - generic [ref=e1275]:
+                        - generic [ref=e1280]: 배송비
+                        - generic [ref=e1281]: 3,000
+                        - text: 원
+              - listitem [ref=e1282]:
+                - generic [ref=e1284]:
+                  - link "상세페이지 바로가기 커피볶는집 드립백 7개입 세트 블랜드 무등산 핸드드립 원두커피 티백 5,900 원 배송비 3,000 원" [ref=e1285] [cursor=pointer]:
+                    - /url: https://smartstore.naver.com/inflow/outlink/product?p=4629402703&tr=nshm
+                    - generic [ref=e1286]: 상세페이지 바로가기
+                  - generic [ref=e1290]:
+                    - strong [ref=e1291]: 커피볶는집 드립백 7개입 세트 블랜드 무등산 핸드드립 원두커피 티백
+                    - generic [ref=e1295]:
+                      - strong [ref=e1296]:
+                        - generic [ref=e1297]: 5,900
+                        - generic [ref=e1298]: 원
+                      - generic [ref=e1299]:
+                        - generic [ref=e1304]: 배송비
+                        - generic [ref=e1305]: 3,000
+                        - text: 원
+              - listitem [ref=e1306]:
+                - generic [ref=e1308]:
+                  - link "상세페이지 바로가기 에티오피아 예가체프 G2 코체르 싱글오리진 원두커피 500g 원가 23,000 원 할인율 24% 17,400 원 배송비 3,000 원" [ref=e1309] [cursor=pointer]:
+                    - /url: https://smartstore.naver.com/inflow/outlink/product?p=10668719330&tr=nshm
+                    - generic [ref=e1310]: 상세페이지 바로가기
+                  - generic [ref=e1314]:
+                    - strong [ref=e1315]: 에티오피아 예가체프 G2 코체르 싱글오리진 원두커피 500g
+                    - generic [ref=e1316]:
+                      - generic [ref=e1318]:
+                        - generic [ref=e1319]: 원가
+                        - generic [ref=e1320]: 23,000
+                        - generic [ref=e1321]: 원
+                      - generic [ref=e1324]:
+                        - emphasis [ref=e1325]:
+                          - generic [ref=e1326]: 할인율
+                          - text: 24%
+                        - strong [ref=e1327]:
+                          - generic [ref=e1328]: 17,400
+                          - generic [ref=e1329]: 원
+                        - generic [ref=e1330]:
+                          - generic [ref=e1335]: 배송비
+                          - generic [ref=e1336]: 3,000
+                          - text: 원
+              - listitem [ref=e1337]:
+                - generic [ref=e1339]:
+                  - link "상세페이지 바로가기 커볶커피 테이스트굿 블렌드 원두커피 500g 원가 24,000 원 할인율 33% 15,900 원 배송비 3,000 원" [ref=e1340] [cursor=pointer]:
+                    - /url: https://smartstore.naver.com/inflow/outlink/product?p=10669114522&tr=nshm
+                    - generic [ref=e1341]: 상세페이지 바로가기
+                  - generic [ref=e1345]:
+                    - strong [ref=e1346]: 커볶커피 테이스트굿 블렌드 원두커피 500g
+                    - generic [ref=e1347]:
+                      - generic [ref=e1349]:
+                        - generic [ref=e1350]: 원가
+                        - generic [ref=e1351]: 24,000
+                        - generic [ref=e1352]: 원
+                      - generic [ref=e1355]:
+                        - emphasis [ref=e1356]:
+                          - generic [ref=e1357]: 할인율
+                          - text: 33%
+                        - strong [ref=e1358]:
+                          - generic [ref=e1359]: 15,900
+                          - generic [ref=e1360]: 원
+                        - generic [ref=e1361]:
+                          - generic [ref=e1366]: 배송비
+                          - generic [ref=e1367]: 3,000
+                          - text: 원
+              - listitem [ref=e1368]:
+                - generic [ref=e1370]:
+                  - link "상세페이지 바로가기 원두커피 4종류 1kg 스타트팩 커피볶는집 원가 38,900 원 할인율 15% 33,000 원 배송비 3,000 원" [ref=e1371] [cursor=pointer]:
+                    - /url: https://smartstore.naver.com/inflow/outlink/product?p=2368845695&tr=nshm
+                    - generic [ref=e1372]: 상세페이지 바로가기
+                  - generic [ref=e1376]:
+                    - strong [ref=e1377]: 원두커피 4종류 1kg 스타트팩 커피볶는집
+                    - generic [ref=e1378]:
+                      - generic [ref=e1380]:
+                        - generic [ref=e1381]: 원가
+                        - generic [ref=e1382]: 38,900
+                        - generic [ref=e1383]: 원
+                      - generic [ref=e1386]:
+                        - emphasis [ref=e1387]:
+                          - generic [ref=e1388]: 할인율
+                          - text: 15%
+                        - strong [ref=e1389]:
+                          - generic [ref=e1390]: 33,000
+                          - generic [ref=e1391]: 원
+                        - generic [ref=e1392]:
+                          - generic [ref=e1397]: 배송비
+                          - generic [ref=e1398]: 3,000
+                          - text: 원
+              - listitem [ref=e1399]:
+                - generic [ref=e1401]:
+                  - link "상세페이지 바로가기 디카페인 원두커피 콜롬비아 워터 프로세스 500g 원가 32,800 원 할인율 28% 23,500 원 배송비 3,000 원" [ref=e1402] [cursor=pointer]:
+                    - /url: https://smartstore.naver.com/inflow/outlink/product?p=10662821062&tr=nshm
+                    - generic [ref=e1403]: 상세페이지 바로가기
+                  - generic [ref=e1407]:
+                    - strong [ref=e1408]: 디카페인 원두커피 콜롬비아 워터 프로세스 500g
+                    - generic [ref=e1409]:
+                      - generic [ref=e1411]:
+                        - generic [ref=e1412]: 원가
+                        - generic [ref=e1413]: 32,800
+                        - generic [ref=e1414]: 원
+                      - generic [ref=e1417]:
+                        - emphasis [ref=e1418]:
+                          - generic [ref=e1419]: 할인율
+                          - text: 28%
+                        - strong [ref=e1420]:
+                          - generic [ref=e1421]: 23,500
+                          - generic [ref=e1422]: 원
+                        - generic [ref=e1423]:
+                          - generic [ref=e1428]: 배송비
+                          - generic [ref=e1429]: 3,000
+                          - text: 원
+              - listitem [ref=e1430]:
+                - generic [ref=e1432]:
+                  - link "상세페이지 바로가기 커볶커피 무등산 블렌드 원두커피 500g 원가 22,000 원 할인율 32% 14,900 원 배송비 3,000 원" [ref=e1433] [cursor=pointer]:
+                    - /url: https://smartstore.naver.com/inflow/outlink/product?p=10672908016&tr=nshm
+                    - generic [ref=e1434]: 상세페이지 바로가기
+                  - generic [ref=e1438]:
+                    - strong [ref=e1439]: 커볶커피 무등산 블렌드 원두커피 500g
+                    - generic [ref=e1440]:
+                      - generic [ref=e1442]:
+                        - generic [ref=e1443]: 원가
+                        - generic [ref=e1444]: 22,000
+                        - generic [ref=e1445]: 원
+                      - generic [ref=e1448]:
+                        - emphasis [ref=e1449]:
+                          - generic [ref=e1450]: 할인율
+                          - text: 32%
+                        - strong [ref=e1451]:
+                          - generic [ref=e1452]: 14,900
+                          - generic [ref=e1453]: 원
+                        - generic [ref=e1454]:
+                          - generic [ref=e1459]: 배송비
+                          - generic [ref=e1460]: 3,000
+                          - text: 원
+              - listitem [ref=e1461]:
+                - generic [ref=e1463]:
+                  - link "상세페이지 바로가기 케냐AA TOP 오타야 싱글오리진 원두커피 250g 11,900 원 배송비 3,000 원" [ref=e1464] [cursor=pointer]:
+                    - /url: https://smartstore.naver.com/inflow/outlink/product?p=741661307&tr=nshm
+                    - generic [ref=e1465]: 상세페이지 바로가기
+                  - generic [ref=e1469]:
+                    - strong [ref=e1470]: 케냐AA TOP 오타야 싱글오리진 원두커피 250g
+                    - generic [ref=e1474]:
+                      - strong [ref=e1475]:
+                        - generic [ref=e1476]: 11,900
+                        - generic [ref=e1477]: 원
+                      - generic [ref=e1478]:
+                        - generic [ref=e1483]: 배송비
+                        - generic [ref=e1484]: 3,000
+                        - text: 원
+          - listitem [ref=e1485]:
+            - generic [ref=e1486]:
+              - strong [ref=e1487]:
+                - text: "2"
+                - generic [ref=e1488]: 위
+              - button "베러베스트 스토어 펼치기" [ref=e1489] [cursor=pointer]:
+                - strong [ref=e1492]: 베러베스트
+          - listitem [ref=e1496]:
+            - generic [ref=e1497]:
+              - strong [ref=e1498]:
+                - text: "3"
+                - generic [ref=e1499]: 위
+              - button "일산커피공장 스토어 펼치기" [ref=e1500] [cursor=pointer]:
+                - strong [ref=e1503]: 일산커피공장
+          - listitem [ref=e1507]:
+            - generic [ref=e1508]:
+              - strong [ref=e1509]:
+                - text: "4"
+                - generic [ref=e1510]: 위
+              - button "엑스데일리커피 스토어 펼치기" [ref=e1511] [cursor=pointer]:
+                - strong [ref=e1514]: 엑스데일리커피
+          - listitem [ref=e1518]:
+            - generic [ref=e1519]:
+              - strong [ref=e1520]:
+                - text: "5"
+                - generic [ref=e1521]: 위
+              - button "모모스커피 스토어 펼치기" [ref=e1522] [cursor=pointer]:
+                - strong [ref=e1525]: 모모스커피
+        - button "다른 추천 보기" [ref=e1530] [cursor=pointer]
+    - generic [ref=e1537]:
+      - heading "하위내용" [level=2] [ref=e1538]
+      - generic [ref=e1539]:
+        - generic [ref=e1540]:
+          - heading "법적고지" [level=3] [ref=e1541]
+          - link "자세히 보기" [ref=e1542] [cursor=pointer]:
+            - /url: https://help.pay.naver.com/faq/content.help?faqId=10909
+        - paragraph [ref=e1545]: 네이버(주)는 통신판매중개자이며, 통신판매 당사자가 아닙니다. 통신판매업자 신고, 신원 및 거래조건 정보 제공, 상품의 주문, 배송, 환불 등 거래의 의무와 책임은 각 판매자에게 있고, 네이버(주)는 책임을 지지 않습니다.
+      - generic [ref=e1546]:
+        - link "NAVER" [ref=e1547] [cursor=pointer]:
+          - /url: http://www.navercorp.com
+        - list [ref=e1554]:
+          - listitem [ref=e1555]:
+            - link "사업자정보 확인" [ref=e1556] [cursor=pointer]:
+              - /url: https://www.ftc.go.kr/bizCommPop.do?wrkr_no=2208162517
+          - listitem [ref=e1557]:
+            - link "네이버 이용약관" [ref=e1558] [cursor=pointer]:
+              - /url: https://policy.naver.com/policy-mobile/term.html
+          - listitem [ref=e1559]:
+            - link "네이버페이 이용약관" [ref=e1560] [cursor=pointer]:
+              - /url: https://new-m.pay.naver.com/member/viewer/pdf?file=npay-usage
+          - listitem [ref=e1561]:
+            - link "쇼핑&페이 고객센터" [ref=e1562] [cursor=pointer]:
+              - /url: https://help.pay.naver.com/index.help
+          - listitem [ref=e1563]:
+            - link "전자금융거래약관" [ref=e1564] [cursor=pointer]:
+              - /url: https://new-m.pay.naver.com/member/terms-policy/finance
+          - listitem [ref=e1565]:
+            - link [ref=e1566] [cursor=pointer]:
+              - /url: https://policy.naver.com/policy-mobile/privacy.html
+              - strong [ref=e1567]: 개인정보처리방침
+        - button "네이버㈜ 사업자 정보" [ref=e1569] [cursor=pointer]
+      - generic [ref=e1572]:
+        - list [ref=e1573]:
+          - listitem [ref=e1574]:
+            - link [ref=e1575] [cursor=pointer]:
+              - /url: tel:1588-3819
+              - text: 쇼핑&페이 구매자 고객센터
+              - generic [ref=e1576]: 1588-3819
+          - listitem [ref=e1579]:
+            - link [ref=e1580] [cursor=pointer]:
+              - /url: tel:1588-3820
+              - text: 네이버 대표전화
+              - generic [ref=e1581]: 1588-3820
+          - listitem [ref=e1584]:
+            - link [ref=e1585] [cursor=pointer]:
+              - /url: tel:1599-1399
+              - text: 네이버플러스 멤버십 전용 고객센터
+              - generic [ref=e1586]: 1599-1399
+        - button "로그인" [ref=e1589] [cursor=pointer]
+  - alert [ref=e1590]

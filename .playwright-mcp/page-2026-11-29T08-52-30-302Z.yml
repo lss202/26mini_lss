@@ -1,0 +1,46 @@
+- generic [ref=f19e2]:
+  - heading [level=1] [ref=f19e4]:
+    - link "NAVER" [ref=f19e5] [cursor=pointer]:
+      - /url: http://www.naver.com
+  - generic [ref=f19e8]:
+    - generic [ref=f19e9]:
+      - paragraph [ref=f19e10]: 새로운 기기(브라우저)에서 로그인되었습니다.자주 사용하는 기기라면 등록해 주세요.
+      - paragraph [ref=f19e11]: 기기를 등록하면, 다음 로그인부터 이 화면이 표시되지 않으며, 알림이 발송되지 않습니다.
+    - group "새로운 기기 등록" [ref=f19e13]:
+      - link "등록" [ref=f19e16] [cursor=pointer]:
+        - /url: "#"
+      - link "등록안함" [ref=f19e18] [cursor=pointer]:
+        - /url: "#"
+    - generic [ref=f19e20]:
+      - link "아이디 찾기" [ref=f19e21] [cursor=pointer]:
+        - /url: https://nid.naver.com/user2/api/route?m=routeIdInquiry&lang=ko_KR
+      - generic [aria-hidden] [ref=f19e22]: "|"
+      - link "비밀번호 찾기" [ref=f19e23] [cursor=pointer]:
+        - /url: https://nid.naver.com/user2/api/route?m=routePwInquiry&lang=ko_KR
+      - generic [aria-hidden] [ref=f19e24]: "|"
+      - link "회원가입" [ref=f19e25] [cursor=pointer]:
+        - /url: https://nid.naver.com/account/signup?lang=ko_KR
+  - generic [ref=f19e26]:
+    - list [ref=f19e27]:
+      - listitem [ref=f19e28]:
+        - link "이용약관" [ref=f19e29] [cursor=pointer]:
+          - /url: http://www.naver.com/rules/service.html
+      - listitem [ref=f19e30]:
+        - strong [ref=f19e31]:
+          - link "개인정보처리방침" [ref=f19e32] [cursor=pointer]:
+            - /url: http://www.naver.com/rules/privacy.html
+      - listitem [ref=f19e33]:
+        - link "책임의 한계와 법적고지" [ref=f19e34] [cursor=pointer]:
+          - /url: http://www.naver.com/rules/disclaimer.html
+      - listitem [ref=f19e35]:
+        - link "회원정보 고객센터" [ref=f19e36] [cursor=pointer]:
+          - /url: https://help.naver.com/alias/membership/p.membership/main.naver
+    - generic [ref=f19e37]:
+      - emphasis [ref=f19e38]:
+        - link "naver" [ref=f19e39] [cursor=pointer]:
+          - /url: http://www.navercorp.com
+      - emphasis [ref=f19e41]: Copyright
+      - emphasis [ref=f19e42]: ©
+      - link "NAVER Corp." [ref=f19e43] [cursor=pointer]:
+        - /url: http://www.navercorp.com
+      - text: All Rights Reserved.

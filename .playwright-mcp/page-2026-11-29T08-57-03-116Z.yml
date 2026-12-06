@@ -1,0 +1,1368 @@
+- generic [active] [ref=f17e1]:
+  - generic [ref=f17e3]:
+    - generic [ref=f17e5]:
+      - link "본문으로 바로가기" [ref=f17e6] [cursor=pointer]:
+        - /url: "#content"
+      - generic [ref=f17e10]:
+        - generic [ref=f17e11]:
+          - generic [ref=f17e12]:
+            - link "NAVER" [ref=f17e13] [cursor=pointer]:
+              - /url: https://www.naver.com
+            - link "네이버페이" [ref=f17e17] [cursor=pointer]:
+              - /url: https://pay.naver.com/pc?page=1
+          - generic [ref=f17e22]:
+            - strong [ref=f17e23]: 사용자 링크
+            - list [ref=f17e24]:
+              - listitem [ref=f17e25]:
+                - link "로그인" [ref=f17e26] [cursor=pointer]:
+                  - /url: https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fsearch%2Fall%3Fquery%3D%25EC%25BB%25B4%25ED%2593%25A8%25ED%2584%25B0
+              - listitem [ref=f17e27]:
+                - link "서비스 더보기" [ref=f17e28] [cursor=pointer]:
+                  - /url: javascript:;
+        - generic [ref=f17e31]:
+          - heading [level=1] [ref=f17e32]:
+            - link "네이버 가격비교" [ref=f17e33] [cursor=pointer]:
+              - /url: https://search.shopping.naver.com/home
+          - generic [ref=f17e40]:
+            - heading "검색영역" [level=2] [ref=f17e41]
+            - generic [ref=f17e46]:
+              - textbox "검색어 입력" [ref=f17e47]:
+                - /placeholder: 검색어를 입력해 주세요
+                - text: 컴퓨터
+              - button "입력 내용 삭제" [ref=f17e48] [cursor=pointer]
+              - button "검색레이어 펼치기" [ref=f17e53] [cursor=pointer]
+              - button "검색" [ref=f17e57] [cursor=pointer]
+          - link "네이버 플러스 쇼핑 검색에서 더보기" [ref=f17e62] [cursor=pointer]:
+            - /url: https://search.shopping.naver.com/ns/search?query=%EC%BB%B4%ED%93%A8%ED%84%B0
+            - generic [ref=f17e69]: 네이버 플러스 쇼핑
+            - text: 검색에서 더보기
+          - generic [ref=f17e70]:
+            - button "카테고리" [ref=f17e72] [cursor=pointer]
+            - link "마이쇼핑" [ref=f17e76] [cursor=pointer]
+            - link "장바구니" [ref=f17e80] [cursor=pointer]:
+              - /url: https://shopping.naver.com/cart?frm=gnb
+    - generic [ref=f17e84]:
+      - generic [ref=f17e86]:
+        - heading "연관" [level=2] [ref=f17e87]
+        - generic [ref=f17e88]:
+          - list [ref=f17e89]:
+            - listitem [ref=f17e90]:
+              - link [ref=f17e91] [cursor=pointer]:
+                - /url: /search/all?query=%EA%B3%A0%EC%82%AC%EC%96%91%20%EC%BB%B4%ED%93%A8%ED%84%B0&prevQuery=%EC%BB%B4%ED%93%A8%ED%84%B0&queryType=r1
+                - img "고사양 컴퓨터" [ref=f17e93]
+                - text: 고사양 컴퓨터
+            - listitem [ref=f17e94]:
+              - link [ref=f17e95] [cursor=pointer]:
+                - /url: /search/all?query=%EA%B2%8C%EC%9D%B4%EB%B0%8D%20%EC%BB%B4%ED%93%A8%ED%84%B0&prevQuery=%EC%BB%B4%ED%93%A8%ED%84%B0&queryType=r1
+                - img "게이밍 컴퓨터" [ref=f17e97]
+                - text: 게이밍 컴퓨터
+            - listitem [ref=f17e98]:
+              - link [ref=f17e99] [cursor=pointer]:
+                - /url: /search/all?query=%EC%82%AC%EB%AC%B4%EC%9A%A9%20%EC%BB%B4%ED%93%A8%ED%84%B0&prevQuery=%EC%BB%B4%ED%93%A8%ED%84%B0&queryType=r1
+                - img "사무용 컴퓨터" [ref=f17e101]
+                - text: 사무용 컴퓨터
+            - listitem [ref=f17e102]:
+              - link [ref=f17e103] [cursor=pointer]:
+                - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0%20%EB%B3%B8%EC%B2%B4&prevQuery=%EC%BB%B4%ED%93%A8%ED%84%B0&queryType=r1
+                - img "컴퓨터 본체" [ref=f17e105]
+                - text: 컴퓨터 본체
+            - listitem [ref=f17e106]:
+              - link [ref=f17e107] [cursor=pointer]:
+                - /url: /search/all?query=%EB%A6%AC%ED%8D%BC%20%EC%BB%B4%ED%93%A8%ED%84%B0&prevQuery=%EC%BB%B4%ED%93%A8%ED%84%B0&queryType=r1
+                - img "리퍼 컴퓨터" [ref=f17e109]
+                - text: 리퍼 컴퓨터
+            - listitem [ref=f17e110]:
+              - link [ref=f17e111] [cursor=pointer]:
+                - /url: /search/all?query=hp%20%EC%BB%B4%ED%93%A8%ED%84%B0&prevQuery=%EC%BB%B4%ED%93%A8%ED%84%B0&queryType=r1
+                - img "hp 컴퓨터" [ref=f17e113]
+                - text: hp 컴퓨터
+            - listitem [ref=f17e114]:
+              - link [ref=f17e115] [cursor=pointer]:
+                - /url: /search/all?query=%ED%97%88%EC%88%98%EC%95%84%EB%B9%84%20%EC%BB%B4%ED%93%A8%ED%84%B0&prevQuery=%EC%BB%B4%ED%93%A8%ED%84%B0&queryType=r1
+                - img "허수아비 컴퓨터" [ref=f17e117]
+                - text: 허수아비 컴퓨터
+            - listitem [ref=f17e118]:
+              - link [ref=f17e119] [cursor=pointer]:
+                - /url: /search/all?query=%EB%8D%B8%20%EC%BB%B4%ED%93%A8%ED%84%B0&prevQuery=%EC%BB%B4%ED%93%A8%ED%84%B0&queryType=r1
+                - img "델 컴퓨터" [ref=f17e121]
+                - text: 델 컴퓨터
+            - listitem [ref=f17e122]:
+              - link [ref=f17e123] [cursor=pointer]:
+                - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0%20%EC%A1%B0%EB%A6%BD&prevQuery=%EC%BB%B4%ED%93%A8%ED%84%B0&queryType=r1
+                - img "컴퓨터 조립" [ref=f17e125]
+                - text: 컴퓨터 조립
+            - listitem [ref=f17e126]:
+              - link [ref=f17e127] [cursor=pointer]:
+                - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0%20%EC%84%B8%ED%8A%B8&prevQuery=%EC%BB%B4%ED%93%A8%ED%84%B0&queryType=r1
+                - img "컴퓨터 세트" [ref=f17e129]
+                - text: 컴퓨터 세트
+            - listitem [ref=f17e130]:
+              - link [ref=f17e131] [cursor=pointer]:
+                - /url: /search/all?query=%EC%A3%BC%EC%8B%9D%EC%9A%A9%20%EC%BB%B4%ED%93%A8%ED%84%B0&prevQuery=%EC%BB%B4%ED%93%A8%ED%84%B0&queryType=r1
+                - img "주식용 컴퓨터" [ref=f17e133]
+                - text: 주식용 컴퓨터
+            - listitem [ref=f17e134]:
+              - link [ref=f17e135] [cursor=pointer]:
+                - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0%20%EA%B2%AC%EC%A0%81&prevQuery=%EC%BB%B4%ED%93%A8%ED%84%B0&queryType=r1
+                - img "컴퓨터 견적" [ref=f17e137]
+                - text: 컴퓨터 견적
+            - listitem [ref=f17e138]:
+              - link [ref=f17e139] [cursor=pointer]:
+                - /url: /search/all?query=%EA%B0%80%EC%A0%95%EC%9A%A9%20%EC%BB%B4%ED%93%A8%ED%84%B0&prevQuery=%EC%BB%B4%ED%93%A8%ED%84%B0&queryType=r1
+                - img "가정용 컴퓨터" [ref=f17e141]
+                - text: 가정용 컴퓨터
+            - listitem [ref=f17e142]:
+              - link "게임용컴퓨터세트" [ref=f17e143] [cursor=pointer]:
+                - /url: /search/all?query=%EA%B2%8C%EC%9E%84%EC%9A%A9%EC%BB%B4%ED%93%A8%ED%84%B0%EC%84%B8%ED%8A%B8&prevQuery=%EC%BB%B4%ED%93%A8%ED%84%B0&queryType=r1
+            - listitem [ref=f17e144]:
+              - link [ref=f17e145] [cursor=pointer]:
+                - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0%20%EB%A0%8C%ED%83%88&prevQuery=%EC%BB%B4%ED%93%A8%ED%84%B0&queryType=r1
+                - img "컴퓨터 렌탈" [ref=f17e147]
+                - text: 컴퓨터 렌탈
+          - button "다음" [ref=f17e149] [cursor=pointer]
+      - generic [ref=f17e153]:
+        - heading "검색결과" [level=2] [ref=f17e154]
+        - generic [ref=f17e157]:
+          - emphasis [ref=f17e158]: ‘컴퓨터’
+          - text: 에 대한 검색 결과 입니다.
+        - generic [ref=f17e159]:
+          - generic [ref=f17e160]:
+            - heading "검색 도구" [level=3] [ref=f17e161]
+            - generic [ref=f17e162]:
+              - heading [level=4] [ref=f17e163]:
+                - text: 카테고리
+                - button "더보기" [ref=f17e164] [cursor=pointer]
+              - generic [ref=f17e168]:
+                - list [ref=f17e169]:
+                  - listitem [ref=f17e170]:
+                    - button "조립/베어본PC" [ref=f17e171] [cursor=pointer]
+                  - listitem [ref=f17e173]:
+                    - button "브랜드PC" [ref=f17e174] [cursor=pointer]
+                - list [ref=f17e177]:
+                  - listitem [ref=f17e178]:
+                    - button "디지털/가전" [ref=f17e179] [cursor=pointer]
+                  - listitem [ref=f17e181]:
+                    - button "생활/건강" [ref=f17e182] [cursor=pointer]
+                  - listitem [ref=f17e184]:
+                    - button "가구/인테리어" [ref=f17e185] [cursor=pointer]
+                  - listitem [ref=f17e187]:
+                    - button "스포츠/레저" [ref=f17e188] [cursor=pointer]
+                  - listitem [ref=f17e190]:
+                    - button "패션잡화" [ref=f17e191] [cursor=pointer]
+                  - listitem [ref=f17e193]:
+                    - button "출산/육아" [ref=f17e194] [cursor=pointer]
+                  - listitem [ref=f17e196]:
+                    - button "패션의류" [ref=f17e197] [cursor=pointer]
+                  - listitem [ref=f17e199]:
+                    - button "화장품/미용" [ref=f17e200] [cursor=pointer]
+                  - listitem [ref=f17e202]:
+                    - button "식품" [ref=f17e203] [cursor=pointer]
+                  - listitem [ref=f17e205]:
+                    - button "여가/생활편의" [ref=f17e206] [cursor=pointer]
+            - generic [ref=f17e208]:
+              - heading [level=4] [ref=f17e209]:
+                - text: 제조사
+                - button "더보기" [ref=f17e210] [cursor=pointer]
+              - list [ref=f17e215]:
+                - listitem [ref=f17e216]:
+                  - button "삼성전자" [ref=f17e217] [cursor=pointer]
+                - listitem [ref=f17e219]:
+                  - button "포유컴퓨터" [ref=f17e220] [cursor=pointer]
+                - listitem [ref=f17e222]:
+                  - button "아싸컴" [ref=f17e223] [cursor=pointer]
+                - listitem [ref=f17e225]:
+                  - button "LG전자" [ref=f17e226] [cursor=pointer]
+                - listitem [ref=f17e228]:
+                  - button "인텔" [ref=f17e229] [cursor=pointer]
+                - listitem [ref=f17e231]:
+                  - button "HP" [ref=f17e232] [cursor=pointer]
+                - listitem [ref=f17e234]:
+                  - button "AMD" [ref=f17e235] [cursor=pointer]
+                - listitem [ref=f17e237]:
+                  - button "한성컴퓨터" [ref=f17e238] [cursor=pointer]
+                - listitem [ref=f17e240]:
+                  - button "DELL" [ref=f17e241] [cursor=pointer]
+                - listitem [ref=f17e243]:
+                  - button "리뉴올피씨" [ref=f17e244] [cursor=pointer]
+                - listitem [ref=f17e246]:
+                  - button "레노버" [ref=f17e247] [cursor=pointer]
+                - listitem [ref=f17e249]:
+                  - button "대한컴퓨터샵" [ref=f17e250] [cursor=pointer]
+                - listitem [ref=f17e252]:
+                  - button "ASUS" [ref=f17e253] [cursor=pointer]
+                - listitem [ref=f17e255]:
+                  - button "주연테크" [ref=f17e256] [cursor=pointer]
+                - listitem [ref=f17e258]:
+                  - button "Apple" [ref=f17e259] [cursor=pointer]
+                - listitem [ref=f17e261]:
+                  - button "코리아정보통신" [ref=f17e262] [cursor=pointer]
+                - listitem [ref=f17e264]:
+                  - button "디클" [ref=f17e265] [cursor=pointer]
+                - listitem [ref=f17e267]:
+                  - button "몬스타" [ref=f17e268] [cursor=pointer]
+                - listitem [ref=f17e270]:
+                  - button "야인컴퓨터" [ref=f17e271] [cursor=pointer]
+                - listitem [ref=f17e273]:
+                  - button "화인컴" [ref=f17e274] [cursor=pointer]
+            - generic [ref=f17e276]:
+              - heading [level=4] [ref=f17e277]:
+                - text: CPU종류
+                - button "더보기" [ref=f17e278] [cursor=pointer]
+              - list [ref=f17e284]:
+                - listitem [ref=f17e285]:
+                  - button "코어 울트라9" [ref=f17e286] [cursor=pointer]
+                - listitem [ref=f17e288]:
+                  - button "코어 울트라7" [ref=f17e289] [cursor=pointer]
+                - listitem [ref=f17e291]:
+                  - button "코어 울트라5" [ref=f17e292] [cursor=pointer]
+                - listitem [ref=f17e294]:
+                  - button "코어i9 14세대" [ref=f17e295] [cursor=pointer]
+                - listitem [ref=f17e297]:
+                  - button "코어i7 14세대" [ref=f17e298] [cursor=pointer]
+                - listitem [ref=f17e300]:
+                  - button "코어i5 14세대" [ref=f17e301] [cursor=pointer]
+                - listitem [ref=f17e303]:
+                  - button "코어i3 14세대" [ref=f17e304] [cursor=pointer]
+                - listitem [ref=f17e306]:
+                  - button "코어i9 13세대" [ref=f17e307] [cursor=pointer]
+                - listitem [ref=f17e309]:
+                  - button "코어i7 13세대" [ref=f17e310] [cursor=pointer]
+                - listitem [ref=f17e312]:
+                  - button "코어i5 13세대" [ref=f17e313] [cursor=pointer]
+                - listitem [ref=f17e315]:
+                  - button "코어i3 13세대" [ref=f17e316] [cursor=pointer]
+                - listitem [ref=f17e318]:
+                  - button "코어 7" [ref=f17e319] [cursor=pointer]
+                - listitem [ref=f17e321]:
+                  - button "코어 5" [ref=f17e322] [cursor=pointer]
+                - listitem [ref=f17e324]:
+                  - button "코어 3" [ref=f17e325] [cursor=pointer]
+                - listitem [ref=f17e327]:
+                  - button "라이젠 9" [ref=f17e328] [cursor=pointer]
+                - listitem [ref=f17e330]:
+                  - button "라이젠 7" [ref=f17e331] [cursor=pointer]
+                - listitem [ref=f17e333]:
+                  - button "라이젠 5" [ref=f17e334] [cursor=pointer]
+                - listitem [ref=f17e336]:
+                  - button "라이젠 3" [ref=f17e337] [cursor=pointer]
+            - generic [ref=f17e339]:
+              - heading [level=4] [ref=f17e340]:
+                - text: 그래픽
+                - button "더보기" [ref=f17e341] [cursor=pointer]
+              - list [ref=f17e347]:
+                - listitem [ref=f17e348]:
+                  - button "지포스 RTX3060 Ti" [ref=f17e349] [cursor=pointer]
+                - listitem [ref=f17e351]:
+                  - button "지포스 RTX4070Ti" [ref=f17e352] [cursor=pointer]
+                - listitem [ref=f17e354]:
+                  - button "지포스 RTX3060" [ref=f17e355] [cursor=pointer]
+                - listitem [ref=f17e357]:
+                  - button "지포스GTX1660Super" [ref=f17e358] [cursor=pointer]
+                - listitem [ref=f17e360]:
+                  - button "지포스RTX2060" [ref=f17e361] [cursor=pointer]
+                - listitem [ref=f17e363]:
+                  - button "지포스RTX2060 Super" [ref=f17e364] [cursor=pointer]
+                - listitem [ref=f17e366]:
+                  - button "지포스GTX1060" [ref=f17e367] [cursor=pointer]
+                - listitem [ref=f17e369]:
+                  - button "지포스 RTX3050" [ref=f17e370] [cursor=pointer]
+                - listitem [ref=f17e372]:
+                  - button "지포스RTX3070" [ref=f17e373] [cursor=pointer]
+                - listitem [ref=f17e375]:
+                  - button "지포스GTX1660" [ref=f17e376] [cursor=pointer]
+                - listitem [ref=f17e378]:
+                  - button "지포스GTX1650" [ref=f17e379] [cursor=pointer]
+                - listitem [ref=f17e381]:
+                  - button "지포스 RTX4090" [ref=f17e382] [cursor=pointer]
+            - generic [ref=f17e384]:
+              - generic [ref=f17e385]: 가격
+              - generic [ref=f17e386]:
+                - list [ref=f17e387]:
+                  - listitem [ref=f17e388]:
+                    - button "26만원 ~ 58만원" [ref=f17e389] [cursor=pointer]
+                  - listitem [ref=f17e390]:
+                    - button [ref=f17e391] [cursor=pointer]:
+                      - text: 96만원 ~ 140만원
+                      - img "HIT" [ref=f17e392]
+                  - listitem [ref=f17e394]:
+                    - button "140만원 ~ 220만원" [ref=f17e395] [cursor=pointer]
+                  - listitem [ref=f17e396]:
+                    - button "180만원 ~ 280만원" [ref=f17e397] [cursor=pointer]
+                  - listitem [ref=f17e398]:
+                    - button "250만원 ~ 380만원" [ref=f17e399] [cursor=pointer]
+                - generic [ref=f17e400]:
+                  - generic [ref=f17e401]: 직접입력
+                  - generic [ref=f17e402]:
+                    - textbox "최소가격 입력" [ref=f17e403]:
+                      - /placeholder: "0"
+                    - text: 원
+                  - generic [ref=f17e404]: "~"
+                  - generic [ref=f17e405]:
+                    - textbox "최대가격 입력" [ref=f17e406]:
+                      - /placeholder: 999,999,990
+                    - text: 원
+                  - button "가격대 검색" [ref=f17e407] [cursor=pointer]
+            - generic [ref=f17e408]:
+              - heading "배송/혜택" [level=4] [ref=f17e409]
+              - list [ref=f17e410]:
+                - listitem [ref=f17e411]:
+                  - button "n배송 빠르게 받기" [ref=f17e412] [cursor=pointer]:
+                    - generic [ref=f17e422]: n배송
+                    - text: 빠르게 받기
+                - listitem [ref=f17e423]:
+                  - button "빠른배송 전체" [ref=f17e424] [cursor=pointer]
+                - listitem [ref=f17e425]:
+                  - button "무료배송" [ref=f17e426] [cursor=pointer]
+                - listitem [ref=f17e427]:
+                  - button "배송비포함 혜택가" [ref=f17e428] [cursor=pointer]
+                - listitem [ref=f17e429]:
+                  - button "4.8 이상" [ref=f17e430] [cursor=pointer]
+                - listitem [ref=f17e433]:
+                  - button "희망일배송" [ref=f17e434] [cursor=pointer]
+                - listitem [ref=f17e435]:
+                  - button "정기구독" [ref=f17e436] [cursor=pointer]
+                - listitem [ref=f17e437]:
+                  - button "무료교환반품" [ref=f17e438] [cursor=pointer]
+                - listitem [ref=f17e439]:
+                  - button "핫딜" [ref=f17e440] [cursor=pointer]
+                - listitem [ref=f17e441]:
+                  - button "카드할인" [ref=f17e442] [cursor=pointer]
+                - listitem [ref=f17e443]:
+                  - button "쿠폰" [ref=f17e444] [cursor=pointer]
+                - listitem [ref=f17e445]:
+                  - button "적립" [ref=f17e446] [cursor=pointer]
+            - generic [ref=f17e447]:
+              - heading "색상" [level=4] [ref=f17e448]
+              - generic [ref=f17e450]:
+                - button "블랙" [ref=f17e452] [cursor=pointer]
+                - button "그레이" [ref=f17e455] [cursor=pointer]
+                - button "화이트" [ref=f17e458] [cursor=pointer]
+                - button "레드" [ref=f17e461] [cursor=pointer]
+                - button "브라운" [ref=f17e464] [cursor=pointer]
+                - button "오렌지" [ref=f17e467] [cursor=pointer]
+                - button "골드" [ref=f17e470] [cursor=pointer]
+                - button "옐로우" [ref=f17e473] [cursor=pointer]
+                - button "올리브" [ref=f17e476] [cursor=pointer]
+                - button "라임" [ref=f17e479] [cursor=pointer]
+                - button "그린" [ref=f17e482] [cursor=pointer]
+                - button "스카이블루" [ref=f17e485] [cursor=pointer]
+                - button "블루" [ref=f17e488] [cursor=pointer]
+                - button "네이비" [ref=f17e491] [cursor=pointer]
+                - button "퍼플" [ref=f17e494] [cursor=pointer]
+                - button "플럼" [ref=f17e497] [cursor=pointer]
+                - button "핑크" [ref=f17e500] [cursor=pointer]
+          - generic [ref=f17e502]:
+            - button "필터 전체보기" [ref=f17e503] [cursor=pointer]
+            - paragraph [ref=f17e507]: 필터를 선택하여 원하는 상품을 빠르게 찾아보세요.
+        - generic [ref=f17e508]:
+          - generic [ref=f17e509]:
+            - generic [ref=f17e510]:
+              - heading "판매처" [level=3] [ref=f17e511]
+              - list [ref=f17e512]:
+                - listitem [ref=f17e513]:
+                  - button "전체21,617,343 선택됨" [ref=f17e514] [cursor=pointer]:
+                    - text: 전체21,617,343
+                    - generic [ref=f17e515]: 선택됨
+                - listitem [ref=f17e516]:
+                  - button "가격비교" [ref=f17e517] [cursor=pointer]
+                - listitem [ref=f17e518]:
+                  - button "네이버페이" [ref=f17e519] [cursor=pointer]
+                - listitem [ref=f17e520]:
+                  - button "백화점/홈쇼핑" [ref=f17e521] [cursor=pointer]
+                - listitem [ref=f17e522]:
+                  - button "쇼핑윈도" [ref=f17e523] [cursor=pointer]
+                - listitem [ref=f17e524]:
+                  - button "해외직구" [ref=f17e525] [cursor=pointer]
+              - generic [ref=f17e526]:
+                - generic [ref=f17e527]:
+                  - generic [ref=f17e528]: 정렬
+                  - button "네이버 랭킹순 선택" [ref=f17e529] [cursor=pointer]:
+                    - text: 네이버 랭킹순
+                    - generic [ref=f17e530]: 선택
+                  - button "낮은 가격순" [ref=f17e531] [cursor=pointer]
+                  - button "높은 가격순" [ref=f17e532] [cursor=pointer]
+                  - button "리뷰 많은순" [ref=f17e533] [cursor=pointer]
+                  - button "리뷰 좋은순" [ref=f17e534] [cursor=pointer]
+                  - button "등록일순" [ref=f17e535] [cursor=pointer]
+                - generic [ref=f17e536]:
+                  - button "쇼핑몰선택" [ref=f17e538] [cursor=pointer]
+                  - button "상품타입(전체)" [ref=f17e540] [cursor=pointer]
+                  - button "40개씩 보기" [ref=f17e542] [cursor=pointer]
+                  - generic [ref=f17e543]:
+                    - button "list 선택" [ref=f17e544] [cursor=pointer]
+                    - button "image" [ref=f17e546] [cursor=pointer]
+                    - button "bigImage"
+            - generic [ref=f17e550]:
+              - generic [ref=f17e552]:
+                - generic [ref=f17e553]:
+                  - generic [ref=f17e554]:
+                    - generic [ref=f17e555]: 구매 260+
+                    - link [ref=f17e556] [cursor=pointer]:
+                      - /url: https://ader.naver.com/v1/FI8qa_5036E1z_5XzALPmaYRE_Bo6KUMbCFwiYGyN8U-ZSgxjU-WWKIXnahcL5yEgHj2OPG2ONZK-QLyjlny3fGLhwV9iyKyx5PPAsrcEnPJ7L_QLdXFRzhDO9z5wEwuLavSBp16vIwRoYMmYdUREjOTWEFMe3MJZlTHIDn70TdCzVSwRUk3hKG2EnZUh7pwcCqL79QTJ0f34Gs0BTj-aP5lInOVq_PbiQ0OpyYvIF7BPHhnM_U8nyqpsq5jl-xQr5OpV_Z_BzXru6BJw6fOJLutJ2BGlZd9vnjW2Uf7DmbRPUSTQ1a15BGBPkYgAjzmnyNsZVcjMZDuFCk-Mh6YFK6ccc2-oWa9UPJAZ8_G7GQ_3XPhvyvORXr8MRXu0KIXiz0wWxKSH8hYV5u7ib0TU6bLF3pk9vGeuOnSSfOTgrcHOWHzM3KWEOYlZA721JB-ocwSgC3YdOArNvuWFFON41uwlq_rVVjaTiXBWpexRbW5KTWXE_wPA4P9oef8Idbz?c=nshop.npla&t=0
+                      - img "조립PC 게이밍컴퓨터 사무용 아이온2 롤 배그 피파 게임용 데스크탑 고사양 본체 01" [ref=f17e557]
+                  - button [ref=f17e558] [cursor=pointer]:
+                    - generic [ref=f17e561]:
+                      - text: 찜하기
+                      - emphasis [ref=f17e562]: "661"
+                - generic [ref=f17e563]:
+                  - link "MD추천 기본 사양부터 풀세팅까지 100% 새제품 사용" [ref=f17e564] [cursor=pointer]:
+                    - /url: https://ader.naver.com/v1/FI8qa_5036E1z_5XzALPmaYRE_Bo6KUMbCFwiYGyN8U-ZSgxjU-WWKIXnahcL5yEgHj2OPG2ONZK-QLyjlny3fGLhwV9iyKyx5PPAsrcEnPJ7L_QLdXFRzhDO9z5wEwuLavSBp16vIwRoYMmYdUREjOTWEFMe3MJZlTHIDn70TdCzVSwRUk3hKG2EnZUh7pwcCqL79QTJ0f34Gs0BTj-aP5lInOVq_PbiQ0OpyYvIF7BPHhnM_U8nyqpsq5jl-xQr5OpV_Z_BzXru6BJw6fOJLutJ2BGlZd9vnjW2Uf7DmbRPUSTQ1a15BGBPkYgAjzmnyNsZVcjMZDuFCk-Mh6YFK6ccc2-oWa9UPJAZ8_G7GQ_3XPhvyvORXr8MRXu0KIXiz0wWxKSH8hYV5u7ib0TU6bLF3pk9vGeuOnSSfOTgrcHOWHzM3KWEOYlZA721JB-ocwSgC3YdOArNvuWFFON41uwlq_rVVjaTiXBWpexRbW5KTWXE_wPA4P9oef8Idbz?c=nshop.npla&t=0
+                  - link "조립PC 게이밍컴퓨터 사무용 아이온2 롤 배그 피파 게임용 데스크탑 고사양 본체 01" [ref=f17e566] [cursor=pointer]:
+                    - /url: https://ader.naver.com/v1/FI8qa_5036E1z_5XzALPmaYRE_Bo6KUMbCFwiYGyN8U-ZSgxjU-WWKIXnahcL5yEgHj2OPG2ONZK-QLyjlny3fGLhwV9iyKyx5PPAsrcEnPJ7L_QLdXFRzhDO9z5wEwuLavSBp16vIwRoYMmYdUREjOTWEFMe3MJZlTHIDn70TdCzVSwRUk3hKG2EnZUh7pwcCqL79QTJ0f34Gs0BTj-aP5lInOVq_PbiQ0OpyYvIF7BPHhnM_U8nyqpsq5jl-xQr5OpV_Z_BzXru6BJw6fOJLutJ2BGlZd9vnjW2Uf7DmbRPUSTQ1a15BGBPkYgAjzmnyNsZVcjMZDuFCk-Mh6YFK6ccc2-oWa9UPJAZ8_G7GQ_3XPhvyvORXr8MRXu0KIXiz0wWxKSH8hYV5u7ib0TU6bLF3pk9vGeuOnSSfOTgrcHOWHzM3KWEOYlZA721JB-ocwSgC3YdOArNvuWFFON41uwlq_rVVjaTiXBWpexRbW5KTWXE_wPA4P9oef8Idbz?c=nshop.npla&t=0
+                  - generic [ref=f17e567]:
+                    - strong [ref=f17e568]:
+                      - generic [ref=f17e569]:
+                        - deletion [ref=f17e570]:
+                          - generic [ref=f17e571]: 정상가
+                          - text: 1,469,890원
+                        - generic [ref=f17e574]:
+                          - emphasis [ref=f17e575]:
+                            - generic [ref=f17e576]: 할인율
+                            - text: 4%
+                          - generic [ref=f17e577]:
+                            - emphasis [ref=f17e578]: 1,399,900
+                            - text: 원
+                        - generic [ref=f17e579]:
+                          - button "광고" [ref=f17e580] [cursor=pointer]
+                          - generic [ref=f17e588]:
+                            - generic [ref=f17e589]:
+                              - strong [ref=f17e590]: 1,394,900
+                              - generic [ref=f17e591]: 원
+                            - generic [ref=f17e592]: 쿠폰할인가
+                          - generic [ref=f17e594]:
+                            - generic [ref=f17e597]: 배송비
+                            - text: 무료
+                    - generic [ref=f17e599]:
+                      - emphasis [ref=f17e600]: 오늘출발
+                      - generic [ref=f17e601]: 오늘(일요일) 배송 휴무
+                  - generic [ref=f17e602]:
+                    - generic [ref=f17e603]: 디지털/가전
+                    - generic [ref=f17e604]: "> PC"
+                    - generic [ref=f17e605]: "> 조립/베어본PC"
+                  - generic [ref=f17e607]:
+                    - 'link "종류 : 조립형PC" [ref=f17e608] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| CPU제조사 : AMD" [ref=f17e609] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| CPU종류 : 라이젠 5" [ref=f17e610] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| CPU : 라이젠5-5600" [ref=f17e611] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 그래픽 : 지포스 RTX5060" [ref=f17e612] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 메인보드 : (AMD)A520칩셋" [ref=f17e613] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 램용량 : 16GB" [ref=f17e614] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 속도(기본클럭) : 3.5GHz" [ref=f17e615] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| SSD용량 : 500GB" [ref=f17e616] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| SSD 인터페이스 : M.2" [ref=f17e617] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 그래픽 메모리 : 8GB" [ref=f17e618] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 파워 : 650W" [ref=f17e619] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 단자 : DisplayPort" [ref=f17e620] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - text: ","
+                    - link "HDMI" [ref=f17e621] [cursor=pointer]:
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - text: ","
+                    - link "USB2.0" [ref=f17e622] [cursor=pointer]:
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - text: ","
+                    - link "USB3.0" [ref=f17e623] [cursor=pointer]:
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 정격 : 정격" [ref=f17e624] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 운영체제 : OS미포함" [ref=f17e625] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 형태 : 타워형" [ref=f17e626] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 케이스분류 : 미들타워" [ref=f17e627] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 색상 : 블랙" [ref=f17e628] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - text: ","
+                    - link "화이트" [ref=f17e629] [cursor=pointer]:
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - text: ","
+                    - link "블랙+화이트" [ref=f17e630] [cursor=pointer]:
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 특징 : 게이밍(게임용)" [ref=f17e631] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 무상AS : 1년" [ref=f17e632] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                  - generic [ref=f17e633]:
+                    - link "리뷰 4.89 246" [ref=f17e634] [cursor=pointer]:
+                      - /url: https://ader.naver.com/v1/FI8qa_5036E1z_5XzALPmaYRE_Bo6KUMbCFwiYGyN8U-ZSgxjU-WWKIXnahcL5yEgHj2OPG2ONZK-QLyjlny3fGLhwV9iyKyx5PPAsrcEnPJ7L_QLdXFRzhDO9z5wEwuLavSBp16vIwRoYMmYdUREjOTWEFMe3MJZlTHIDn70TdCzVSwRUk3hKG2EnZUh7pwcCqL79QTJ0f34Gs0BTj-aP5lInOVq_PbiQ0OpyYvIF7BPHhnM_U8nyqpsq5jl-xQr5OpV_Z_BzXru6BJw6fOJLutJ2BGlZd9vnjW2Uf7DmbRPUSTQ1a15BGBPkYgAjzmnyNsZVcjMZDuFCk-Mh6YFK6ccc2-oWa9UPJAZ8_G7GQ_3XPhvyvORXr8MRXu0KIXiz0wWxKSH8hYV5u7ib0TU6bLF3pk9vGeuOnSSfOTgrcHOWHzM3KWEOYlZA721JB-ocwSgC3YdOArNvuWFFON41uwlq_rVVjaTiXBWpexRbW5KTWXE_wPA4P9oef8Idbz?c=nshop.npla&t=0
+                      - generic [ref=f17e635]: 리뷰
+                      - text: "4.89"
+                      - emphasis [ref=f17e638]: "246"
+                    - generic [ref=f17e639]: 찜661
+                    - generic [ref=f17e640]: 등록일 2025.02.
+                    - link "신고하기" [ref=f17e642] [cursor=pointer]:
+                      - /url: "#"
+                - generic [ref=f17e647]:
+                  - generic [ref=f17e648]:
+                    - link "아싸컴" [ref=f17e649] [cursor=pointer]:
+                      - /url: https://ader.naver.com/v1/FI8qa_5036E1z_5XzALPmaYRE_Bo6KUMbCFwiYGyN8U-ZSgxjU-WWKIXnahcL5yEgHj2OPG2ONZK-QLyjlny3fGLhwV9iyKyx5PPAsrcEnPJ7L_QLdXFRzhDO9z5wEwuLavSBp16vIwRoYMmYdUREjOTWEFMe3MJZlTHIDn70TdCzVSwRUk3hKG2EnZUh7pwcCqL79QTJ0f34Gs0BTj-aP5lInOVq_PbiQ0OpyYvIF7BPHhnM_U8nyqpsq5jl-xQr5OpV_Z_BzXru6BJw6fOJLutJ2BGlZd9vnjW2Uf7DmbRPUSTQ1a15BGBPkYgAjzmnyNsZVcjMZDuFCk-Mh6YFK6ccc2-oWa9UPJAZ8_G7GQ_3XPhvyvORXr8MRXu0KIXiz0wWxKSH8hYV5u7ib0TU6bLF3pk9vGeuOnSSfOTgrcHOWHzM3KWEOYlZA721JB-ocwSgC3YdOArNvuWFFON41uwlq_rVVjaTiXBWpexRbW5KTWXE_wPA4P9oef8Idbz?c=nshop.npla&t=0
+                    - link "상품만 보기" [ref=f17e650] [cursor=pointer]:
+                      - /url: "#"
+                  - generic [ref=f17e651]:
+                    - generic [ref=f17e652]:
+                      - generic [ref=f17e653]: 네이버플러스멤버십
+                      - generic [ref=f17e660]: 포인트 최대 13,999원
+                    - generic [ref=f17e661]:
+                      - emphasis [ref=f17e662]: 적립
+                      - emphasis [ref=f17e663]: 쿠폰
+                      - button "구매정보" [ref=f17e664] [cursor=pointer]
+              - generic [ref=f17e666]:
+                - generic [ref=f17e667]:
+                  - generic [ref=f17e668]:
+                    - generic [ref=f17e669]: 구매 1천+
+                    - link [ref=f17e670] [cursor=pointer]:
+                      - /url: https://ader.naver.com/v1/F0Zm1F3Y0Dl4BSMdl9_Pj6XBrDhgwfC2FRckVZvrEkuKu6gJ-8Cle4wDXQWAZQ1QIHMABMKZY4OK30RErQfZfB7hU3fB2LwDFEfUxARJYd0dT2npNg233Xq-M4p-g5zeSiJ2LKv606lQUlKDeEuoAKcYen66PVlMOTyAnNHUdLH_zsqFa9pvYBHiwHSa0DUrbC3C8vdMG4uXroPNGG823URAtssuQymc3OhIHA08RYAh9L-rkkoq5YwMKanFaLxng06qv03J2-BhRqtZ5CiceF4B3BXysjzM1ivcFAO3EQq2azF42GIMXLN50De8JzMiniPUH_8JKY7BOyh5vWbf6NmHDAt8kw2YyolyCY9HckE=?c=nshop.npla&t=0
+                  - button [ref=f17e672] [cursor=pointer]:
+                    - generic [ref=f17e675]:
+                      - text: 찜하기
+                      - emphasis [ref=f17e676]: 3,834
+                - generic [ref=f17e677]:
+                  - link "본체,모니터부터 10가지 장비 다 드립니다 쓰기만하세요" [ref=f17e678] [cursor=pointer]:
+                    - /url: https://ader.naver.com/v1/F0Zm1F3Y0Dl4BSMdl9_Pj6XBrDhgwfC2FRckVZvrEkuKu6gJ-8Cle4wDXQWAZQ1QIHMABMKZY4OK30RErQfZfB7hU3fB2LwDFEfUxARJYd0dT2npNg233Xq-M4p-g5zeSiJ2LKv606lQUlKDeEuoAKcYen66PVlMOTyAnNHUdLH_zsqFa9pvYBHiwHSa0DUrbC3C8vdMG4uXroPNGG823URAtssuQymc3OhIHA08RYAh9L-rkkoq5YwMKanFaLxng06qv03J2-BhRqtZ5CiceF4B3BXysjzM1ivcFAO3EQq2azF42GIMXLN50De8JzMiniPUH_8JKY7BOyh5vWbf6NmHDAt8kw2YyolyCY9HckE=?c=nshop.npla&t=0
+                  - link "바로쓰는 게임 컴퓨터 조립PC 장비 풀세팅" [ref=f17e680] [cursor=pointer]:
+                    - /url: https://ader.naver.com/v1/F0Zm1F3Y0Dl4BSMdl9_Pj6XBrDhgwfC2FRckVZvrEkuKu6gJ-8Cle4wDXQWAZQ1QIHMABMKZY4OK30RErQfZfB7hU3fB2LwDFEfUxARJYd0dT2npNg233Xq-M4p-g5zeSiJ2LKv606lQUlKDeEuoAKcYen66PVlMOTyAnNHUdLH_zsqFa9pvYBHiwHSa0DUrbC3C8vdMG4uXroPNGG823URAtssuQymc3OhIHA08RYAh9L-rkkoq5YwMKanFaLxng06qv03J2-BhRqtZ5CiceF4B3BXysjzM1ivcFAO3EQq2azF42GIMXLN50De8JzMiniPUH_8JKY7BOyh5vWbf6NmHDAt8kw2YyolyCY9HckE=?c=nshop.npla&t=0
+                  - generic [ref=f17e681]:
+                    - strong [ref=f17e682]:
+                      - generic [ref=f17e683]:
+                        - deletion [ref=f17e684]:
+                          - generic [ref=f17e685]: 정상가
+                          - text: 1,597,900원
+                        - generic [ref=f17e688]:
+                          - emphasis [ref=f17e689]:
+                            - generic [ref=f17e690]: 할인율
+                            - text: 49%
+                          - generic [ref=f17e691]:
+                            - emphasis [ref=f17e692]: 799,000
+                            - text: 원
+                        - generic [ref=f17e693]:
+                          - button "광고" [ref=f17e694] [cursor=pointer]
+                          - generic [ref=f17e702]:
+                            - generic [ref=f17e703]:
+                              - strong [ref=f17e704]: 797,000
+                              - generic [ref=f17e705]: 원
+                            - generic [ref=f17e706]: 쿠폰할인가
+                          - generic [ref=f17e708]:
+                            - generic [ref=f17e711]: 배송비
+                            - text: 무료
+                    - generic [ref=f17e713]:
+                      - emphasis [ref=f17e714]: 오늘출발
+                      - generic [ref=f17e715]: 오늘(일요일) 배송 휴무
+                  - generic [ref=f17e716]:
+                    - generic [ref=f17e717]: 디지털/가전
+                    - generic [ref=f17e718]: "> PC"
+                    - generic [ref=f17e719]: "> 조립/베어본PC"
+                  - generic [ref=f17e721]:
+                    - 'link "종류 : 조립형PC" [ref=f17e722] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| CPU제조사 : 인텔" [ref=f17e723] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| CPU종류 : 코어i5 14세대" [ref=f17e724] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| CPU : 코어i5-14400F" [ref=f17e725] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 메인보드 : (AMD) A320칩셋" [ref=f17e726] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 램용량 : 8GB" [ref=f17e727] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 램규격 : DDR4" [ref=f17e728] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| SSD용량 : 500GB" [ref=f17e729] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 그래픽 메모리 : 8GB" [ref=f17e730] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 랜 : 유선랜" [ref=f17e731] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - text: ","
+                    - link "무선랜(WIFI)" [ref=f17e732] [cursor=pointer]:
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 단자 : HDMI" [ref=f17e733] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 정격 : 정격" [ref=f17e734] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 운영체제 : 윈도우11" [ref=f17e735] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 운영체제 bit : 64bit" [ref=f17e736] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 확장슬롯 : PCI-Express3.0" [ref=f17e737] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 형태 : 타워형" [ref=f17e738] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 특징 : 게이밍(게임용)" [ref=f17e739] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 품목 : 데스크탑" [ref=f17e740] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 무상AS : 1년" [ref=f17e741] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                  - generic [ref=f17e742]:
+                    - link "리뷰 4.94 4,903" [ref=f17e743] [cursor=pointer]:
+                      - /url: https://ader.naver.com/v1/F0Zm1F3Y0Dl4BSMdl9_Pj6XBrDhgwfC2FRckVZvrEkuKu6gJ-8Cle4wDXQWAZQ1QIHMABMKZY4OK30RErQfZfB7hU3fB2LwDFEfUxARJYd0dT2npNg233Xq-M4p-g5zeSiJ2LKv606lQUlKDeEuoAKcYen66PVlMOTyAnNHUdLH_zsqFa9pvYBHiwHSa0DUrbC3C8vdMG4uXroPNGG823URAtssuQymc3OhIHA08RYAh9L-rkkoq5YwMKanFaLxng06qv03J2-BhRqtZ5CiceF4B3BXysjzM1ivcFAO3EQq2azF42GIMXLN50De8JzMiniPUH_8JKY7BOyh5vWbf6NmHDAt8kw2YyolyCY9HckE=?c=nshop.npla&t=0
+                      - generic [ref=f17e744]: 리뷰
+                      - text: "4.94"
+                      - emphasis [ref=f17e747]: 4,903
+                    - generic [ref=f17e748]: 찜3,834
+                    - generic [ref=f17e749]: 등록일 2022.01.
+                    - link "신고하기" [ref=f17e751] [cursor=pointer]:
+                      - /url: "#"
+                - generic [ref=f17e756]:
+                  - generic [ref=f17e757]:
+                    - link "바른컴퓨터KOREA" [ref=f17e758] [cursor=pointer]:
+                      - /url: https://ader.naver.com/v1/F0Zm1F3Y0Dl4BSMdl9_Pj6XBrDhgwfC2FRckVZvrEkuKu6gJ-8Cle4wDXQWAZQ1QIHMABMKZY4OK30RErQfZfB7hU3fB2LwDFEfUxARJYd0dT2npNg233Xq-M4p-g5zeSiJ2LKv606lQUlKDeEuoAKcYen66PVlMOTyAnNHUdLH_zsqFa9pvYBHiwHSa0DUrbC3C8vdMG4uXroPNGG823URAtssuQymc3OhIHA08RYAh9L-rkkoq5YwMKanFaLxng06qv03J2-BhRqtZ5CiceF4B3BXysjzM1ivcFAO3EQq2azF42GIMXLN50De8JzMiniPUH_8JKY7BOyh5vWbf6NmHDAt8kw2YyolyCY9HckE=?c=nshop.npla&t=0
+                    - link "상품만 보기" [ref=f17e759] [cursor=pointer]:
+                      - /url: "#"
+                  - generic [ref=f17e760]:
+                    - generic [ref=f17e761]:
+                      - generic [ref=f17e762]: 네이버플러스멤버십
+                      - generic [ref=f17e769]: 포인트 최대 7,990원
+                    - generic [ref=f17e770]:
+                      - emphasis [ref=f17e771]: 적립
+                      - emphasis [ref=f17e772]: 쿠폰
+                      - button "구매정보" [ref=f17e773] [cursor=pointer]
+              - generic [ref=f17e775]:
+                - generic [ref=f17e776]:
+                  - generic [ref=f17e777]:
+                    - generic [ref=f17e778]: 구매 580+
+                    - link [ref=f17e779] [cursor=pointer]:
+                      - /url: https://ader.naver.com/v1/F4lET5V1H1d5WSuIw5S0O7fhuaRBmk1DhEKYWr9su8XGFTl3R6hwDcSTdhfxeTH37QCU7slMCBNc0-1Pql7I34KkY5kfeaLvBynx88tSBMxAqywdpBf5NcjqntmB66KXqkXnMO-hKJH4RBuuMcnQJVsWhoS2u883bzq6Zc2RhFWnRhDF6WHtV_BKU-a7Qwv7mONwKtVjaPpJ6iyxUzToOUnu2TivKhXBY-UcJROYSVDPbtPb7rWP4pvTbKF4ZY7HTOu80EECGtLIIqiCCnDpA7SpBqYZ-Ss6K2bc_dMEIJOsPOZ_XybynQ68AccAeDQdlZv8yOb9KU5LwPBugJ7FrdOtc_TOz1yRpwrMtEPVBais65RXEnTLfyN5KKyR6eQTv_aevR7RSQPy2inmNc6Z5hL4W-TqZ572mZE1YNnhikDThI3Pz89aKrxiG0snJGLVF8FlARrSNtRrmiy15fYUlOjeHHdWXz0wltl35gdpuFwEMWmreog-gM38MCIVxia_?c=nshop.npla&t=0
+                  - button [ref=f17e781] [cursor=pointer]:
+                    - generic [ref=f17e784]:
+                      - text: 찜하기
+                      - emphasis [ref=f17e785]: 2,211
+                - generic [ref=f17e786]:
+                  - link "연간 판매량 8만대! 전문가들이 조립하는 컴퓨터" [ref=f17e787] [cursor=pointer]:
+                    - /url: https://ader.naver.com/v1/F4lET5V1H1d5WSuIw5S0O7fhuaRBmk1DhEKYWr9su8XGFTl3R6hwDcSTdhfxeTH37QCU7slMCBNc0-1Pql7I34KkY5kfeaLvBynx88tSBMxAqywdpBf5NcjqntmB66KXqkXnMO-hKJH4RBuuMcnQJVsWhoS2u883bzq6Zc2RhFWnRhDF6WHtV_BKU-a7Qwv7mONwKtVjaPpJ6iyxUzToOUnu2TivKhXBY-UcJROYSVDPbtPb7rWP4pvTbKF4ZY7HTOu80EECGtLIIqiCCnDpA7SpBqYZ-Ss6K2bc_dMEIJOsPOZ_XybynQ68AccAeDQdlZv8yOb9KU5LwPBugJ7FrdOtc_TOz1yRpwrMtEPVBais65RXEnTLfyN5KKyR6eQTv_aevR7RSQPy2inmNc6Z5hL4W-TqZ572mZE1YNnhikDThI3Pz89aKrxiG0snJGLVF8FlARrSNtRrmiy15fYUlOjeHHdWXz0wltl35gdpuFwEMWmreog-gM38MCIVxia_?c=nshop.npla&t=0
+                  - link "게이밍 조립 컴퓨터 견적 조립PC 데스크탑 롤 배그 발로란트 로스트아크 아이온2 본체00" [ref=f17e789] [cursor=pointer]:
+                    - /url: https://ader.naver.com/v1/F4lET5V1H1d5WSuIw5S0O7fhuaRBmk1DhEKYWr9su8XGFTl3R6hwDcSTdhfxeTH37QCU7slMCBNc0-1Pql7I34KkY5kfeaLvBynx88tSBMxAqywdpBf5NcjqntmB66KXqkXnMO-hKJH4RBuuMcnQJVsWhoS2u883bzq6Zc2RhFWnRhDF6WHtV_BKU-a7Qwv7mONwKtVjaPpJ6iyxUzToOUnu2TivKhXBY-UcJROYSVDPbtPb7rWP4pvTbKF4ZY7HTOu80EECGtLIIqiCCnDpA7SpBqYZ-Ss6K2bc_dMEIJOsPOZ_XybynQ68AccAeDQdlZv8yOb9KU5LwPBugJ7FrdOtc_TOz1yRpwrMtEPVBais65RXEnTLfyN5KKyR6eQTv_aevR7RSQPy2inmNc6Z5hL4W-TqZ572mZE1YNnhikDThI3Pz89aKrxiG0snJGLVF8FlARrSNtRrmiy15fYUlOjeHHdWXz0wltl35gdpuFwEMWmreog-gM38MCIVxia_?c=nshop.npla&t=0
+                  - generic [ref=f17e790]:
+                    - strong [ref=f17e791]:
+                      - generic [ref=f17e792]:
+                        - deletion [ref=f17e793]:
+                          - generic [ref=f17e794]: 정상가
+                          - text: 1,872,000원
+                        - generic [ref=f17e797]:
+                          - emphasis [ref=f17e798]:
+                            - generic [ref=f17e799]: 할인율
+                            - text: 43%
+                          - generic [ref=f17e800]:
+                            - emphasis [ref=f17e801]: 1,049,000
+                            - text: 원
+                        - generic [ref=f17e802]:
+                          - button "광고" [ref=f17e803] [cursor=pointer]
+                          - generic [ref=f17e811]:
+                            - generic [ref=f17e812]:
+                              - strong [ref=f17e813]: 1,039,000
+                              - generic [ref=f17e814]: 원
+                            - generic [ref=f17e815]: 쿠폰할인가
+                          - generic [ref=f17e817]:
+                            - generic [ref=f17e820]: 배송비
+                            - text: 무료
+                    - generic [ref=f17e822]:
+                      - emphasis [ref=f17e823]: 오늘출발
+                      - generic [ref=f17e824]: 오늘(일요일) 배송 휴무
+                  - generic [ref=f17e825]:
+                    - generic [ref=f17e826]: 디지털/가전
+                    - generic [ref=f17e827]: "> PC"
+                    - generic [ref=f17e828]: "> 조립/베어본PC"
+                  - generic [ref=f17e830]:
+                    - 'link "종류 : 조립형PC" [ref=f17e831] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| CPU제조사 : 인텔" [ref=f17e832] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| CPU종류 : 코어i5 12세대" [ref=f17e833] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| CPU : 코어i5-12400F" [ref=f17e834] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 그래픽 : 지포스 RTX3050" [ref=f17e835] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 램용량 : 16GB" [ref=f17e836] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 속도(기본클럭) : 2.5GHz" [ref=f17e837] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 부스트클럭 : 4.4GHz" [ref=f17e838] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 램규격 : DDR4" [ref=f17e839] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 코드명 : 엘더레이크(12세대)" [ref=f17e840] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| SSD용량 : 500GB" [ref=f17e841] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| SSD 인터페이스 : NVMeM.2" [ref=f17e842] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 그래픽 메모리 : 6GB" [ref=f17e843] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 파워 : 600W" [ref=f17e844] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 단자 : DisplayPort" [ref=f17e845] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - text: ","
+                    - link "DVI" [ref=f17e846] [cursor=pointer]:
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - text: ","
+                    - link "HDMI" [ref=f17e847] [cursor=pointer]:
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 정격 : 정격" [ref=f17e848] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 운영체제 : 윈도우11" [ref=f17e849] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - text: ","
+                    - link "윈도우11 프로" [ref=f17e850] [cursor=pointer]:
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - text: ","
+                    - link "윈도우11 홈" [ref=f17e851] [cursor=pointer]:
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 케이스분류 : 미들타워" [ref=f17e852] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 색상 : 블랙" [ref=f17e853] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - text: ","
+                    - link "화이트" [ref=f17e854] [cursor=pointer]:
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 특징 : 게이밍(게임용)" [ref=f17e855] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 품목 : 데스크탑" [ref=f17e856] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 무상AS : 1년" [ref=f17e857] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                  - generic [ref=f17e858]:
+                    - link "리뷰 4.93 2,787" [ref=f17e859] [cursor=pointer]:
+                      - /url: https://ader.naver.com/v1/F4lET5V1H1d5WSuIw5S0O7fhuaRBmk1DhEKYWr9su8XGFTl3R6hwDcSTdhfxeTH37QCU7slMCBNc0-1Pql7I34KkY5kfeaLvBynx88tSBMxAqywdpBf5NcjqntmB66KXqkXnMO-hKJH4RBuuMcnQJVsWhoS2u883bzq6Zc2RhFWnRhDF6WHtV_BKU-a7Qwv7mONwKtVjaPpJ6iyxUzToOUnu2TivKhXBY-UcJROYSVDPbtPb7rWP4pvTbKF4ZY7HTOu80EECGtLIIqiCCnDpA7SpBqYZ-Ss6K2bc_dMEIJOsPOZ_XybynQ68AccAeDQdlZv8yOb9KU5LwPBugJ7FrdOtc_TOz1yRpwrMtEPVBais65RXEnTLfyN5KKyR6eQTv_aevR7RSQPy2inmNc6Z5hL4W-TqZ572mZE1YNnhikDThI3Pz89aKrxiG0snJGLVF8FlARrSNtRrmiy15fYUlOjeHHdWXz0wltl35gdpuFwEMWmreog-gM38MCIVxia_?c=nshop.npla&t=0
+                      - generic [ref=f17e860]: 리뷰
+                      - text: "4.93"
+                      - emphasis [ref=f17e863]: 2,787
+                    - generic [ref=f17e864]: 찜2,211
+                    - generic [ref=f17e865]: 등록일 2022.12.
+                    - link "신고하기" [ref=f17e867] [cursor=pointer]:
+                      - /url: "#"
+                    - link "톡톡" [ref=f17e872] [cursor=pointer]:
+                      - /url: "#"
+                - generic [ref=f17e876]:
+                  - generic [ref=f17e877]:
+                    - link "포유컴퓨터" [ref=f17e878] [cursor=pointer]:
+                      - /url: https://ader.naver.com/v1/F4lET5V1H1d5WSuIw5S0O7fhuaRBmk1DhEKYWr9su8XGFTl3R6hwDcSTdhfxeTH37QCU7slMCBNc0-1Pql7I34KkY5kfeaLvBynx88tSBMxAqywdpBf5NcjqntmB66KXqkXnMO-hKJH4RBuuMcnQJVsWhoS2u883bzq6Zc2RhFWnRhDF6WHtV_BKU-a7Qwv7mONwKtVjaPpJ6iyxUzToOUnu2TivKhXBY-UcJROYSVDPbtPb7rWP4pvTbKF4ZY7HTOu80EECGtLIIqiCCnDpA7SpBqYZ-Ss6K2bc_dMEIJOsPOZ_XybynQ68AccAeDQdlZv8yOb9KU5LwPBugJ7FrdOtc_TOz1yRpwrMtEPVBais65RXEnTLfyN5KKyR6eQTv_aevR7RSQPy2inmNc6Z5hL4W-TqZ572mZE1YNnhikDThI3Pz89aKrxiG0snJGLVF8FlARrSNtRrmiy15fYUlOjeHHdWXz0wltl35gdpuFwEMWmreog-gM38MCIVxia_?c=nshop.npla&t=0
+                    - link "상품만 보기" [ref=f17e879] [cursor=pointer]:
+                      - /url: "#"
+                  - generic [ref=f17e880]: 브랜드스토어
+                  - generic [ref=f17e881]:
+                    - generic [ref=f17e882]:
+                      - generic [ref=f17e883]: 공식몰
+                      - generic [ref=f17e888]: 네이버플러스멤버십
+                      - generic [ref=f17e895]: 포인트 최대 10,490원
+                    - generic [ref=f17e896]:
+                      - emphasis [ref=f17e897]: 적립
+                      - emphasis [ref=f17e898]: 쿠폰
+                      - emphasis [ref=f17e899]: 할인
+                      - button "구매정보" [ref=f17e900] [cursor=pointer]
+              - generic [ref=f17e902]:
+                - generic [ref=f17e903]:
+                  - generic [ref=f17e904]:
+                    - generic [ref=f17e905]: 구매 250+
+                    - link [ref=f17e906] [cursor=pointer]:
+                      - /url: https://ader.naver.com/v1/GeUbXISwizntxo9un4Jo-PaBL4zXaJSPJcb2j8WmQ5F5KbY32HGUCdaIYFfoT9TJFxzag7I10tBBk76Yf-893sjgqqqpbri_qo1UD7zJJBosfAS99LsXjD_oCNc1AXy-qnC3AI4wil8pMxmzy1Lw6e3F3amjacT56PHJJESyE1DOqgjdGH4BmG8Qq5c8VskCOfDpc79Drd4D-DUp-kR1ed0UDvHt42AtAxgst0r92uXNsUIU3y4MHStZGqCOj320fbkMsYV8i5FxqkAYMR58WG74TSZU_-GqYXWYBWWl0GphU9pvLu0KJ6jgpHq9KC5WYC-uRooaBgoLb0peJZC3tDfDcrcTX4P1JbEajZ0XZozr5piorHDsAdSpGmSOpT-uyxiflGkSlkyOCSu_9TwfS4zBIGoaOsva35gYZmdKAbzb2MhFxfwf8NoXU0MbZtRG4lLZAVbJBDd-Qht8fcOvjv4_afaIpXVRw8IIjaX0qldsJp1TWA8qpwv7Dzsm2oZ_?c=nshop.npla&t=0
+                  - button [ref=f17e908] [cursor=pointer]:
+                    - generic [ref=f17e911]:
+                      - text: 찜하기
+                      - emphasis [ref=f17e912]: 1,390
+                - generic [ref=f17e913]:
+                  - link "연간 판매량 8만대! 전문가들이 조립하는 컴퓨터" [ref=f17e914] [cursor=pointer]:
+                    - /url: https://ader.naver.com/v1/GeUbXISwizntxo9un4Jo-PaBL4zXaJSPJcb2j8WmQ5F5KbY32HGUCdaIYFfoT9TJFxzag7I10tBBk76Yf-893sjgqqqpbri_qo1UD7zJJBosfAS99LsXjD_oCNc1AXy-qnC3AI4wil8pMxmzy1Lw6e3F3amjacT56PHJJESyE1DOqgjdGH4BmG8Qq5c8VskCOfDpc79Drd4D-DUp-kR1ed0UDvHt42AtAxgst0r92uXNsUIU3y4MHStZGqCOj320fbkMsYV8i5FxqkAYMR58WG74TSZU_-GqYXWYBWWl0GphU9pvLu0KJ6jgpHq9KC5WYC-uRooaBgoLb0peJZC3tDfDcrcTX4P1JbEajZ0XZozr5piorHDsAdSpGmSOpT-uyxiflGkSlkyOCSu_9TwfS4zBIGoaOsva35gYZmdKAbzb2MhFxfwf8NoXU0MbZtRG4lLZAVbJBDd-Qht8fcOvjv4_afaIpXVRw8IIjaX0qldsJp1TWA8qpwv7Dzsm2oZ_?c=nshop.npla&t=0
+                  - link "라이젠5 7500F RTX5060Ti 500GB 게이밍컴퓨터 조립PC 본체 견적 롤 배그" [ref=f17e916] [cursor=pointer]:
+                    - /url: https://ader.naver.com/v1/GeUbXISwizntxo9un4Jo-PaBL4zXaJSPJcb2j8WmQ5F5KbY32HGUCdaIYFfoT9TJFxzag7I10tBBk76Yf-893sjgqqqpbri_qo1UD7zJJBosfAS99LsXjD_oCNc1AXy-qnC3AI4wil8pMxmzy1Lw6e3F3amjacT56PHJJESyE1DOqgjdGH4BmG8Qq5c8VskCOfDpc79Drd4D-DUp-kR1ed0UDvHt42AtAxgst0r92uXNsUIU3y4MHStZGqCOj320fbkMsYV8i5FxqkAYMR58WG74TSZU_-GqYXWYBWWl0GphU9pvLu0KJ6jgpHq9KC5WYC-uRooaBgoLb0peJZC3tDfDcrcTX4P1JbEajZ0XZozr5piorHDsAdSpGmSOpT-uyxiflGkSlkyOCSu_9TwfS4zBIGoaOsva35gYZmdKAbzb2MhFxfwf8NoXU0MbZtRG4lLZAVbJBDd-Qht8fcOvjv4_afaIpXVRw8IIjaX0qldsJp1TWA8qpwv7Dzsm2oZ_?c=nshop.npla&t=0
+                  - strong [ref=f17e918]:
+                    - generic [ref=f17e919]:
+                      - deletion [ref=f17e920]:
+                        - generic [ref=f17e921]: 정상가
+                        - text: 2,091,760원
+                      - generic [ref=f17e924]:
+                        - emphasis [ref=f17e925]:
+                          - generic [ref=f17e926]: 할인율
+                          - text: 14%
+                        - generic [ref=f17e927]:
+                          - emphasis [ref=f17e928]: 1,778,000
+                          - text: 원
+                      - generic [ref=f17e929]:
+                        - button "광고" [ref=f17e930] [cursor=pointer]
+                        - generic [ref=f17e938]:
+                          - generic [ref=f17e939]:
+                            - strong [ref=f17e940]: 1,768,000
+                            - generic [ref=f17e941]: 원
+                          - generic [ref=f17e942]: 쿠폰할인가
+                        - generic [ref=f17e944]:
+                          - generic [ref=f17e947]: 배송비
+                          - text: 무료
+                  - generic [ref=f17e948]:
+                    - generic [ref=f17e949]: 디지털/가전
+                    - generic [ref=f17e950]: "> PC"
+                    - generic [ref=f17e951]: "> 조립/베어본PC"
+                  - generic [ref=f17e953]:
+                    - 'link "종류 : 조립형PC" [ref=f17e954] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| CPU제조사 : AMD" [ref=f17e955] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| CPU종류 : 라이젠 5" [ref=f17e956] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| CPU : 라이젠5-7500F" [ref=f17e957] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 그래픽 : 지포스 RTX5060 TI" [ref=f17e958] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 메인보드 : (AMD) A620칩셋" [ref=f17e959] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 램용량 : 16GB" [ref=f17e960] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 속도(기본클럭) : 3.7GHz" [ref=f17e961] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 부스트클럭 : 5.0GHz" [ref=f17e962] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 터보부스트 : 5.0GHz" [ref=f17e963] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 램규격 : DDR5" [ref=f17e964] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 코드명 : 라파엘" [ref=f17e965] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| SSD용량 : 500GB" [ref=f17e966] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| SSD 인터페이스 : NVMeM.2" [ref=f17e967] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 그래픽 메모리 : 8GB" [ref=f17e968] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 파워 : 600W" [ref=f17e969] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 단자 : HDMI" [ref=f17e970] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - text: ","
+                    - link "DisplayPort(3개)" [ref=f17e971] [cursor=pointer]:
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 정격 : 정격" [ref=f17e972] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 운영체제 : 윈도우11" [ref=f17e973] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - text: ","
+                    - link "윈도우11 프로" [ref=f17e974] [cursor=pointer]:
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - text: ","
+                    - link "윈도우11 홈" [ref=f17e975] [cursor=pointer]:
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 운영체제 bit : 64bit" [ref=f17e976] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 부가기능 : 간편업그레이드" [ref=f17e977] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 형태 : 타워형" [ref=f17e978] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 케이스분류 : 미들타워" [ref=f17e979] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 색상 : 블랙" [ref=f17e980] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - text: ","
+                    - link "화이트" [ref=f17e981] [cursor=pointer]:
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 특징 : 게이밍(게임용)" [ref=f17e982] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 품목 : 데스크탑" [ref=f17e983] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 무상AS : 1년" [ref=f17e984] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                  - generic [ref=f17e985]:
+                    - link "리뷰 4.92 1,239" [ref=f17e986] [cursor=pointer]:
+                      - /url: https://ader.naver.com/v1/GeUbXISwizntxo9un4Jo-PaBL4zXaJSPJcb2j8WmQ5F5KbY32HGUCdaIYFfoT9TJFxzag7I10tBBk76Yf-893sjgqqqpbri_qo1UD7zJJBosfAS99LsXjD_oCNc1AXy-qnC3AI4wil8pMxmzy1Lw6e3F3amjacT56PHJJESyE1DOqgjdGH4BmG8Qq5c8VskCOfDpc79Drd4D-DUp-kR1ed0UDvHt42AtAxgst0r92uXNsUIU3y4MHStZGqCOj320fbkMsYV8i5FxqkAYMR58WG74TSZU_-GqYXWYBWWl0GphU9pvLu0KJ6jgpHq9KC5WYC-uRooaBgoLb0peJZC3tDfDcrcTX4P1JbEajZ0XZozr5piorHDsAdSpGmSOpT-uyxiflGkSlkyOCSu_9TwfS4zBIGoaOsva35gYZmdKAbzb2MhFxfwf8NoXU0MbZtRG4lLZAVbJBDd-Qht8fcOvjv4_afaIpXVRw8IIjaX0qldsJp1TWA8qpwv7Dzsm2oZ_?c=nshop.npla&t=0
+                      - generic [ref=f17e987]: 리뷰
+                      - text: "4.92"
+                      - emphasis [ref=f17e990]: 1,239
+                    - generic [ref=f17e991]: 찜1,390
+                    - generic [ref=f17e992]: 등록일 2023.11.
+                    - link "신고하기" [ref=f17e994] [cursor=pointer]:
+                      - /url: "#"
+                    - link "톡톡" [ref=f17e999] [cursor=pointer]:
+                      - /url: "#"
+                - generic [ref=f17e1003]:
+                  - generic [ref=f17e1004]:
+                    - link "포유컴퓨터" [ref=f17e1005] [cursor=pointer]:
+                      - /url: https://ader.naver.com/v1/GeUbXISwizntxo9un4Jo-PaBL4zXaJSPJcb2j8WmQ5F5KbY32HGUCdaIYFfoT9TJFxzag7I10tBBk76Yf-893sjgqqqpbri_qo1UD7zJJBosfAS99LsXjD_oCNc1AXy-qnC3AI4wil8pMxmzy1Lw6e3F3amjacT56PHJJESyE1DOqgjdGH4BmG8Qq5c8VskCOfDpc79Drd4D-DUp-kR1ed0UDvHt42AtAxgst0r92uXNsUIU3y4MHStZGqCOj320fbkMsYV8i5FxqkAYMR58WG74TSZU_-GqYXWYBWWl0GphU9pvLu0KJ6jgpHq9KC5WYC-uRooaBgoLb0peJZC3tDfDcrcTX4P1JbEajZ0XZozr5piorHDsAdSpGmSOpT-uyxiflGkSlkyOCSu_9TwfS4zBIGoaOsva35gYZmdKAbzb2MhFxfwf8NoXU0MbZtRG4lLZAVbJBDd-Qht8fcOvjv4_afaIpXVRw8IIjaX0qldsJp1TWA8qpwv7Dzsm2oZ_?c=nshop.npla&t=0
+                    - link "상품만 보기" [ref=f17e1006] [cursor=pointer]:
+                      - /url: "#"
+                  - generic [ref=f17e1007]: 브랜드스토어
+                  - generic [ref=f17e1008]:
+                    - generic [ref=f17e1009]:
+                      - generic [ref=f17e1010]: 공식몰
+                      - generic [ref=f17e1015]: 네이버플러스멤버십
+                      - generic [ref=f17e1022]: 포인트 최대 17,780원
+                    - generic [ref=f17e1023]:
+                      - emphasis [ref=f17e1024]: 적립
+                      - emphasis [ref=f17e1025]: 쿠폰
+                      - emphasis [ref=f17e1026]: 할인
+                      - button "구매정보" [ref=f17e1027] [cursor=pointer]
+              - generic [ref=f17e1029]:
+                - generic [ref=f17e1030]:
+                  - link [ref=f17e1032] [cursor=pointer]:
+                    - /url: https://ader.naver.com/v1/bTvA0NoPnAwTMXBbJbePVimBMNCGwtNPhjsPeuX5HuQ75x_nevsoe_b2GTjqjKNzdzyKuhO8dbcbXHU4GpM6xLYajH6WLXtGpIRIvBZpw5ZPkfzJzgfMbllfs1OO5s_ncf0LNvdHPwy4Ijza0A8WMXI_9nYk0ZqWbvYxb7jvCJYx2zgU1Uw3-G7wq6G6b3kERssQF9rSJ0t3cgVjAufgVDUfiYpm4FdeN4pjiacYsCnPWjaeXHmk0kdLB2p5BKyuN0A65UpLzDVSM3w5dvCnfR2Y7aq1uVHLx4ci74AFcvjivJq7Z3LjF4kh-0iMKyh5AB9LrnIBeR6UXQ6kL0xoHXAjgYP6UlaoO1h5IQjw7wAIIEbvwg-qfM9eikj0QQM56zh-C5Q169FVkC5-3bCMcnkLms_K961dj-IL2Zlfw20ECAYA-j6afFscG2tIAbbzhckXrGHnhrrTpEKpQptZrQN7Ae8iA_CDPNOixMPt0WoOmO_ikZ6VhFGQXdLXZcPo?c=nshop.npla&t=0
+                  - button [ref=f17e1034] [cursor=pointer]:
+                    - generic [ref=f17e1037]:
+                      - text: 찜하기
+                      - emphasis [ref=f17e1038]: "20"
+                - generic [ref=f17e1039]:
+                  - link "실시간 조립영상으로 100%정품인증, 책임있는 A/S" [ref=f17e1040] [cursor=pointer]:
+                    - /url: https://ader.naver.com/v1/bTvA0NoPnAwTMXBbJbePVimBMNCGwtNPhjsPeuX5HuQ75x_nevsoe_b2GTjqjKNzdzyKuhO8dbcbXHU4GpM6xLYajH6WLXtGpIRIvBZpw5ZPkfzJzgfMbllfs1OO5s_ncf0LNvdHPwy4Ijza0A8WMXI_9nYk0ZqWbvYxb7jvCJYx2zgU1Uw3-G7wq6G6b3kERssQF9rSJ0t3cgVjAufgVDUfiYpm4FdeN4pjiacYsCnPWjaeXHmk0kdLB2p5BKyuN0A65UpLzDVSM3w5dvCnfR2Y7aq1uVHLx4ci74AFcvjivJq7Z3LjF4kh-0iMKyh5AB9LrnIBeR6UXQ6kL0xoHXAjgYP6UlaoO1h5IQjw7wAIIEbvwg-qfM9eikj0QQM56zh-C5Q169FVkC5-3bCMcnkLms_K961dj-IL2Zlfw20ECAYA-j6afFscG2tIAbbzhckXrGHnhrrTpEKpQptZrQN7Ae8iA_CDPNOixMPt0WoOmO_ikZ6VhFGQXdLXZcPo?c=nshop.npla&t=0
+                  - link "조립PC 게이밍컴퓨터 반본체 7800X3D +32GB+1TB 고사양 게임용 본체 데스크탑" [ref=f17e1042] [cursor=pointer]:
+                    - /url: https://ader.naver.com/v1/bTvA0NoPnAwTMXBbJbePVimBMNCGwtNPhjsPeuX5HuQ75x_nevsoe_b2GTjqjKNzdzyKuhO8dbcbXHU4GpM6xLYajH6WLXtGpIRIvBZpw5ZPkfzJzgfMbllfs1OO5s_ncf0LNvdHPwy4Ijza0A8WMXI_9nYk0ZqWbvYxb7jvCJYx2zgU1Uw3-G7wq6G6b3kERssQF9rSJ0t3cgVjAufgVDUfiYpm4FdeN4pjiacYsCnPWjaeXHmk0kdLB2p5BKyuN0A65UpLzDVSM3w5dvCnfR2Y7aq1uVHLx4ci74AFcvjivJq7Z3LjF4kh-0iMKyh5AB9LrnIBeR6UXQ6kL0xoHXAjgYP6UlaoO1h5IQjw7wAIIEbvwg-qfM9eikj0QQM56zh-C5Q169FVkC5-3bCMcnkLms_K961dj-IL2Zlfw20ECAYA-j6afFscG2tIAbbzhckXrGHnhrrTpEKpQptZrQN7Ae8iA_CDPNOixMPt0WoOmO_ikZ6VhFGQXdLXZcPo?c=nshop.npla&t=0
+                  - strong [ref=f17e1044]:
+                    - generic [ref=f17e1045]:
+                      - deletion [ref=f17e1046]:
+                        - generic [ref=f17e1047]: 정상가
+                        - text: 2,424,770원
+                      - generic [ref=f17e1050]:
+                        - emphasis [ref=f17e1051]:
+                          - generic [ref=f17e1052]: 할인율
+                          - text: 5%
+                        - generic [ref=f17e1053]:
+                          - emphasis [ref=f17e1054]: 2,299,900
+                          - text: 원
+                      - generic [ref=f17e1055]:
+                        - button "광고" [ref=f17e1056] [cursor=pointer]
+                        - generic [ref=f17e1064]:
+                          - generic [ref=f17e1065]:
+                            - strong [ref=f17e1066]: 2,294,900
+                            - generic [ref=f17e1067]: 원
+                          - generic [ref=f17e1068]: 쿠폰할인가
+                        - generic [ref=f17e1070]:
+                          - generic [ref=f17e1073]: 배송비
+                          - text: 무료
+                  - generic [ref=f17e1074]:
+                    - generic [ref=f17e1075]: 디지털/가전
+                    - generic [ref=f17e1076]: "> PC"
+                    - generic [ref=f17e1077]: "> 조립/베어본PC"
+                  - generic [ref=f17e1079]:
+                    - 'link "종류 : 조립형PC" [ref=f17e1080] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| CPU제조사 : AMD" [ref=f17e1081] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| CPU종류 : 라이젠 7" [ref=f17e1082] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| CPU : 라이젠7-7800X3D" [ref=f17e1083] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 그래픽 : CPU내장" [ref=f17e1084] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 메인보드 : (AMD) B850칩셋" [ref=f17e1085] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 램용량 : 32GB" [ref=f17e1086] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 속도(기본클럭) : 4.2GHz" [ref=f17e1087] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 부스트클럭 : 5.0GHz" [ref=f17e1088] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 램규격 : DDR5" [ref=f17e1089] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 코드명 : 라파엘" [ref=f17e1090] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| SSD용량 : 1TB" [ref=f17e1091] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| SSD 인터페이스 : M.2" [ref=f17e1092] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 그래픽 메모리 : 시스템 메모리 공유" [ref=f17e1093] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 파워 : 850W" [ref=f17e1094] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 랜 : 유선랜 2.5Gbps" [ref=f17e1095] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - text: ","
+                    - link "무선랜(WIFI)" [ref=f17e1096] [cursor=pointer]:
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 단자 : DisplayPort" [ref=f17e1097] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - text: ","
+                    - link "HDMI" [ref=f17e1098] [cursor=pointer]:
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - text: ","
+                    - link "USB2.0" [ref=f17e1099] [cursor=pointer]:
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - text: ","
+                    - link "USB3.0" [ref=f17e1100] [cursor=pointer]:
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - text: ","
+                    - link "USB(C-Type)" [ref=f17e1101] [cursor=pointer]:
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - text: ","
+                    - link "USB3.2 Gen2 Type-A" [ref=f17e1102] [cursor=pointer]:
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - text: ","
+                    - link "USB3.2 Gen2 Type-C" [ref=f17e1103] [cursor=pointer]:
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 정격 : 정격" [ref=f17e1104] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 운영체제 : OS미포함" [ref=f17e1105] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 확장슬롯 : PCI-Express5.0" [ref=f17e1106] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 블루투스 : 블루투스" [ref=f17e1107] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 형태 : 타워형" [ref=f17e1108] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 케이스분류 : 미들타워" [ref=f17e1109] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 색상 : 블랙" [ref=f17e1110] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 특징 : 게이밍(게임용)" [ref=f17e1111] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 품목 : 데스크탑" [ref=f17e1112] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                    - 'link "| 무상AS : 1년" [ref=f17e1113] [cursor=pointer]':
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0#
+                  - generic [ref=f17e1114]:
+                    - generic [ref=f17e1115]: 등록일 2026.01.
+                    - link "신고하기" [ref=f17e1117] [cursor=pointer]:
+                      - /url: "#"
+                - generic [ref=f17e1122]:
+                  - generic [ref=f17e1123]:
+                    - link "아싸컴" [ref=f17e1124] [cursor=pointer]:
+                      - /url: https://ader.naver.com/v1/bTvA0NoPnAwTMXBbJbePVimBMNCGwtNPhjsPeuX5HuQ75x_nevsoe_b2GTjqjKNzdzyKuhO8dbcbXHU4GpM6xLYajH6WLXtGpIRIvBZpw5ZPkfzJzgfMbllfs1OO5s_ncf0LNvdHPwy4Ijza0A8WMXI_9nYk0ZqWbvYxb7jvCJYx2zgU1Uw3-G7wq6G6b3kERssQF9rSJ0t3cgVjAufgVDUfiYpm4FdeN4pjiacYsCnPWjaeXHmk0kdLB2p5BKyuN0A65UpLzDVSM3w5dvCnfR2Y7aq1uVHLx4ci74AFcvjivJq7Z3LjF4kh-0iMKyh5AB9LrnIBeR6UXQ6kL0xoHXAjgYP6UlaoO1h5IQjw7wAIIEbvwg-qfM9eikj0QQM56zh-C5Q169FVkC5-3bCMcnkLms_K961dj-IL2Zlfw20ECAYA-j6afFscG2tIAbbzhckXrGHnhrrTpEKpQptZrQN7Ae8iA_CDPNOixMPt0WoOmO_ikZ6VhFGQXdLXZcPo?c=nshop.npla&t=0
+                    - link "상품만 보기" [ref=f17e1125] [cursor=pointer]:
+                      - /url: "#"
+                  - generic [ref=f17e1126]:
+                    - generic [ref=f17e1127]:
+                      - generic [ref=f17e1128]: 네이버플러스멤버십
+                      - generic [ref=f17e1135]: 포인트 최대 22,999원
+                    - generic [ref=f17e1136]:
+                      - emphasis [ref=f17e1137]: 적립
+                      - emphasis [ref=f17e1138]: 쿠폰
+                      - button "구매정보" [ref=f17e1139] [cursor=pointer]
+            - generic [ref=f17e1140]:
+              - generic [ref=f17e1141]: 알림
+              - text: 네이버 가격비교에서는 각 쇼핑몰에서 받은 상품 정보만을 제공하며, 쇼핑몰의 정보와 일치하지 않을 수 있으므로 반드시 해당 쇼핑몰에서 정확한 정보를 확인하시기 바랍니다.
+              - link "법적고지 보기" [ref=f17e1142] [cursor=pointer]:
+                - /url: https://shopping.naver.com/user/legalbasis.nhn
+              - text: "포인트 최종 적립금액은 네이버페이 포인트 사용, 쿠폰 사용 여부 및 옵션 가격에 따라 달라질 수 있습니다.현금결제시 주의사항 안내 : 무통장입금 등의 현금결제시 거래안전 확보를 위해 반드시 에스크로 결제를 이용하여 주시기 바랍니다."
+              - link "자세히 보기" [ref=f17e1143] [cursor=pointer]:
+                - /url: https://shopping.naver.com/user/legalbasis.nhn
+            - generic [ref=f17e1144]:
+              - generic [ref=f17e1145]:
+                - generic [ref=f17e1146]:
+                  - generic [ref=f17e1147]: 현재 페이지
+                  - text: "1"
+                - link "2" [ref=f17e1148] [cursor=pointer]:
+                  - /url: "#"
+                - link "3" [ref=f17e1149] [cursor=pointer]:
+                  - /url: "#"
+                - link "4" [ref=f17e1150] [cursor=pointer]:
+                  - /url: "#"
+                - link "5" [ref=f17e1151] [cursor=pointer]:
+                  - /url: "#"
+                - link "6" [ref=f17e1152] [cursor=pointer]:
+                  - /url: "#"
+                - link "7" [ref=f17e1153] [cursor=pointer]:
+                  - /url: "#"
+                - link "8" [ref=f17e1154] [cursor=pointer]:
+                  - /url: "#"
+                - link "9" [ref=f17e1155] [cursor=pointer]:
+                  - /url: "#"
+                - link "10" [ref=f17e1156] [cursor=pointer]:
+                  - /url: "#"
+              - link "다음" [ref=f17e1157] [cursor=pointer]:
+                - /url: "#"
+            - generic [ref=f17e1158]:
+              - generic [ref=f17e1159]:
+                - strong [ref=f17e1160]: 컴퓨터 도서 검색
+                - link "네이버 도서 홈 바로가기" [ref=f17e1161] [cursor=pointer]:
+                  - /url: /book/home
+              - list [ref=f17e1162]:
+                - listitem [ref=f17e1163]:
+                  - img "클로드 코드 제대로 시작하기" [ref=f17e1165]
+                  - generic [ref=f17e1166]:
+                    - generic [ref=f17e1167]: 클로드 코드 제대로 시작하기 (최신 클로드 코드 완벽 반영! 바이브 코딩부터 숏폼 자동화, AI 비서, SDD, 하네스 엔지니어링까지, 에이전틱 코딩)
+                    - generic [ref=f17e1168]:
+                      - text: 최저
+                      - strong [ref=f17e1169]: 28,800
+                      - text: 원
+                    - generic [ref=f17e1170]:
+                      - generic [ref=f17e1173]: 배송비
+                      - text: 무료
+                    - generic [ref=f17e1174]: 주홍철 외 1명
+                    - button "찜하기" [ref=f17e1175] [cursor=pointer]
+                  - link "상품자세히보기" [ref=f17e1179] [cursor=pointer]:
+                    - /url: https://cr3.shopping.naver.com/book/adcr?x=VkV8dICiwHlQFzo4KxwOnv%2F%2F%2Fw%3D%3DsNI3ZNpakyYT4%2BPvPdodWzBzPvlYKZlVwRT3Pq%2FEVRfUaE9s9qysLrPZoJFgoskf3%2BYIM%2FDQ4SPV9sB6xp7sBjnQ%2B7wfyV4hhkWfDt5HWfKVdaBmjd%2BLnCRu879tbm0K6deBUCvU1R3u80KhNM7TOtYBsJjzV%2F3vl5Lmd9HbkUGJ0TdJ1X8vuHyO9rFOUOzcGHgCXprE3DCGbTcQFFn2T9Au0JVmWOQFrvGGASpF6W0nRFRliI6EgZ3q9ynLVbkbZ04kxTL5mU2MubxA6mNUomW6xn5COEDewmfCWnNQKO8fDpmNu2Rs3tEPrV0ZTODsb38uk17FBIdYbHeZw64ZPaJhFj8%2ByqqWjQjfdh70t8UWcLccMYPMEzsPMxvjZ0xLQLC0XpgZ87Bbo4fuNiF1m%2B4REHUEhmBYz8W8bET4FT5HkydTWL82s6kIfcsKaF3wMgPAffpGA0Ncgb9p4Le4Fkn7SmBjbIRhqR5rUM7ii4lqcdX5JBewKlP287CDWQtXl7c74le3FWmsOv88Ep0Slqve3D%2FmcsBHVE967UnD2dBVrK5HUwiG7gr38geX4dW1FnLxib98NRo4s4vVLuYKq6107QETwPQxDE8RqSuW78i8%3D&nvMid=61020214767&catId=50010921
+                - listitem [ref=f17e1180]:
+                  - img "AI 프롬프트 어휘 사전" [ref=f17e1182]
+                  - generic [ref=f17e1183]:
+                    - generic [ref=f17e1184]: AI 프롬프트 어휘 사전 (결과의 차이를 만드는 핵심 어휘 100)
+                    - generic [ref=f17e1185]:
+                      - text: 최저
+                      - strong [ref=f17e1186]: 22,500
+                      - text: 원
+                    - generic [ref=f17e1187]:
+                      - generic [ref=f17e1190]: 배송비
+                      - text: 무료
+                    - generic [ref=f17e1191]: 류한석
+                    - button "찜하기" [ref=f17e1192] [cursor=pointer]
+                  - link "상품자세히보기" [ref=f17e1196] [cursor=pointer]:
+                    - /url: https://cr3.shopping.naver.com/book/adcr?x=uDbK5Xo2zCarkS%2B0LVrZk%2F%2F%2F%2Fw%3D%3DstdtaES3%2BdfqRovHryEYKkEuj4rfUNMV23C3ZkU7ratwl2%2BMiG5w7FunAse%2Fmkf7Ji6jOuFtSH7Z0uXmWL%2BfEoxHY003cXEQIl56Ra1FFq9gwipJEd83oVMT090iukPjmEXS1%2F4cfMm8jJ1MXhVPYocOmY27ZGze0Q%2BtXRlM4Oxv%2BUM1tGbzrBpuVK01HA8wjty5d6Vkc7ZWHYQmHbiuTXV%2Bjm8lXvWUeDVHBLmrua3S6xCJXgyxdewB0DPMloZasZDR1cDJ6pgqWi40Q3CwGEp8CVwRRDkCOjJyN6qOY7h5D4P%2Bj2CVvS6QkrpszyaIovoQgkHGrtEXTA9tg6tyybFG2mkEMApQmImubvkGqF6%2FM1PnCXofjuEAn1PvuUmGdZzqTo%2F14FGm8aXuZYbmX3plNvDqJlBdgK3AleXEInYS%2FTsuLlVQxh%2FKS35HvIjDxyDz35EKdOGNekZ4EAvYm1hapdbaPVZo2FVa%2BLqrw720wjN4JFcvI%2BIGCEMq2Mq8YDbsM9xU4pTdSx%2F2Yg%2B1xipbhrFa%2FL7h4%2Fm6g%2BZF35q2HXM1kak7h4RFfUFWFDnxeb1NmOoRBMBsXNQGXzjfbC5UTLdKzw7sQj8aqgiR5neo%3D&nvMid=62096765699&catId=50010921
+                - listitem [ref=f17e1197]:
+                  - img "2027 한 권으로 끝내는 시나공 컴활 2급 필기+실기" [ref=f17e1199]
+                  - generic [ref=f17e1200]:
+                    - generic [ref=f17e1201]: 2027 한 권으로 끝내는 시나공 컴활 2급 필기+실기 (컴퓨터활용능력 2급)
+                    - generic [ref=f17e1202]:
+                      - text: 최저
+                      - strong [ref=f17e1203]: 23,400
+                      - text: 원
+                    - generic [ref=f17e1204]:
+                      - generic [ref=f17e1207]: 배송비
+                      - text: 무료
+                    - generic [ref=f17e1208]: 길벗R&D
+                    - button "찜하기" [ref=f17e1209] [cursor=pointer]
+                  - link "상품자세히보기" [ref=f17e1213] [cursor=pointer]:
+                    - /url: https://cr3.shopping.naver.com/book/adcr?x=Ux37zR38%2FnzzVyH12NUG2P%2F%2F%2Fw%3D%3Ds6VDQtkukpQ2%2F5rt%2BqcTSu6RcdaLpx5mp3AzKPFyZpQAl2%2BMiG5w7FunAse%2Fmkf7JMy8LjPgSnl8lDARNCzB1qhHY003cXEQIl56Ra1FFq9gwipJEd83oVMT090iukPjmEXS1%2F4cfMm8jJ1MXhVPYocOmY27ZGze0Q%2BtXRlM4Oxv%2BUM1tGbzrBpuVK01HA8wjG5dDujzJRDZvetPBSfwXzF%2Bjm8lXvWUeDVHBLmrua3S6xCJXgyxdewB0DPMloZasZDR1cDJ6pgqWi40Q3CwGEp8CVwRRDkCOjJyN6qOY7h5D4P%2Bj2CVvS6QkrpszyaIovoQgkHGrtEXTA9tg6tyybPOCjVuoT4Bb%2FoN10tLgs1rM1PnCXofjuEAn1PvuUmGdFpvvm5aqqiLXbUgdZ5PZWntwse2jJ7M9mZpIJHYZi8ynUVEm6CNsLPabt%2FE5gQtTEVp66gCrjJXNFuq5e5o71ewmQuu4qgwt65e1Or45L15d5HnZhr13JE%2BhnlVUd8WGvoQHAeJi14QZigg2s46DUa%2F5WwAYQV%2BPiH82%2BdF9chu5nxr85mdvn0qZGufo9727E4b74g6Jy01y%2BviVS0jV%2BPbpvUA3ON%2BRpqsB5DEZg6cqHVEaBjWga3OskBmXSIPwpvbd7Rw%2BbnwyuoEB%2FJCK9w%3D%3D&nvMid=61784893831&catId=50010702
+                - listitem [ref=f17e1214]:
+                  - img "챗GPT · 제미나이 · 클로드까지 모두를 위한 AI" [ref=f17e1216]
+                  - generic [ref=f17e1217]:
+                    - generic [ref=f17e1218]: 챗GPT · 제미나이 · 클로드까지 모두를 위한 AI (ChatGPT부터 Google Gemini, Claude, 수노, 노트북LM, Flow, Omni, 나노바나나, 감마, 냅킨, 캡컷 숏폼 편집까지 초보자도 바로 쓰는 인공지능)
+                    - generic [ref=f17e1219]:
+                      - text: 최저
+                      - strong [ref=f17e1220]: 19,800
+                      - text: 원
+                    - generic [ref=f17e1221]:
+                      - generic [ref=f17e1224]: 배송비
+                      - text: 무료
+                    - generic [ref=f17e1225]: 지현이(디지털거북이)
+                    - button "찜하기" [ref=f17e1226] [cursor=pointer]
+                  - link "상품자세히보기" [ref=f17e1230] [cursor=pointer]:
+                    - /url: https://cr3.shopping.naver.com/book/adcr?x=OoLZ74i2xMdAU93fcvZdOf%2F%2F%2Fw%3D%3DsNlYo7%2BurlMQE2Aiov6lXONzcY6uYKttgQw5TM1P6nUAaE9s9qysLrPZoJFgoskf3mMCdKQkSscrn6rRZiJS1WHQ%2B7wfyV4hhkWfDt5HWfKVdaBmjd%2BLnCRu879tbm0K6deBUCvU1R3u80KhNM7TOtYBsJjzV%2F3vl5Lmd9HbkUGJ0TdJ1X8vuHyO9rFOUOzcGHeflqvpSsBMzeXzKqVrmugu0JVmWOQFrvGGASpF6W0nRFRliI6EgZ3q9ynLVbkbZ04kxTL5mU2MubxA6mNUomW6xn5COEDewmfCWnNQKO8fDpmNu2Rs3tEPrV0ZTODsb38uk17FBIdYbHeZw64ZPaOM4Aymq3F9w5N50vpUuMLucLccMYPMEzsPMxvjZ0xLQ6R1XIcZOna3qgD3JwJono06DG%2Bv3ozS%2BI8aIsPrJUT0OfhdROTu2ps4ksJRARpgggcKAlG7y0OzL0DVpdvLrKfr2Rl%2F1Kh8hz1kmPGFKUZh0%2FgrUM%2Br3Woy1%2B7jrU4d%2Fq8wwyZChKQrzJPU0FWrXIVkWyfv4g5OKQLdDb%2B%2FxfB8%2FzM77%2B%2Bmg%2BMPhLqrhpMsbRl59BSc0SsYPu%2F5FCaCgAF8lUwEEZYpxMjpFobz9i%2FRFUprD%2BicKed7TWADQain2jPac%2FaoL7KL4nFrmpUTcTw%3D%3D&nvMid=60642468688&catId=50010921
+                - listitem [ref=f17e1231]:
+                  - img "2027 알기사 정보보안기사(산업기사) 필기 기본서 (이론+핵심기출1200제)" [ref=f17e1233]
+                  - generic [ref=f17e1234]:
+                    - generic [ref=f17e1235]: 2027 알기사 정보보안기사(산업기사) 필기 기본서 (이론+핵심기출1200제) (2027 KCA 개정 출제기준 반영 / 최고 합격률과 적중률 기록(합격수기 포함))
+                    - generic [ref=f17e1236]:
+                      - text: 최저
+                      - strong [ref=f17e1237]: 36,000
+                      - text: 원
+                    - generic [ref=f17e1238]:
+                      - generic [ref=f17e1241]: 배송비
+                      - text: 무료
+                    - generic [ref=f17e1242]: 조현준
+                    - button "찜하기" [ref=f17e1243] [cursor=pointer]
+                  - link "상품자세히보기" [ref=f17e1247] [cursor=pointer]:
+                    - /url: https://cr3.shopping.naver.com/book/adcr?x=yYd4n7jzREZ8DusLuO7zXv%2F%2F%2Fw%3D%3DsXaAPQrrIwr9%2BsazF5Nn4BX8WFMWXW3KETSENkAS6%2FEUl2%2BMiG5w7FunAse%2Fmkf7JMvDbZ1tL39goy2F5A%2BOgFhHY003cXEQIl56Ra1FFq9gwipJEd83oVMT090iukPjmEXS1%2F4cfMm8jJ1MXhVPYocOmY27ZGze0Q%2BtXRlM4Oxv%2BUM1tGbzrBpuVK01HA8wjPJ%2B7Y%2BWvtrqgTHqEGFYoMF%2Bjm8lXvWUeDVHBLmrua3S6xCJXgyxdewB0DPMloZasZDR1cDJ6pgqWi40Q3CwGEp8CVwRRDkCOjJyN6qOY7h5D4P%2Bj2CVvS6QkrpszyaIovoQgkHGrtEXTA9tg6tyybCfKsKITtEUV7CjQeSsy44vM1PnCXofjuEAn1PvuUmGdU5CNRbG4Xv%2FKPcCBhmXKdTWxr7TwQSD%2BQGUubKFkkqOnUVEm6CNsLPabt%2FE5gQtTXYP9z4g%2B3XYtdbQ%2Bnio4yrmbta5d2NaM6BGu0GDkZObLBV3of3BPcMBg67Oh234Lyds6M9Lrh%2FeL1C0f4z%2BZtTI7wGMQoRZWtK5L7WGxXeDTHKCi4sy2D%2BSpgM8XrwpHpJrjpE5q3DyPpbuboEpWYydyPZcc0rTOb0ojXGTYBUGW4axWvy%2B4eP5uoPmRd%2BatllbM3KSYhuJysdi%2B0xg0P29TZjqEQTAbFzUBl8432wuVEy3Ss8O7EI%2FGqoIkeZ3q&nvMid=62255741446&catId=50010766
+                - listitem [ref=f17e1248]:
+                  - img "일 잘하는 직장인의 AI 활용법" [ref=f17e1250]
+                  - generic [ref=f17e1251]:
+                    - generic [ref=f17e1252]: 일 잘하는 직장인의 AI 활용법 (구글 제미나이, 노트북LM, 나노바나나, 챗GPT, 클로드, 퍼플렉시티, Flow, Gems, 딥 리서치, 캡컷, Make 등 상황별로 골라 쓰는 AI 업무 툴 완전 가이드)
+                    - generic [ref=f17e1253]:
+                      - text: 최저
+                      - strong [ref=f17e1254]: 19,800
+                      - text: 원
+                    - generic [ref=f17e1255]:
+                      - generic [ref=f17e1258]: 배송비
+                      - text: 무료
+                    - generic [ref=f17e1259]: 김덕중 외 2명
+                    - button "찜하기" [ref=f17e1260] [cursor=pointer]
+                  - link "상품자세히보기" [ref=f17e1264] [cursor=pointer]:
+                    - /url: https://cr3.shopping.naver.com/book/adcr?x=30hsjb7kL%2BUcgZI57hm6Ev%2F%2F%2Fw%3D%3Dseu5MtXZw8K4jeNRJk69bruvo8AoQxhijsitPY5WZ2u7tfo%2FmdUC85CHvT3vjVbf76w1G7uzlaUW9NpGTmALg1AgAPMwHoO3a%2F%2FILsDgDIaLKwUaqS%2BccGFXRTGwA2lKzrgCs%2Fd0gdn97bZar42SWF0Pg%2F6PYJW9LpCSumzPJoigh76SV9LW2Uwt%2BHj6LJ6b5%2BAJi4KJkUN3WFjcuzP6sXXqcjCuxK2GKjpoiirikLfrQ%2BX1ElFDbtsJ1eKkesbgqai458dQcZduDu4bqsaVsnAVtlBV6hFQKXC1Be%2FtPUZ%2BrCRdUxvA177jl0Vodmokhg3280XUtL7aY3ZIMnetyg6EmCQTIYpMe8KUCKRCL1vMhIW%2Fufm4Ai1g%2Bbn5o8FWg7wFHDWXpkr%2FvEXnqP651yEmMhxZIz91dEu%2BRtheR5QcUIkt5M0yIil13vZMydQVHpntjchXp3CNXJVo%2BnHXS0yoWzU9x24TcdtncIKlJkFNtMItQVIZOO4uwkT1M4W77ZRSuyndclR8IEuqtBfu%2FhILDNJpsfGsyX%2F%2Btxsffd%2BZGXn0FJzRKxg%2B7%2FkUJoKAAqThp3%2Be%2F2obyuDL3uLxz%2BEVSmsP6Jwp53tNYANBqKfaM9pz9qgvsovicWualRNxP&nvMid=60055314635&catId=50010921
+                - listitem [ref=f17e1265]:
+                  - img "딴짓하는 류주임처럼 바이브 코딩 시작하기" [ref=f17e1267]
+                  - generic [ref=f17e1268]:
+                    - generic [ref=f17e1269]: 딴짓하는 류주임처럼 바이브 코딩 시작하기 (인공지능의 힘을 어떻게 써야 할지 모르겠는 공무원을 위한 AI 업무 도구 제작 기록과 안내)
+                    - generic [ref=f17e1270]:
+                      - text: 최저
+                      - strong [ref=f17e1271]: 18,000
+                      - text: 원
+                    - generic [ref=f17e1272]:
+                      - generic [ref=f17e1275]: 배송비
+                      - text: 무료
+                    - generic [ref=f17e1276]: 류승인
+                    - button "찜하기" [ref=f17e1277] [cursor=pointer]
+                  - link "상품자세히보기" [ref=f17e1281] [cursor=pointer]:
+                    - /url: https://cr3.shopping.naver.com/book/adcr?x=%2BgZvVJOI%2FVJPHi3J6M%2BP1f%2F%2F%2Fw%3D%3DswLURIynyKDJpmB639fF2qgop%2BzTubbvjH9dL65tFXMbtfo%2FmdUC85CHvT3vjVbf73o%2FrEEwzSMoabKI5tSGddwgAPMwHoO3a%2F%2FILsDgDIaLKwUaqS%2BccGFXRTGwA2lKzrgCs%2Fd0gdn97bZar42SWF0Pg%2F6PYJW9LpCSumzPJoigh76SV9LW2Uwt%2BHj6LJ6b57iAOKP17EtjCiErzYNEYNoDySniozSgj4KVIHQSadrbQ%2BX1ElFDbtsJ1eKkesbgqai458dQcZduDu4bqsaVsnAVtlBV6hFQKXC1Be%2FtPUZ%2BrCRdUxvA177jl0Vodmokhg3280XUtL7aY3ZIMnetyg4IWmHzmeFDk%2BcRAP7aJvQ4hIW%2Fufm4Ai1g%2Bbn5o8FWg7wFHDWXpkr%2FvEXnqP651yHatbnVMJfX6GAnklhYioMZEVp0igryvMeq7nwyxkaknC%2FscqWn65MG7E7hdDKOKXvbetR4pu90L%2Bd7s0mHJm0WuhdgEsgvAVoCdqDX8O8EMOWz19m%2F4Q0h16ZWNt%2F9TwM7Jequ8FnTYSYqoQSuKDt%2B0gTFq%2Fne99r2E3oAkfmssluGsVr8vuHj%2BbqD5kXfmrYRI%2BzoRRAYQ65zcpD2M3t5vU2Y6hEEwGxc1AZfON9sLlRMt0rPDuxCPxqqCJHmd6g%3D%3D&nvMid=62152360751&catId=50010921
+                - listitem [ref=f17e1282]:
+                  - img "2027 한 권으로 끝내는 시나공 컴활 1급 필기+실기" [ref=f17e1284]
+                  - generic [ref=f17e1285]:
+                    - generic [ref=f17e1286]: 2027 한 권으로 끝내는 시나공 컴활 1급 필기+실기 (컴퓨터활용능력 1급)
+                    - generic [ref=f17e1287]:
+                      - text: 최저
+                      - strong [ref=f17e1288]: 33,840
+                      - text: 원
+                    - generic [ref=f17e1289]:
+                      - generic [ref=f17e1292]: 배송비
+                      - text: 무료
+                    - generic [ref=f17e1293]: 길벗R&D
+                    - button "찜하기" [ref=f17e1294] [cursor=pointer]
+                  - link "상품자세히보기" [ref=f17e1298] [cursor=pointer]:
+                    - /url: https://cr3.shopping.naver.com/book/adcr?x=UBNcNFoiJP8k1RFn%2FmOT1v%2F%2F%2Fw%3D%3Dsr1g8PqiLy0WheaYpkGvFPapHUNh0DTOUIaMB7wTjuFsl2%2BMiG5w7FunAse%2Fmkf7JP2SeFafdLbw%2BVTSOriunZhHY003cXEQIl56Ra1FFq9gwipJEd83oVMT090iukPjmEXS1%2F4cfMm8jJ1MXhVPYocOmY27ZGze0Q%2BtXRlM4Oxv%2BUM1tGbzrBpuVK01HA8wjjq1Qqufk%2B7aAvmz889Mum1%2Bjm8lXvWUeDVHBLmrua3S6xCJXgyxdewB0DPMloZasZDR1cDJ6pgqWi40Q3CwGEp8CVwRRDkCOjJyN6qOY7h5D4P%2Bj2CVvS6QkrpszyaIovoQgkHGrtEXTA9tg6tyybHolLyZbe2M%2FRK2iBcQeoN%2FM1PnCXofjuEAn1PvuUmGdFpvvm5aqqiLXbUgdZ5PZWhF08twPth0TVAHuDTEDQXanUVEm6CNsLPabt%2FE5gQtTEVp66gCrjJXNFuq5e5o71ewmQuu4qgwt65e1Or45L14q8nA1Tms1Y8sQGNUuPnvsvoQHAeJi14QZigg2s46DUa%2F5WwAYQV%2BPiH82%2BdF9chvXCeX4CW0MaunAxSkQeoMZE4b74g6Jy01y%2BviVS0jV%2BNmZgBhNxAWdcMt%2BtEmNuwUqHVEaBjWga3OskBmXSIPwpvbd7Rw%2BbnwyuoEB%2FJCK9w%3D%3D&nvMid=61784893856&catId=50010702
+              - link "도서 검색결과 더보기" [ref=f17e1300] [cursor=pointer]:
+                - /url: /book/search?query=%EC%BB%B4%ED%93%A8%ED%84%B0
+            - generic [ref=f17e1301]:
+              - generic [ref=f17e1302]: 다른 상품을 찾으시나요?
+              - generic [ref=f17e1307]: 함께 많이 찾는 검색어를 추천해 드려요.
+              - generic [ref=f17e1308]:
+                - list [ref=f17e1309]:
+                  - listitem [ref=f17e1310]:
+                    - link "게이밍 컴퓨터 본체" [ref=f17e1311] [cursor=pointer]:
+                      - /url: /search/all?query=%EA%B2%8C%EC%9D%B4%EB%B0%8D%20%EC%BB%B4%ED%93%A8%ED%84%B0%20%EB%B3%B8%EC%B2%B4&prevQuery=%EC%BB%B4%ED%93%A8%ED%84%B0&queryType=r2
+                  - listitem [ref=f17e1314]:
+                    - link "중고컴퓨터" [ref=f17e1315] [cursor=pointer]:
+                      - /url: /search/all?query=%EC%A4%91%EA%B3%A0%EC%BB%B4%ED%93%A8%ED%84%B0&prevQuery=%EC%BB%B4%ED%93%A8%ED%84%B0&queryType=r2
+                  - listitem [ref=f17e1318]:
+                    - link "한성컴퓨터" [ref=f17e1319] [cursor=pointer]:
+                      - /url: /search/all?query=%ED%95%9C%EC%84%B1%EC%BB%B4%ED%93%A8%ED%84%B0&prevQuery=%EC%BB%B4%ED%93%A8%ED%84%B0&queryType=r2
+                  - listitem [ref=f17e1322]:
+                    - link "중고 컴퓨터 본체" [ref=f17e1323] [cursor=pointer]:
+                      - /url: /search/all?query=%EC%A4%91%EA%B3%A0%20%EC%BB%B4%ED%93%A8%ED%84%B0%20%EB%B3%B8%EC%B2%B4&prevQuery=%EC%BB%B4%ED%93%A8%ED%84%B0&queryType=r2
+                  - listitem [ref=f17e1326]:
+                    - link "삼성컴퓨터" [ref=f17e1327] [cursor=pointer]:
+                      - /url: /search/all?query=%EC%82%BC%EC%84%B1%EC%BB%B4%ED%93%A8%ED%84%B0&prevQuery=%EC%BB%B4%ED%93%A8%ED%84%B0&queryType=r2
+                  - listitem [ref=f17e1330]:
+                    - link "사무용 컴퓨터 본체" [ref=f17e1331] [cursor=pointer]:
+                      - /url: /search/all?query=%EC%82%AC%EB%AC%B4%EC%9A%A9%20%EC%BB%B4%ED%93%A8%ED%84%B0%20%EB%B3%B8%EC%B2%B4&prevQuery=%EC%BB%B4%ED%93%A8%ED%84%B0&queryType=r2
+                  - listitem [ref=f17e1334]:
+                    - link "노트북컴퓨터" [ref=f17e1335] [cursor=pointer]:
+                      - /url: /search/all?query=%EB%85%B8%ED%8A%B8%EB%B6%81%EC%BB%B4%ED%93%A8%ED%84%B0&prevQuery=%EC%BB%B4%ED%93%A8%ED%84%B0&queryType=r2
+                  - listitem [ref=f17e1338]:
+                    - link "컴퓨터 모니터" [ref=f17e1339] [cursor=pointer]:
+                      - /url: /search/all?query=%EC%BB%B4%ED%93%A8%ED%84%B0%20%EB%AA%A8%EB%8B%88%ED%84%B0&prevQuery=%EC%BB%B4%ED%93%A8%ED%84%B0&queryType=r2
+                  - listitem [ref=f17e1342]:
+                    - link "조립pc" [ref=f17e1343] [cursor=pointer]:
+                      - /url: /search/all?query=%EC%A1%B0%EB%A6%BDpc&prevQuery=%EC%BB%B4%ED%93%A8%ED%84%B0&queryType=r2
+                  - listitem [ref=f17e1346]:
+                    - link "데스크탑" [ref=f17e1347] [cursor=pointer]:
+                      - /url: /search/all?query=%EB%8D%B0%EC%8A%A4%ED%81%AC%ED%83%91&prevQuery=%EC%BB%B4%ED%93%A8%ED%84%B0&queryType=r2
+                  - listitem [ref=f17e1350]:
+                    - link "삼성 데스크탑" [ref=f17e1351] [cursor=pointer]:
+                      - /url: /search/all?query=%EC%82%BC%EC%84%B1%20%EB%8D%B0%EC%8A%A4%ED%81%AC%ED%83%91&prevQuery=%EC%BB%B4%ED%93%A8%ED%84%B0&queryType=r2
+                  - listitem [ref=f17e1354]:
+                    - link "미니pc" [ref=f17e1355] [cursor=pointer]:
+                      - /url: /search/all?query=%EB%AF%B8%EB%8B%88pc&prevQuery=%EC%BB%B4%ED%93%A8%ED%84%B0&queryType=r2
+                  - listitem [ref=f17e1358]:
+                    - link "삼성 스마트모니터" [ref=f17e1359] [cursor=pointer]:
+                      - /url: /search/all?query=%EC%82%BC%EC%84%B1%20%EC%8A%A4%EB%A7%88%ED%8A%B8%EB%AA%A8%EB%8B%88%ED%84%B0&prevQuery=%EC%BB%B4%ED%93%A8%ED%84%B0&queryType=r2
+                  - listitem [ref=f17e1362]:
+                    - link "회목축" [ref=f17e1363] [cursor=pointer]:
+                      - /url: /search/all?query=%ED%9A%8C%EB%AA%A9%EC%B6%95&prevQuery=%EC%BB%B4%ED%93%A8%ED%84%B0&queryType=r2
+                  - listitem [ref=f17e1366]:
+                    - link "에일리언웨어" [ref=f17e1367] [cursor=pointer]:
+                      - /url: /search/all?query=%EC%97%90%EC%9D%BC%EB%A6%AC%EC%96%B8%EC%9B%A8%EC%96%B4&prevQuery=%EC%BB%B4%ED%93%A8%ED%84%B0&queryType=r2
+                - button "다음" [ref=f17e1370] [cursor=pointer]
+          - generic [ref=f17e1374]:
+            - generic [ref=f17e1376]:
+              - generic [ref=f17e1377]:
+                - heading "추천 브랜드" [level=3] [ref=f17e1378]
+                - button "광고" [ref=f17e1379] [cursor=pointer]
+              - generic [ref=f17e1384]:
+                - generic [ref=f17e1385]:
+                  - link "HP":
+                    - /url: https://ader.naver.com/v1/mkhfFw141Dn5R7QCiune-nwnGEl57fcK02eI6u7XWILh-_OMY3YIRXmCpDdgrWhs8EZKCPL-4TU6V-ee6xbjjWi4QAawm8FhlRdLPkNSPLy1VyMlnwEsarMfPC3yLF_sFKC4YMSq6esuVIhUxAv9l5wxYCzKj-OlMDIf3jve9aiMYW8bUCpKe_T0XFO0Z2zdbG9_jUCni8WBwO12Vkzw_5PUoBUKFGv9sKtS0E9KduXl26hqrNmPiLoiURep2BP6p23o-MEJy5uHkcbEjWLOp7hCHnzN-G7P7c0V_OJKsWHSMoyLHPPFpJOxRP4W_Lvb-sv02Sd-hen-q7cud2I2RzGBIMY9r-ZyDIfmug0bB5jOX4-Gu_Gabq8WGpRzx2QCvx5MHlUvF7NK1SIfs3uB42AI-tvhWVseFBNmSdpKodxnAEjYOry65v2EIjwjQrU9ygKK2ZMNAYODCt7T8YLwjw==?c=nshop.nsba&t=0
+                    - img "HP"
+                  - link "HP 브랜드스토어 가기" [ref=f17e1386] [cursor=pointer]:
+                    - /url: https://ader.naver.com/v1/mkhfFw141Dn5R7QCiune-nwnGEl57fcK02eI6u7XWILh-_OMY3YIRXmCpDdgrWhs8EZKCPL-4TU6V-ee6xbjjWi4QAawm8FhlRdLPkNSPLy1VyMlnwEsarMfPC3yLF_sFKC4YMSq6esuVIhUxAv9l5wxYCzKj-OlMDIf3jve9aiMYW8bUCpKe_T0XFO0Z2zdbG9_jUCni8WBwO12Vkzw_5PUoBUKFGv9sKtS0E9KduXl26hqrNmPiLoiURep2BP6p23o-MEJy5uHkcbEjWLOp7hCHnzN-G7P7c0V_OJKsWHSMoyLHPPFpJOxRP4W_Lvb-sv02Sd-hen-q7cud2I2RzGBIMY9r-ZyDIfmug0bB5jOX4-Gu_Gabq8WGpRzx2QCvx5MHlUvF7NK1SIfs3uB42AI-tvhWVseFBNmSdpKodxnAEjYOry65v2EIjwjQrU9ygKK2ZMNAYODCt7T8YLwjw==?c=nshop.nsba&t=0
+                    - generic [ref=f17e1387]: HP
+                    - generic [ref=f17e1388]: 브랜드스토어 가기
+                - generic [ref=f17e1391]:
+                  - link "HP 화면은 넓게,공간은 가볍게 HP 24인치 올인원 PC" [ref=f17e1393] [cursor=pointer]:
+                    - /url: https://ader.naver.com/v1/MH8m_lwn2uxdSX05Te9uQBzrz9Zzru4UHlZvd4azHu53acbDwHIRWlYIV5G6P-6AaJBiJRONOafp6L3rvXJRGJRDVU_Mz82W1XyTmE6eKKvoPrDwh4vgRdQkT7YJS1IRbtaslKcivbhac45nJkGNkeviCOLiMCV0zZ__t64ooUWa5W3jvhqvg7S56uBhdOHbFODbMNalFGS0jnVzxkSBdCr3eBLJXMm2e6Kr3hHRG8ck55KGP2h4LO2JzbtKainubARzj0e3_pFhLnO1uRwRNH6z4qVlzlMPZ5CbRNMbAC22I7aCuwGGzg4Hbz2-0ft_D3RcSMHMP-QU_Vzy93eMQGivk3B2fzFuwqOac-Cl_KpaZtFKD_--usuEZCcSGd2nMEBoxiFf0PBb-7KV4mTRAjLsRfFsa5jTybGl-vRlz7-1i9lDM73iclmr4NmHFIIc-LhCrtluSUsW7FOeYLbICat1-mI7VSC_Sl_43F5D74I=?c=nshop.nsba&t=0
+                    - img "HP"
+                    - generic [ref=f17e1394]:
+                      - generic [ref=f17e1395]: 화면은 넓게,공간은 가볍게
+                      - generic [ref=f17e1396]: HP 24인치 올인원 PC
+                  - generic [ref=f17e1397]:
+                    - generic: Play!
+                    - button "펼치기" [ref=f17e1398] [cursor=pointer]
+                  - generic [ref=f17e1408]:
+                    - img "동영상 썸네일" [ref=f17e1410]
+                    - link "더 알아보기" [ref=f17e1411] [cursor=pointer]:
+                      - /url: https://ader.naver.com/v1/3xEiZBhUxlYDdaX8RRaTtvQfsiyG3C2Ar7p0pq-gsSjnzEMd9JMC8pTaHUOyHqUYkJD6LdITbWNx4aTMVQV7UEar1_abaCv-mUYYPBRuES4wlc0BJi0Aeat4kMc_lTt2gZIG4XYlaoGgcDZAJRdm4EQkyjoARlkTBaCNXRIbMhNG_H0TEcj7lvlzoDFq5D608fn-m14SEC0_6-wJPqy7QEVAbRHhA0Q4UzEd5kgN8Pofa-o_YmIntzsC70zK27wnpGnuTjtH9vY8LCjcqZprHPQ23n4uOajUWP95z6AzL8whsC1jOZRAry9Eol2DLMEho6fFWieLFMPxbwHg5I8Z71NTC3c7iI7ag00P8k_q500ncjhwEWoBC3OkYkikp3IvM-1ezDJBqBIEDL0mBdbkgIJoXxNC8ajq7t4UJaHR1DwT68yTL1bC6aDwUK3aeEMdMNXzSw64s0pj1qjSFdaZpOgi6k8-gcPpP6_gQ0Q3OmIl0Cw1d4HWQTTSq8cpXplB?c=nshop.nsba&t=0
+                    - button "재생" [ref=f17e1435] [cursor=pointer]
+                    - button "음소거 해제" [ref=f17e1444] [cursor=pointer]
+                    - button "닫기" [ref=f17e1451] [cursor=pointer]
+                - generic [ref=f17e1456]:
+                  - link "HP 옴니스튜디오 올인원 24-cu0002kr FHD 16GB 512GB 일체형 PC HP 옴니스튜디오 올인원 24-cu0002kr FHD 16GB 512GB 일체형 PC" [ref=f17e1457] [cursor=pointer]:
+                    - /url: https://ader.naver.com/v1/2pCRzmSr1jwB6lzOcyYty1bSYxZBGupAp-4B9Jp40E5xHc5mARAMPC4K-nKXuyvehmzNdK2Omo2euWEC6o1S59_SmJe5X_fSrZ7jEyxh7k3ajdTYON9AyH_yg9JK_h0Nd3P_jKCzjIMlfVUP0WL9SxKQhG0VzUmOt4fNB5F3P0Q85QYJ2LTS17XnfqimAwviY4riIaAEJ0NJ6PkFBhkMGLczGP6-qy4nAOmobZO0PdNjvuCwzlPccMjxMoeZBu16DbzBwUlMBZTdiy4WWL6r2kQazTusxcQxAe0C2tn5Cc56Ak95YvApng4xF2m7kgXV6S2KHVfmLE-K8_aeNOLddSOz8VCQlmbMqi3N5I_6WvCl5-WMg-qt8EKUuVTpiV_oQmC_XlXzTR72S8m93cShLrfnPPU-dM0p09dBN6xBr-kk53wwiiZvGKv2B2ygydUukFYweafdVG6o4EWaDF3UgvQ47dr7H87PzXq07uPDaq_5SdWRLb0JL98_qj8W4DrQ?c=nshop.nsba&t=0
+                    - generic [ref=f17e1459]:
+                      - img "HP 옴니스튜디오 올인원 24-cu0002kr FHD 16GB 512GB 일체형 PC"
+                    - generic [ref=f17e1460]: HP 옴니스튜디오 올인원 24-cu0002kr FHD 16GB 512GB 일체형 PC
+                  - link "HP 옴니스튜디오 올인원 24-cu0003kr FHD 16GB 512GB 일체형 PC HP 옴니스튜디오 올인원 24-cu0003kr FHD 16GB 512GB 일체형 PC" [ref=f17e1462] [cursor=pointer]:
+                    - /url: https://ader.naver.com/v1/crxMX1TkmkjGx03bLTeqn0i4xQeXCB27_s80pgipFcR02DwUtgipFLNN4Gs6YNEWPWgw29TeLAFWDFnZVf_5xAX89VdKwFE0ane-nLlHqfIVV4zYA3NKhLNmZGZPbOphwmZhe0borRtKG3WOCEd7lL6fElissCabq6pggD9XRMyjD50oS1JPzIBnCFre4Qq072go8rMbuQxUy1gP-jUjDk4tdhlBMTYz6YHonhDyr-mOwt7kYMS7zgOA_O3A4IqzadZfI4xT8dPR95kUflTJrcxIV-Q1Qsp2HZ4YIjs_kNP-LcFvSliiKy7p1V488t5F-IbOGK6XkeZvKH_AIN5QsW2er2YvWhWrMEP2Wh10BrrvcJZ7iOvhhwNGHDFXiKck2KyA0YB7Rp3CrB1TDn7Bh1Njvb91Nro3C-kDzXB50vYaHrNLfDcKNTg0pl0NszYsW0A3NyAv6URX67jkulVT0atVW6VnB77KSi63nxECb-6JhTj2dxH7fmxOu6Jw41iJ?c=nshop.nsba&t=0
+                    - generic [ref=f17e1464]:
+                      - img "HP 옴니스튜디오 올인원 24-cu0003kr FHD 16GB 512GB 일체형 PC"
+                    - generic [ref=f17e1465]: HP 옴니스튜디오 올인원 24-cu0003kr FHD 16GB 512GB 일체형 PC
+                  - link "HP 옴니스튜디오 올인원 27-cu0010kr FHD 16GB 1TB 일체형 PC HP 옴니스튜디오 올인원 27-cu0010kr FHD 16GB 1TB 일체형 PC" [ref=f17e1467] [cursor=pointer]:
+                    - /url: https://ader.naver.com/v1/zESjJOQ0HixXWuQhaK4WHW10S8YVNP_ej5bN6PLg5jVjopkGGIU-VnjPvBJunG5458875nN3S-_GjKnJntEEZuoWg5gLkvZCXv_o7qlIqwo0cgQ1ArQx4qQFsxBdE_uXRdtukFE8Gp8ovz7ZrjPhA9Rps1tEVYCHTn4RBs_mKpO2r27dZGgnBGmUR7gIJU36hxbuITg6fr0QIKEGosEn4qfUm7m3j5TCvi4IlhbSgaCwvYcdbGzURyKiAX6RJRumKibzRIYMEHjG8k-g6vDOoaP-hCycgYqnGeRbxDZT7qkjqRAT6ENYdqLo8dOns-nYyTuzcLpUg7BfUbimWUnzlVaZ_u9jXLV6HE8cNXoKriOU5pTXq5LWorX5jqR8Vqzp9AZte6k85LWSYmioIdTUvExT-Qddkuq-LdkqPtqDvs02ZC9xgOwFwNyOe0PpWmsbFdOVBn1AATFmf7R-SOZwgDYPkSinVcCrqmfGGtIvIwJVpw1yCEZ8UBhESZDIY-PD?c=nshop.nsba&t=0
+                    - generic [ref=f17e1469]:
+                      - img "HP 옴니스튜디오 올인원 27-cu0010kr FHD 16GB 1TB 일체형 PC"
+                    - generic [ref=f17e1470]: HP 옴니스튜디오 올인원 27-cu0010kr FHD 16GB 1TB 일체형 PC
+                - link "EVENT 2026 HP 블랙 프라이데이 이벤트 종료까지 D-1" [ref=f17e1472] [cursor=pointer]:
+                  - /url: https://ader.naver.com/v1/n15Ii0GarxisUmFRm2_q_9sVbFbS0vtmRV_UqaccBl6PEg5kFI18gFSZElJZi6pbMoMsrrspIkdr0e61fgeWXppluPZJK3r25nzureSVLNCf_RhBCgY98l2q6Cp1qfAnjxt9naaYH0qzIESqNlIrdAPLnC0-wVJFKpzgNpAPCiaBKfS2vt7tu3s8GeoiGXAK_ytSjYaypi9MkVwcVHmASpwwXv8TwygIaBwscIGj_AqQwZ97-5n_GOwweSEfjbYAZpjiXa5o8FdokcxbaXrRvmQAJfuFihkvpEtHdlwU7peojPIoD6RLKaDLKbY2DsmlBf2Dti0mbQ4T4CoQooMpORgeTT0i3qptW6yIloJyTV5jCfboEwu0s9kPoT-47Tk25BVlVdioQKdJ64_xQB8FzUJ1eXryG92DG2MK7jBfKQudv2FbAf-ffORBTV__-8RaJRmar74s9Na6HRc1CLyu9rqSUB5C6laESaR9xF-VgiKsAlBLR6QauPG7iSvl7YSo?c=nshop.nsba&t=0
+                  - emphasis [ref=f17e1473]: EVENT
+                  - generic [ref=f17e1474]:
+                    - generic [ref=f17e1475]: 2026 HP 블랙 프라이데이
+                    - generic [ref=f17e1476]:
+                      - text: 이벤트 종료까지
+                      - strong [ref=f17e1477]: D-1
+            - generic [ref=f17e1482]:
+              - generic [ref=f17e1483]:
+                - button "1" [ref=f17e1484] [cursor=pointer]
+                - button "2" [ref=f17e1486] [cursor=pointer]
+              - button "이전 카테고리 보기" [ref=f17e1488] [cursor=pointer]
+              - button "다음 카테고리 보기" [ref=f17e1490] [cursor=pointer]
+    - generic [ref=f17e1493]:
+      - generic [ref=f17e1494]:
+        - heading "하위영역" [level=2] [ref=f17e1495]
+        - generic [ref=f17e1496]:
+          - link "네이버 이용약관" [ref=f17e1497] [cursor=pointer]:
+            - /url: http://www.naver.com/rules/service.html
+          - link "네이버페이 이용약관" [ref=f17e1498] [cursor=pointer]:
+            - /url: https://new-m.pay.naver.com/member/terms-policy/npay-usage
+          - link [ref=f17e1499] [cursor=pointer]:
+            - /url: http://www.naver.com/rules/privacy.html
+            - strong [ref=f17e1500]: 개인정보처리방침
+          - link "법적고지 및 주의사항" [ref=f17e1501] [cursor=pointer]:
+            - /url: https://shopping.naver.com/help/legal-basis
+          - link "입점안내" [ref=f17e1502] [cursor=pointer]:
+            - /url: http://join.shopping.naver.com/index.nhn
+          - link "쇼핑윈도 노출안내" [ref=f17e1503] [cursor=pointer]:
+            - /url: https://sell.smartstore.naver.com/#/home/about?tipModal=WINDOW_EXPOSURE&tap=search
+          - link "쇼핑파트너센터" [ref=f17e1504] [cursor=pointer]:
+            - /url: https://center.shopping.naver.com/
+          - link "스마트스토어센터" [ref=f17e1505] [cursor=pointer]:
+            - /url: https://sell.storefarm.naver.com/#/home/about
+          - link "안전거래센터" [ref=f17e1506] [cursor=pointer]:
+            - /url: https://safety.shopping.naver.com
+          - link "전자금융거래약관" [ref=f17e1507] [cursor=pointer]:
+            - /url: https://new-m.pay.naver.com/member/terms-policy/finance
+          - link "쇼핑&페이 고객센터" [ref=f17e1508] [cursor=pointer]:
+            - /url: https://help.pay.naver.com/
+        - paragraph [ref=f17e1509]: 네이버㈜는 통신판매중개자이며, 통신판매의 당사자가 아닙니다. 상품, 상품정보, 거래에 관한 의무와 책임은 판매자에게 있습니다.
+        - generic [ref=f17e1510]:
+          - generic [ref=f17e1511]:
+            - generic [ref=f17e1512]: "사업자등록번호 : 220-81-62517"
+            - generic [ref=f17e1513]: "통신판매업신고번호 : 제2006-경기성남-0692호"
+            - generic [ref=f17e1514]: "대표이사 : 최수연"
+            - link "사업자등록정보확인" [ref=f17e1515] [cursor=pointer]:
+              - /url: http://www.ftc.go.kr/bizCommPop.do?wrkr_no=2208162517
+            - generic [ref=f17e1516]:
+              - text: "이메일 :"
+              - link "helpcustomer@naver.com" [ref=f17e1517] [cursor=pointer]:
+                - /url: mailto:helpcustomer@naver.com
+          - generic [ref=f17e1518]:
+            - generic [ref=f17e1519]: "주소 : 경기도 성남시 분당구 정자일로 95, NAVER 1784, 13561"
+            - link [ref=f17e1521] [cursor=pointer]:
+              - /url: https://help.pay.naver.com/mail/form.help
+              - strong [ref=f17e1522]: 1:1 문의 바로가기
+            - generic [ref=f17e1523]: "호스팅 서비스 제공 : NAVER Cloud"
+          - generic [ref=f17e1524]:
+            - generic [ref=f17e1525]: 쇼핑&페이 구매자 고객센터 1588-3819
+            - generic [ref=f17e1526]: 네이버 대표전화 1588-3820
+            - generic [ref=f17e1527]: 네이버플러스 멤버십 전용 고객센터 1599-1399
+        - paragraph [ref=f17e1528]:
+          - link "NAVER" [ref=f17e1529] [cursor=pointer]:
+            - /url: http://www.naver.com
+          - text: Copyright ©
+          - strong [ref=f17e1531]:
+            - link "NAVER Corp." [ref=f17e1532] [cursor=pointer]:
+              - /url: http://www.navercorp.com/ko/index.nhn
+          - text: All Rights Reserved.
+      - button "맨위로가기" [ref=f17e1535] [cursor=pointer]
+  - alert [ref=f17e1539]

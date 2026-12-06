@@ -1,0 +1,64 @@
+- generic [ref=f14e2]:
+  - link "본문 바로가기" [ref=f14e3] [cursor=pointer]:
+    - /url: "#content"
+  - main [ref=f14e5]:
+    - banner [ref=f14e6]:
+      - link [ref=f14e9] [cursor=pointer]:
+        - /url: https://www.naver.com
+        - heading "네이버" [level=1] [ref=f14e10]
+    - generic [ref=f14e12]:
+      - generic [ref=f14e13]:
+        - list [ref=f14e14]:
+          - listitem [ref=f14e15]:
+            - generic [ref=f14e16]:
+              - generic: 아이디 또는 전화번호
+              - textbox "아이디 또는 전화번호" [active] [ref=f14e18]:
+                - /placeholder: ""
+          - listitem [ref=f14e20]:
+            - generic [ref=f14e21]:
+              - generic: 비밀번호
+              - textbox "비밀번호" [ref=f14e23]
+        - generic [ref=f14e26]:
+          - generic [ref=f14e27]:
+            - checkbox "로그인 상태 유지" [ref=f14e28] [cursor=pointer]
+            - generic [ref=f14e29] [cursor=pointer]: 로그인 상태 유지
+          - generic [ref=f14e30]:
+            - generic [ref=f14e31]: IP 보안
+            - generic [ref=f14e32]:
+              - switch "IP 보안" [checked]
+              - generic [ref=f14e33] [cursor=pointer]: "ON"
+        - list [ref=f14e36]:
+          - listitem [ref=f14e37]:
+            - button "로그인" [ref=f14e38] [cursor=pointer]
+        - list [ref=f14e41]:
+          - listitem [ref=f14e42]:
+            - link "QR 코드 로그인" [ref=f14e43] [cursor=pointer]:
+              - /url: "#none"
+          - listitem [ref=f14e45]:
+            - link "일회용 번호 로그인" [ref=f14e46] [cursor=pointer]:
+              - /url: "#none"
+      - list [ref=f14e49]:
+        - listitem [ref=f14e50]:
+          - link "아이디 찾기" [ref=f14e51] [cursor=pointer]:
+            - /url: https://nid.naver.com/user2/api/route?m=routeIdInquiry&lang=ko_KR
+        - listitem [ref=f14e53]:
+          - link "비밀번호 찾기" [ref=f14e54] [cursor=pointer]:
+            - /url: https://nid.naver.com/user2/api/route?m=routePwInquiry&lang=ko_KR
+        - listitem [ref=f14e56]:
+          - link "회원가입" [ref=f14e57] [cursor=pointer]:
+            - /url: https://nid.naver.com/account/signup?lang=ko_KR&realname=N&rurl=https%3A%2F%2Fwww.naver.com%2F
+      - iframe [ref=f14e62]:
+        - link [ref=f16e4] [cursor=pointer]:
+          - /url: https://tivan.naver.com/gc/101/raIZs7nh0nBYgbWaQa0lamf3i0l9hxbi_RzB8Rbp_YaQb1Ue0OhA7j9477_SbhDCqBgAkdxx1M-v7yIJFtcYYe4_9aObl-25muPV0Vm9BWlWV37gnKxTBjeoXrVPJ5B68d8Zxi4Goxxc0jgSAXDR4ZSMF3TfjX8oPgUGsZJ1ke2ITJFXrQ7YOk4Ff535yAJAmoVP95ScBXrMpUnNyavZokET6vyZZ7rwBUdzqr25krko_Eh8r1Zo7S4lIajZorE2QrFznB34ahps1utqetH4tLm0eFrB8NeouIMu2X2ff2gyd57D9wu3ce1u-x_G-wzoMbVxcbJ7ba22SeZBD8WErnmJ_EQ91nJ0xAexG4f3P-ZT5Q1kSbtGXIbg5-Mb6MEDnSTm8AF5eTlsq-Cdi907jHAQjLwnx3g_bb8puXct5hoM2odDbUIe_JDsV99bOZhbLoXy-wDMLBR-EWvMkq5TW1D8u406Qi6hyf3PRz0nBlx7AamWwgrNvNnS-eNTkKQAWmOu_3GkwggX--uLYU-SJOTxo9vzJzxEVarE7UBdSZCNuSRItcqxoALvuXQWFYgPaewqSH2VaFWK--hF93FzJx2Cj1A1OnRVH0ifjQNE39tWrNT9exA1G7X_maLfdcPLpgSzSY3Yd-Rhj4RJIOGOYTAAVNlQyT-nwt98xg_bqVXoqbRsd8iG_m_N6oXjZc-URAw-OXrzqBi4F2XqPob43vxvhjbKF7pO9qwR_uGOVUsZ9924iYCOSMqck1Axg9eMeT51b84KfvHg283GvjValcSfK9jZ308DOQlP-E7g82nt3gzJTHZHRKGgXeIaZKkOgU-lAsB35gWkmRDzjoEeYjX2_FK19fCBuTPLQAnOfkm3JEtQfBC_3oguNGtM_FL7YGP6JLuFuJUhEJWJW23UMiYnFFMzs8iVmWXP9ckXk_RRM_IR4-1Eh0AFedVOCStxwqCT9l88oq7YhEMQQpnpfe63eg-nArc-dRyd9hnQ7j_dc94gOD8v4Ay7k_uoO61BgD8vlNRFodfuHrE5gcQK-qqETung0JEIqX0MrdUAGzq9qj1timtlbrNufPhcItmzc53xyJzYo9eAE-KEcI8YOw/NE
+          - img "네이버플러스스토어 매일 바뀌는 오늘의 리워드 하루 3번, 뽑을 수 있어요 *미션 달성 시 리워드 적립 (회원별 미션 상이, 미노출 가능), 자세한 내용은 이벤트 페이지 참고" [ref=f16e5]
+    - generic [ref=f14e63]:
+      - contentinfo [ref=f14e64]:
+        - listitem [ref=f14e65]:
+          - link "스마트봇 상담" [ref=f14e66] [cursor=pointer]:
+            - /url: https://nca.naver.com/chat/account/view
+        - listitem [ref=f14e67]:
+          - link "고객센터" [ref=f14e68] [cursor=pointer]:
+            - /url: https://help.naver.com/service/5640/category/bookmark?lang=ko
+        - listitem [ref=f14e69]:
+          - listbox "언어선택" [ref=f14e70] [cursor=pointer]: 한국어
+      - generic [ref=f14e71]: © NAVER Corp.

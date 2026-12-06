@@ -1,0 +1,26 @@
+import streamlit as st
+
+from mymodule.sound2text import transcribe_audio_with_diarization
+from mymodule.myllm import summary_agent
+
+st.write("통화내용 분석 어플리케이션") 
+
+uploaded_file = st.file_uploader("음성파일 업로드하기", type=["wav", "mp3"])
+
+if st.button("리셋하기", type="primary"):
+    st.rerun()
+
+if st.button("분석하기"):
+    # st.balloons()
+
+    if uploaded_file:
+        # image = Image.open(uploaded_file)
+        with st.spinner(text="음성 텍스트 변환 중입니다..", show_time=True):
+            text = transcribe_audio_with_diarization(uploaded_file)
+        with st.spinner(text="에이전트가 분석 중입니다..", show_time=True):
+            result = summary_agent(text)
+        message_placeholder = st.empty()
+        message_placeholder.markdown(result)
+        # pass
+    else:
+        pass

@@ -1,0 +1,1171 @@
+- generic [active] [ref=f6e1]:
+  - generic [ref=f6e3]:
+    - generic [ref=f6e5]:
+      - link "본문으로 바로가기" [ref=f6e6] [cursor=pointer]:
+        - /url: "#content"
+      - generic [ref=f6e10]:
+        - generic [ref=f6e11]:
+          - generic [ref=f6e12]:
+            - link "NAVER" [ref=f6e13] [cursor=pointer]:
+              - /url: https://www.naver.com
+            - link "네이버페이" [ref=f6e17] [cursor=pointer]:
+              - /url: https://pay.naver.com/pc?page=1
+          - generic [ref=f6e22]:
+            - strong [ref=f6e23]: 사용자 링크
+            - list [ref=f6e24]:
+              - listitem [ref=f6e25]:
+                - link "로그인" [ref=f6e26] [cursor=pointer]:
+                  - /url: https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fsearch%2Fall%3Fquery%3D%25EC%25BB%25B4%25ED%2593%25A4%25ED%2584%25B0
+              - listitem [ref=f6e27]:
+                - link "서비스 더보기" [ref=f6e28] [cursor=pointer]:
+                  - /url: javascript:;
+        - generic [ref=f6e31]:
+          - heading [level=1] [ref=f6e32]:
+            - link "네이버 가격비교" [ref=f6e33] [cursor=pointer]:
+              - /url: https://search.shopping.naver.com/home
+          - generic [ref=f6e40]:
+            - heading "검색영역" [level=2] [ref=f6e41]
+            - generic [ref=f6e46]:
+              - textbox "검색어 입력" [ref=f6e47]:
+                - /placeholder: 검색어를 입력해 주세요
+                - text: 컴퓤터
+              - button "입력 내용 삭제" [ref=f6e48] [cursor=pointer]
+              - button "검색레이어 펼치기" [ref=f6e53] [cursor=pointer]
+              - button "검색" [ref=f6e57] [cursor=pointer]
+          - link "네이버 플러스 쇼핑 검색에서 더보기" [ref=f6e62] [cursor=pointer]:
+            - /url: https://search.shopping.naver.com/ns/search?query=%EC%BB%B4%ED%93%A4%ED%84%B0
+            - generic [ref=f6e69]: 네이버 플러스 쇼핑
+            - text: 검색에서 더보기
+          - generic [ref=f6e70]:
+            - button "카테고리" [ref=f6e72] [cursor=pointer]
+            - link "마이쇼핑" [ref=f6e76] [cursor=pointer]
+            - link "장바구니" [ref=f6e80] [cursor=pointer]:
+              - /url: https://shopping.naver.com/cart?frm=gnb
+    - generic [ref=f6e85]:
+      - heading "검색결과" [level=2] [ref=f6e86]
+      - generic [ref=f6e89]:
+        - emphasis [ref=f6e90]: ‘컴퓤터’
+        - text: 에 대한 검색 결과 입니다.
+      - generic [ref=f6e91]:
+        - generic [ref=f6e92]:
+          - emphasis [ref=f6e96]: 컴퓤터
+          - text: 에 대한 검색 결과가 없습니다.
+        - generic [ref=f6e97]: 검색어 제안
+        - generic [ref=f6e100]:
+          - generic [ref=f6e102]:
+            - emphasis [ref=f6e103]: PC
+            - text: 많이 본 상품
+          - list [ref=f6e104]:
+            - listitem [ref=f6e105]:
+              - generic [ref=f6e106]:
+                - generic [ref=f6e107]: "1"
+                - img "조립PC 게이밍 컴퓨터 게임용 조립식 본체 RTX5060 TI 고사양 아이온2 UL2" [ref=f6e108]
+              - generic [ref=f6e109]:
+                - generic [ref=f6e110]:
+                  - strong [ref=f6e111]: 1,628,000
+                  - text: 원
+                  - generic [ref=f6e112]: 무료
+                - generic [ref=f6e115]: 조립PC 게이밍 컴퓨터 게임용 조립식 본체 RTX5060 TI 고사양 아이온2 UL2
+                - generic [ref=f6e116]: 오마이피씨
+              - link "상품자세히보기" [ref=f6e118] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=PnF1fokFY6WTkRb%2FJsLD8%2F%2F%2F%2Fw%3D%3DsHAxS2PV%2F1B6tUo%2B3Wd7mu70Enf28LPJ8AKYoDIjzAYAUX5lVCIeZny966FbpEnE6qWb2thK4lDyK7AsGCpkKupfiWuNfGamOinqaFVSFq5UPgfCCfZQ%2FVLtQfrYVseSFy7WsjvL6fGBruqRzbSMBoQdLXoybizBOVFY0bnGAXBuajTSGH%2BskXEvkpEIKcnbc%2BYrqVEv5QJcq3oq0RgIqxBHy47AgT3TI02XHOm69p6P68gxcvGFni6yzLNjjXpY8yTkrJIo7N1pqhIeSv0Lx4qDfpbE8p%2BGpp5v90S5gHE5xfGknQXsyyzaRxBU0swvlG7f9XAz3A7hpx8UszFLx5ZJi38pyPZWVL1p3PLqzoIGfSB7IPwZcfeM4na4bPbHV3HrUnMknK2rGcJJJT2mCEXWJV6bSmim0SLhFH83OV4tDwt1OPuixkDiArcf2wFckVCTHi79XU4hzp98UVfFMwIafvKtzuifi0vRthpf4VbeS9pNjimK6hI%2Bt%2BMhmm5eZke4VZNO8CJ7O1%2BqFEOCrlFIPDhJjW%2FhqQnplAe2bBbG4kJw6RphUato27hJe5DdU4pEnBFvTvj7GdtFi4W%2Fjyq3JoDwumiluKqx%2B4KQzYSbBojf87Xfr4ELDcWXztRABLIt%2FMOm%2Bl8lnIlXyTVL26w%3D%3D&nvMid=88053333035&catId=50001738
+            - listitem [ref=f6e119]:
+              - generic [ref=f6e120]:
+                - generic [ref=f6e121]: "2"
+                - img "게이밍 조립 컴퓨터 윈도우포함 배그 롤 오버워치 데스크탑 고사양 본체 PC 우쓰" [ref=f6e122]
+              - generic [ref=f6e123]:
+                - generic [ref=f6e124]:
+                  - strong [ref=f6e125]: 269,000
+                  - text: 원
+                  - generic [ref=f6e126]: 무료
+                - generic [ref=f6e129]: 게이밍 조립 컴퓨터 윈도우포함 배그 롤 오버워치 데스크탑 고사양 본체 PC 우쓰
+                - generic [ref=f6e130]: 우쓰컴
+              - link "상품자세히보기" [ref=f6e132] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=liuVG24ox%2F%2FGhSE1COcZa%2F%2F%2F%2Fw%3D%3Ds48xJoekQc34KJMmkq2vT2SaN3hD9ZIsId%2F7TOrrLbPklZbfA6w72uc7fogc6%2BWxiBPuPAdayVAeOZNdCNj66znbId0B4CGjS4%2BiHHlkPlq%2F2PlWBqEXsrC1pd%2FvHobaarFRN%2BLM1yJAr78kyjmQeuVavFoQZioHQNBzgV6NBWA6AUS%2FjrjuYGvQqWB5B1y7JXyYiOHU1lHBLxxs4M47yZ1uYrk3HDOZVYNcw%2BV2y2ahhehnATk%2BFHXWQEh1VJViEoJkTQhTmz1JjS2Bhfs%2B9rSG9p0%2BB4JXBpc19Nbwpsz%2FRQOHOSRK0NX6fqcGO%2B8khLzBUolGqm4jWDpSqmbZkMLFOT7vIx37qSJ0%2BuMvuqmbn3VJl2IQAeSPGvemoeF1tuG3Lk9N6WRLjJoighNvhVoeHZFdc7CGpxg3S1vZisa95AJI%2BLCYdUG1dYdTSZEk07PqW36AsA1MmMNoSboEWlc65rGVI%2BjxZiFBaJPwEZt%2BVoP6Z5pRFAa3%2FmAMUX%2BAixYf1O7IgDHWBu5h1%2B1Z%2BfYVG1Px4T3DFxn6gH8dyX0Ps3DrVzgatEBCQR6t16dddIBoJF5DjibguYmE%2BBM8CPUO%2BytX2fMI%2BAH89aLkPc6sQ8Wx10uTqoi20pUxuRkrxilxdOSGkJAczLweX3x1VZlaRsOtQUnaEEbxBoHxZXOc%3D&nvMid=89587321375&catId=50001738
+            - listitem [ref=f6e133]:
+              - generic [ref=f6e134]:
+                - generic [ref=f6e135]: "3"
+                - img "조립PC 게이밍컴퓨터 고사양 RTX5060 게임용 본체 배그 롤 발로란트 슈컴 베이직4" [ref=f6e136]
+              - generic [ref=f6e137]:
+                - generic [ref=f6e138]:
+                  - strong [ref=f6e139]: 1,359,000
+                  - text: 원
+                  - generic [ref=f6e140]: 무료
+                - generic [ref=f6e143]: 조립PC 게이밍컴퓨터 고사양 RTX5060 게임용 본체 배그 롤 발로란트 슈컴 베이직4
+                - generic [ref=f6e144]: 한성컴퓨터
+              - link "상품자세히보기" [ref=f6e146] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=BewFVLYwQylcvR2lKB02wf%2F%2F%2Fw%3D%3DsQyDzIKg8KgUVKwP4dhA%2FqIsYDbnIPfVevOtqh2o%2BwcaUZyXN8RoDwWnx%2Bhsj3dE0fjDhof%2BQdRH0yshCM%2BHN2nbId0B4CGjS4%2BiHHlkPlq%2F2PlWBqEXsrC1pd%2FvHobaarFRN%2BLM1yJAr78kyjmQeuVavFoQZioHQNBzgV6NBWA6jGm8aD4xAwOLPBIUaBd4hRtCgo3d2PWrrGQb%2F3q5xDFuYrk3HDOZVYNcw%2BV2y2ahhehnATk%2BFHXWQEh1VJViEoJkTQhTmz1JjS2Bhfs%2B9rfYmzrQExVj2O4Dg1phJVHDckM7TTCz9W3Ss16fJmMZMdcMmApRmrX9IVl4pZ%2BOHLg0sO9TKfix24iqIz2Gtj9DN81WjUpxJVJrN5mDsz4Bp7tD1nXdVGfuuDNEwHtesxUMSvQaoAr4Ms0ZC2e2E00BU2PQi1OMjKciucXkZQk75QBne0of3aawp2m6Tsa2dusnLHi5ftc6%2B%2FwujjEOyV0htsgx6zfi0u3%2BbmyTSednUklvpJdJhqUI2k6wIHkMXGmcGLCaX5TfUZ3%2FWNqtd%2FNJmKg5cLASlOtUMK%2BdXcQGvNPmJI6DN7zv70A0BeX8BScxy2U9ap%2BmQruXD09Hs3WSx8LqY8y2u74CKfTjqDv%2FgA7wbf98TK10fdpZHfkgjEw%3D%3D&nvMid=88262226037&catId=50001738
+            - listitem [ref=f6e147]:
+              - generic [ref=f6e148]:
+                - generic [ref=f6e149]: "4"
+                - img "미니PC 고성능 소형 컴퓨터 주식용 데스크탑 사무용 본체 기업용" [ref=f6e150]
+              - generic [ref=f6e151]:
+                - generic [ref=f6e152]:
+                  - strong [ref=f6e153]: 529,000
+                  - text: 원
+                  - generic [ref=f6e154]: 무료
+                - generic [ref=f6e157]: 미니PC 고성능 소형 컴퓨터 주식용 데스크탑 사무용 본체 기업용
+                - generic [ref=f6e158]: 피코펄스
+              - link "상품자세히보기" [ref=f6e160] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=Rz6crN6E1CnDCy78ANykvv%2F%2F%2Fw%3D%3DsrIAS6CXFm2Lhodd2ysEQSiHi1ahC7hSDF2shrT%2B%2BhgdxCL43uPs%2Fp5yPeyoM8iK5%2BrUSanegFWyyTd7rqoDKP3bId0B4CGjS4%2BiHHlkPlq%2F2PlWBqEXsrC1pd%2FvHobaarFRN%2BLM1yJAr78kyjmQeuVavFoQZioHQNBzgV6NBWA5HupeDeeiB0Xpju%2BqGlTBazsapOAqIyA6%2BKGo3HrlDyluYrk3HDOZVYNcw%2BV2y2ahhehnATk%2BFHXWQEh1VJViEoJkTQhTmz1JjS2Bhfs%2B9rU61hUd7vMwQQPBM%2Fr7evITwU4zhK2psui2UOpSkMDFdLzBUolGqm4jWDpSqmbZkMHvFuIaXmPVQSB3fOWwgI%2FJtua%2FnQn1QJVeRZVt7AJt%2F%2FcTtbY%2F2iuVh3YPfoY5Mg5yjZNYWVYS%2BY2f3GjOFYSKVOHD%2BnMNWmWuh0UY5NrHCb4uFlqq0e134vttw8jHpegtP7Q5DVi6WxrEIA5GkyeNv6UtkrlhxUo%2BF5EhiFFLWIrhJx%2FTIGKtW4PjdjKBGgt8pUwy32YYxeMFTH25kNEt%2BX%2FsUEXfEsLSXQgK1cwiir3erRoIYdgucfw6qfU5tr1Lda194lEa0g2cBoRk4Pwsa1v9CgOzt8RfDf3fxSett&nvMid=91272010072&catId=50001738
+            - listitem [ref=f6e161]:
+              - generic [ref=f6e162]:
+                - generic [ref=f6e163]: "5"
+                - img "조립 컴퓨터 조립PC 고성능 게이밍 데스크탑 본체 배그 롤 발로란트 퍼팩트1번PC 로아" [ref=f6e164]
+              - generic [ref=f6e165]:
+                - generic [ref=f6e166]:
+                  - strong [ref=f6e167]: 799,000
+                  - text: 원
+                  - generic [ref=f6e168]: 무료
+                - generic [ref=f6e171]: 조립 컴퓨터 조립PC 고성능 게이밍 데스크탑 본체 배그 롤 발로란트 퍼팩트1번PC 로아
+                - generic [ref=f6e172]: 퍼팩트컴퓨터
+              - link "상품자세히보기" [ref=f6e174] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=Lmhtj5B9sKBunXtdcncqN%2F%2F%2F%2Fw%3D%3Ds2LLAjqPHuEwb4%2FG160xyaKTAkyBD1DZ4kOo5qdHDWhLBDcFn1XCsi6sdStL57p06yEOtMZtzgeb58iuVkOnqJnMDgWfxfi8UGdm5HeMGMmpbMd1bWbFGIUgw%2BLxUKkq4hNAWEw0JCsb7LJXBJqKWV9015zgK%2BP5r4ZCysDfiDpU407JklNVlnh50zffK9vI7dKac0YpiuWev%2FZJOyscbwcLRZe7X4sVr7ef%2FZsUKrT7ffisv5tHfoGFh7RH%2BtSaOk0GoVuP50ExALF1kz2IJnPE5uxbi%2F3%2Bd8SZtnI0OCUvSf3j9f3dIJ6HgIESkC6AZzBVkfjFsnk8BqS5tgIfVzWhj3d6cyAJTuOWnFt4%2FnmiMHn7BDBNaqXNmoKbAeTMvASFhF2l4DxbfM8tQkj3apB5h5dXpgp7%2B40dZEAcrroVZ0thTqH236CTZPuy%2BV76vGVYpGqiQSQHDUgS0BsyhJOnbl0rPZDNe5LOozDnR4RtzoanDeuc5MVQUnyYAeEGt4KjbdWenyBLtkTdXpgde85HuFWTTvAieztfqhRDgq5S3i9JiYyvA2MbgnpvbXfXI4pbCi3%2Bw5eBwbH7Nr%2FqKtVpq82TWi72YLdcM%2ByOcuJSrdqn9vU9ZxwzmATibwJnPb1NmOoRBMBsXNQGXzjfbC86LfqlGfylaKh6NFpUwyd8%3D&nvMid=89335149057&catId=50001738
+            - listitem [ref=f6e175]:
+              - generic [ref=f6e176]:
+                - generic [ref=f6e177]: "6"
+                - img "RTX5060 고사양 게이밍컴퓨터 PC방 조립PC 배그 롤 발로란트 게임용 본체 EZ01" [ref=f6e178]
+              - generic [ref=f6e179]:
+                - generic [ref=f6e180]:
+                  - strong [ref=f6e181]: 1,349,000
+                  - text: 원
+                  - generic [ref=f6e182]: 무료
+                - generic [ref=f6e185]: RTX5060 고사양 게이밍컴퓨터 PC방 조립PC 배그 롤 발로란트 게임용 본체 EZ01
+                - generic [ref=f6e186]: 이지컴플러스
+              - link "상품자세히보기" [ref=f6e188] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=f8bECBSAzHYP40NZAOIjjv%2F%2F%2Fw%3D%3DsGP0qHqF70Wzyk%2Flm3Gf8tNnQnUGrBStwb%2BXWYF3AGxqV7PqGYHl4mcm38Z7Kh8fP7i4pvJTfL6hZX%2Fn5PNQH83bId0B4CGjS4%2BiHHlkPlq%2F2PlWBqEXsrC1pd%2FvHobaarFRN%2BLM1yJAr78kyjmQeuVavFoQZioHQNBzgV6NBWA5QTkLC9nqOQokUMr%2FIrD3nPTpnJuNfNYsx2icfOnP2MFuYrk3HDOZVYNcw%2BV2y2ahhehnATk%2BFHXWQEh1VJViEoJkTQhTmz1JjS2Bhfs%2B9rfZ1ChPW83tfcwiW9aGRZ6f2komAp2XTyPwyOVMv9aYvLzBUolGqm4jWDpSqmbZkMDWhishnep82%2BLhKnchg3aT23KEnkvm%2F8smOAotQnaruIFD0ytsxg9eWSiZkZlQPRNmoihTTgJhZtRqY80sFgBR%2BAIoJMg%2BuvlJFhDMfoO6x4omlOiD4jl6qL4SXzr0ysYr%2Ff52F5mZhGCVDn1ucE5xAGd7Sh%2FdprCnabpOxrZ26UH0WpqtgzW2qiMdP6cNVhtGs6df%2B%2Bfn6JPkZz8pX2RY4jYfLQ%2BroKGekAz%2B%2BSjZPDS1kVti18rngNsdeaxaB95782UJvweRsaibr3%2BU2h8ncEUMk%2BYg0ZV3bZSl4pTyy6MGWLk2hh8lYWxjvRpLKcg%3D%3D&nvMid=90022450285&catId=50001738
+            - listitem [ref=f6e189]:
+              - generic [ref=f6e190]:
+                - generic [ref=f6e191]: "7"
+                - img "삼성 윈도우11 컴퓨터 본체 사무용 주식용 고성능 업무용 사무용 01미들" [ref=f6e192]
+              - generic [ref=f6e193]:
+                - generic [ref=f6e194]:
+                  - strong [ref=f6e195]: 308,000
+                  - text: 원
+                  - generic [ref=f6e196]: 무료
+                - generic [ref=f6e199]: 삼성 윈도우11 컴퓨터 본체 사무용 주식용 고성능 업무용 사무용 01미들
+                - generic [ref=f6e200]: 컴존모아
+              - link "상품자세히보기" [ref=f6e202] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=drvXVamjO8KU1W9hoR1BMv%2F%2F%2Fw%3D%3Ds3QTO%2FVXWLykzNWBnOjnqp2X4dXwM4kIfFHnTTO3GJtorB4knWNdap2pg%2B8VijY%2BTEtiSv7SdjP9YEsIGftirhz4FjH%2Buo1Ss1on%2BMzLhYQ6c%2FkGZJj9zmDcouOyiBZeiyaxxRm4H8HcYDi0B3B3iQmfQT7uWwvxdz8nMvhXCKF0t21nxbF64VwzlxCwEtaxQ%2FNuu5eOgfPRbw9XPKlvKOoAmKQOKIipDNrv3liXA3UDL%2Fowdnq7%2Fmfq67OVRzok0tnFVS8nPim2QNaPTqG5kiDl0ZB9LPmHye684tLGOjRTheRFIqLINALuJ3Lf9h3vsY0HBmfqOfDdET%2FEeYicMNU66fuf%2BFGeD2tjstrblMbtgdruGwU0EmJ7iB1dYpeOrb0gAX54giOY4Z3IJy2XulufHj7BWM%2Fzik%2BYJjA60Rxjxs0gtE5tbRsb%2FQbH9qiVPJAo%2B1gpKQcsWMEwnN7cT%2F3T%2FmBCdzEHh43n1P7ggyjIFmL9wT2yktpZe7EcZJDbiDHmudg8VztbUk6iSFx%2BDZYgtWTUkZbO%2FFG285De1OQxPHa%2B7aXA57d%2Bj734duLRpJUnohmowdCvxu3t96CdwOQXZ1xL4b%2FNglyAUNIIytQ2hU5%2FUfG57k2eUlO7ARWZq&nvMid=91439668402&catId=50001737
+            - listitem [ref=f6e203]:
+              - generic [ref=f6e204]:
+                - generic [ref=f6e205]: "8"
+                - img "초고사양 7800X3D 5070 게임작업용 허수아비컴퓨터 HS3" [ref=f6e206]
+              - generic [ref=f6e207]:
+                - generic [ref=f6e208]:
+                  - strong [ref=f6e209]: 3,467,000
+                  - text: 원
+                  - generic [ref=f6e210]: 5,000원
+                - generic [ref=f6e213]: 초고사양 7800X3D 5070 게임작업용 허수아비컴퓨터 HS3
+                - generic [ref=f6e214]: 허수아비컴퓨터
+              - link "상품자세히보기" [ref=f6e216] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=fF6OfnzVQwh2jrWs1gntuf%2F%2F%2Fw%3D%3DsvgrEwZCbbTQts4Y4UFcMHied5oAhbZikUmOOQUaFWn4TRL6BSOH06Xu412jFF%2FK5ipTsXGrJTD0gANhvJGmNfZfiWuNfGamOinqaFVSFq5UPgfCCfZQ%2FVLtQfrYVseSFy7WsjvL6fGBruqRzbSMBoQdLXoybizBOVFY0bnGAXBuNfUlLOkW%2Fi2M2c9jSZQVSyLlfc1fgiXuzfQJIiBWo1RHy47AgT3TI02XHOm69p6P68gxcvGFni6yzLNjjXpY8yTkrJIo7N1pqhIeSv0Lx4uWA3rPMZmtNUcJoZhYe0X%2F05JMzTfurT00YFk1RhXl9G7f9XAz3A7hpx8UszFLx5V8%2FTvzOkPjxDfXhgQMMYg018Ze2mdllks2wQE%2F60n9uuREAQG1npZkCh2Y23WlqWs5FTt8n8m2kntpd7nSMD4vEwefPOtLiZ%2FeYBBWQbj%2Fhv2HHu9SB89JGJ4fQqLjiE41K5r71Jck2wkJ%2FJ4ebUmAwV7SQX%2ByVVH7WK5nTm8LHpwDkzoANpuvlsVW7zSuqxU8dr7tpcDnt36Pvfh24tGkGtTAbE0gyufJTOJCRE0oR%2Bi4nwyiIKNhkzhXZhNdz8qFTn9R8bnuTZ5SU7sBFZmo%3D&nvMid=87875259009&catId=50001738
+            - listitem [ref=f6e217]:
+              - generic [ref=f6e218]:
+                - generic [ref=f6e219]: "9"
+                - img "삼성 올인원 프로 일체형PC Win11 울트라5 데스크탑 사무용 가정용 컴퓨터 16GB 256GB" [ref=f6e220]
+              - generic [ref=f6e221]:
+                - generic [ref=f6e222]:
+                  - strong [ref=f6e223]: 1,999,000
+                  - text: 원
+                  - generic [ref=f6e224]: 무료
+                - generic [ref=f6e227]: 삼성 올인원 프로 일체형PC Win11 울트라5 데스크탑 사무용 가정용 컴퓨터 16GB 256GB
+                - generic [ref=f6e228]: 삼성온라인스토어 유니씨앤씨
+              - link "상품자세히보기" [ref=f6e230] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=OE%2F%2B87ZlwuHkYRA0tqBgQ%2F%2F%2F%2Fw%3D%3DswBe3A05i7rgtWIZAbX7NCGb6CdC%2F%2F%2F8x2RhHx2zb5U6ecw9FXJRtcyxVh2M5giGul%2FLrkhSj1ZXrjsbNRb6CSnMDgWfxfi8UGdm5HeMGMmpbMd1bWbFGIUgw%2BLxUKkq4hNAWEw0JCsb7LJXBJqKWV9015zgK%2BP5r4ZCysDfiDpUkWyxsUBxmGcs2li60bTGH4G1onFufqYoCBzthyVv6Ap8CVwRRDkCOjJyN6qOY7h5D4P%2Bj2CVvS6QkrpszyaIo0yUoheHhGQN4DpWyUvvnMigHSPXIBFHBE7CJvSuuWN2F56E%2BEYQ8TqfjX3Z5Ottq2tXJADcx%2F39iewqVMxr9x7y1D%2BmaMLwBKembhfNTUhv%2FzJRJehl%2FjYBWieoAifhSP%2FbmSJo%2BrgEWdRgBB9IKnU4feIBTLZ%2F7PXviSW3aGIBaDFZLguYALup9SvcleVYjAL74BiCn1ikKWtm6dTEPo0p0hPvAeDRtBw5Lfu4N%2BtywxUJo%2BRe9Kox0%2B0l1Ezkayva9wC0nL%2B6eks3ifGo0ewRUr6YflVzA4XTtDtjttO%2BKH2nUmfbQsTMoYWeyToDCbu%2BMruO2mezOVXGNvSU2GNMt5qzBUwJsbrZYrXRSTuH8aWUP3bAL0SOrX7T%2BJ6HXIop%2BxZksA%2F4hgdp%2B5J7xYQ%3D%3D&nvMid=86979048849&catId=50001737
+            - listitem [ref=f6e231]:
+              - generic [ref=f6e232]:
+                - generic [ref=f6e233]: "10"
+                - img "조립PC 게이밍컴퓨터 고사양 게임용 영상편집용 주식용 컴퓨터 데스크탑 아이온2 게임 본체1" [ref=f6e234]
+              - generic [ref=f6e235]:
+                - generic [ref=f6e236]:
+                  - strong [ref=f6e237]: 1,090,000
+                  - text: 원
+                  - generic [ref=f6e238]: 무료
+                - generic [ref=f6e241]: 조립PC 게이밍컴퓨터 고사양 게임용 영상편집용 주식용 컴퓨터 데스크탑 아이온2 게임 본체1
+                - generic [ref=f6e242]: 상상피씨
+              - link "상품자세히보기" [ref=f6e244] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=t6ux3ODuimk2de6Y9jk6i%2F%2F%2F%2Fw%3D%3DsU%2BIrYRd%2B1o2md5FWHk57jYsbRxLe%2BTKDdrFhnoFZx48lbJcSDt0nelQSuV4yRoUWdrkysh8leQ3x1kBOU3A62T4FjH%2Buo1Ss1on%2BMzLhYQ6c%2FkGZJj9zmDcouOyiBZeiyaxxRm4H8HcYDi0B3B3iQmfQT7uWwvxdz8nMvhXCKF0Wa5u9Qd1zCQ52kTeWf9Up04kxTL5mU2MubxA6mNUomW6xn5COEDewmfCWnNQKO8fDpmNu2Rs3tEPrV0ZTODsbqgLeMPA%2BwxxPwhUZ%2BhTUlKT08LOlawJuS9YMxi6UmUX%2FAAz%2BfkNWCg%2FbTqiK6XcJqcRyeRYP2F%2BrHuDV7AtsLMIJ2dzMShP%2BTFYimCcqDW398kw4DaUtYTdJOSpWtGzld%2FhVnNZwhhhSBZbVSlew7WJLMmaV3Ob5%2FtwsqGKepj7vnaszhRUn%2B6onibFPoT2hPhFQ7qGQw6YR%2FFQ8aBPPRz4lCKv7EjlYwZ2WMJ%2FJbTaT0LRCXc19MylEdKWjQhKVlzKqZitvopWV2Ife32KcN7j6eu2PjiUzEaO7mJ7q9DsIvZIdOw4nmGw4xxb5Iirj6wiJ%2FT782eAReKMfDSPuD1WFqtBfQ%2BNWd4eVPInfijhSb4PK6JwDbKTiVSE3T78YK2a1vYPAr23Pc03uaxDs50eVRXRZ7H5IqrAXl3RZbdA%3D&nvMid=83438334745&catId=50001738
+            - listitem [ref=f6e245]:
+              - generic [ref=f6e246]:
+                - generic [ref=f6e247]: "11"
+                - img "Apple 맥미니 M6 (CPU 12코어/GPU 12코어)" [ref=f6e248]
+              - generic [ref=f6e249]:
+                - generic [ref=f6e250]:
+                  - strong [ref=f6e251]: 1,406,900
+                  - text: 원
+                  - generic [ref=f6e252]: 무료
+                - generic [ref=f6e255]: Apple 맥미니 M6 (CPU 12코어/GPU 12코어)
+                - generic [ref=f6e256]:
+                  - text: 판매처
+                  - emphasis [ref=f6e257]: "27"
+              - link "상품자세히보기" [ref=f6e258] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=Ud76XsqOEyYTa6XyWITOA%2F%2F%2F%2Fw%3D%3DsdFj41yzRD0d%2FGRjwrY%2FYv0ESSmgg5xZ9kvdZ5R5LbbMvcIOsBwJOmGOXn1icGz0mabIIDZMrXo32wkeyJq0giHbId0B4CGjS4%2BiHHlkPlq%2F2PlWBqEXsrC1pd%2FvHobaaRsCh5GS%2BklokEzA%2FJ0VszxCGSQdcrj%2BZJHLmJxgT%2FbtfFSDOpo34H3UaQGwfvSVWmuPvi4FOKI0S%2Bd0Oh4v61gVtlBV6hFQKXC1Be%2FtPUZ%2BrCRdUxvA177jl0VodmokhbUaqEVTOJAidJrHTnD%2BBDKuGafitJPVBz1%2F5lLTVF%2BDg4v7B65hdvbhc%2FSvw59Bp%2F%2FGLzxlB32zKCnyCDjQ27tao%2F5FBWYa3fghr5pVmgotLQe74TsdJ8UiO2Ys4UCfLmVA0OIGmQZnN1kZcv53%2Fdk4dfEDZx6eRH5JrcXCsYHloaraIRP%2F%2FMr9viULnkhVCucdCfxs2qMyYEHyjGLWsdVdUlamyxH1%2FLuN2FDdDBnyQuLPqgPfssza%2FCuVDIt5UGu8fhnApXeTYyWJ7cuCx9%2FxpZQ%2FdsAvRI6tftP4nodciin7FmSwD%2FiGB2n7knvFh&nvMid=61540291395&catId=50001737
+            - listitem [ref=f6e259]:
+              - generic [ref=f6e260]:
+                - generic [ref=f6e261]: "12"
+                - img "라이젠7 9700X RTX5060Ti 화이트본체 게이밍컴퓨터 조립PC 고사양 배그 팰월드" [ref=f6e262]
+              - generic [ref=f6e263]:
+                - generic [ref=f6e264]:
+                  - strong [ref=f6e265]: 2,379,000
+                  - text: 원
+                  - generic [ref=f6e266]: 무료
+                - generic [ref=f6e269]: 라이젠7 9700X RTX5060Ti 화이트본체 게이밍컴퓨터 조립PC 고사양 배그 팰월드
+                - generic [ref=f6e270]: 포유컴퓨터
+              - link "상품자세히보기" [ref=f6e272] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=tFaSrxui3E8hEsCS8MubD%2F%2F%2F%2Fw%3D%3DsII0ZjkxOSNV3fn9jBSLjzPSvZ8GiZWYaGPkZvOFDypyVph5J2WqjV%2FsZ04Mk4pkS%2BEWTMWL5M03AQxrPLSk6EfnteEneTu1Aox49cWDP%2F%2FFwCVbSei4weAK%2B56nqKQKMJxfYBSrxU%2BHc8r%2BjyXxpORDfSDBvRkBad9fdnOvVrJHbXEtvwB9E6q6CUHAI7S9yEykFG%2B1FgTblw6rEUtNLh58CVwRRDkCOjJyN6qOY7h5D4P%2Bj2CVvS6QkrpszyaIo0yUoheHhGQN4DpWyUvvnMsiT49%2Ff6JAdFu2i8k4QsaZUR2z8BAxxcHeAREK3a2UcwKUk0wX0wmBIRTqI8bsg7Flt898Y14RmJuCiPFBk6Ps5RfIhWptAZlC4Kbx337RvpcBXPSb2AmaXWo1hII7S9YTp1KYFgZeaV5O7VCutn6KWSVdsSEQUTAzrY6FFtjpK8aA70WkqK8YsUGTqL7xdZMC6syI0Nh52r4t%2F4GyIN8gQguAKu0j5SFNGp%2B6ovYtOuZGwrbQrgv6MpXllkHHeH%2FwTLIokMVDvKm6o6Kk%2B9fUgGgkXkOOJuC5iYT4EzwI9%2Beqhuc0XHRBsxNJVCX3HHFseE3dMNvkyFVpQq8uamDO8iTVM9McmdsagJLX%2FBmgatXyaMb7QIfiClEQudTMzCw%3D%3D&nvMid=7958181398&catId=50001738
+            - listitem [ref=f6e273]:
+              - generic [ref=f6e274]:
+                - generic [ref=f6e275]: "13"
+                - img "주연테크 홈오피스 굿워크 AMD 라이젠5 5600G 내장그래픽 DDR4 8G NVMe 256G 사무용 가정용 컴퓨터 D1v56G 블랙" [ref=f6e276]
+              - generic [ref=f6e277]:
+                - generic [ref=f6e278]:
+                  - strong [ref=f6e279]: 749,000
+                  - text: 원
+                  - generic [ref=f6e280]: 무료
+                - generic [ref=f6e283]: 주연테크 홈오피스 굿워크 AMD 라이젠5 5600G 내장그래픽 DDR4 8G NVMe 256G 사무용 가정용 컴퓨터 D1v56G 블랙
+                - generic [ref=f6e284]: 주연테크
+              - link "상품자세히보기" [ref=f6e286] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=U3dd4%2BYMD6T98PqzGzoeSf%2F%2F%2Fw%3D%3DsYJRgkji3JdfxzOKgCrmTOlQFBRlizrNajhOsgKWwOIP%2BJzvPzY%2BIlaQGphy4Ixzek5ipaUiJqRE4ZHo2VMMGPnbId0B4CGjS4%2BiHHlkPlq%2F2PlWBqEXsrC1pd%2FvHobaarFRN%2BLM1yJAr78kyjmQeuVavFoQZioHQNBzgV6NBWA4EYm5FQoHUUneGSLx%2BY5LbZj%2BvBc2Py1%2BnGzSWmF9fuQVtlBV6hFQKXC1Be%2FtPUZ%2BrCRdUxvA177jl0VodmokhbUaqEVTOJAidJrHTnD%2BBDPL28hR2yQ%2F2EaYn3o%2FmgrYUQgoRyDPHP29L6WguI4YuDnJtfKnkkUPnv7AbCfs%2FckMKiSWA3jV6AjyUJgTxdVqMHn7BDBNaqXNmoKbAeTMvRQiEtk7GdLEh0iaJs4B09CH%2FRXAqs4ReMaVJTU8%2BfjXOORNyuz9cnCBOeBp2NprYtf6M5U4gMvqKwOyx2PfjcQIYc51Z8Faua4YPg3TWgrpNLwIxaNYZRNL41E8ja14qprpeM%2FIwWks61oeZnXw92MoVG08RO5EZt1xUt9uKFtinmtiYqyJ7dw0Gm56qTJnaIBoJF5DjibguYmE%2BBM8CPdRm8UeckKSAcIabFgSkvAf4IvQl8uwaCUYGm3aN4BtwvIk1TPTHJnbGoCS1%2FwZoGrV8mjG%2B0CH4gpRELnUzMws%3D&nvMid=87426007601&catId=50001737
+            - listitem [ref=f6e287]:
+              - generic [ref=f6e288]:
+                - generic [ref=f6e289]: "14"
+                - img "피코펄스 미니PC 고사양 게이밍 컴퓨터 게임용 pc 미니 본체 사무용 R7H 16GB/256GB" [ref=f6e290]
+              - generic [ref=f6e291]:
+                - generic [ref=f6e292]:
+                  - strong [ref=f6e293]: 789,000
+                  - text: 원
+                  - generic [ref=f6e294]: 무료
+                - generic [ref=f6e297]: 피코펄스 미니PC 고사양 게이밍 컴퓨터 게임용 pc 미니 본체 사무용 R7H 16GB/256GB
+                - generic [ref=f6e298]: 피코펄스
+              - link "상품자세히보기" [ref=f6e300] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=lKXuR%2BcYpdEhMCaTHMLkMv%2F%2F%2Fw%3D%3DsVtue0UueWJeCmLCC8DQMxeeYSZ9s%2BVutRdoPpel1WI0z2K1iZhN8jqs%2FPvTGGbbF4PU%2FTIk7gxJrQ%2FL7ApK8gnbId0B4CGjS4%2BiHHlkPlq%2F2PlWBqEXsrC1pd%2FvHobaarFRN%2BLM1yJAr78kyjmQeuVavFoQZioHQNBzgV6NBWA5izg6835sBOUWPOKcTEYQjx9JcTvmeFXCcW8iZMOPQo1uYrk3HDOZVYNcw%2BV2y2ahhehnATk%2BFHXWQEh1VJViEoJkTQhTmz1JjS2Bhfs%2B9rVPL%2BCZyOPxLe2ufR3FC1lbwU4zhK2psui2UOpSkMDFdLzBUolGqm4jWDpSqmbZkMIPaj%2Fcwd8yzUXnq4F2zz%2FS3iYOFDxwnAesUU0tgTlbsT7rITJLBgc1tWyQrrWS5o2ZdJubqa3LbddEnTMV3%2Bl7SvbZ0aCvCZSxaXQQK66G9Mg1pPH8VkTFTwJr%2BgBnYuAT56nho6H%2FXWfu27dxr5m50NsmCyXbC9wGmYYJzuDWnwXudinvUQixvEAbj380wyVghh7BqFxxYVLF%2Bn93Fam%2FMKWuy6hCLeNwO8Zs9B701NPmJI6DN7zv70A0BeX8BSW8xlNpnSnc6RivAP9vpqZ43V2gELPwif9JxEHBiEAp9DBo9rmETSOL2HLNfd8PlIw%3D%3D&nvMid=89888507912&catId=50001738
+            - listitem [ref=f6e301]:
+              - generic [ref=f6e302]:
+                - generic [ref=f6e303]: "15"
+                - img "삼성 데스크탑 컴퓨터 PC 인텔 i5 본체 사무용 홈오피스 PC" [ref=f6e304]
+              - generic [ref=f6e305]:
+                - generic [ref=f6e306]:
+                  - strong [ref=f6e307]: 1,399,000
+                  - text: 원
+                  - generic [ref=f6e308]: 무료
+                - generic [ref=f6e311]: 삼성 데스크탑 컴퓨터 PC 인텔 i5 본체 사무용 홈오피스 PC
+                - generic [ref=f6e312]: 삼성공식파트너 코잇
+              - link "상품자세히보기" [ref=f6e314] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=HL350nWi95euwlOHSZ3Wfv%2F%2F%2Fw%3D%3DsAcZ4EDql0QptVcFLqGCKU0Y3f%2FZoNKbwa9JDZzeC8pC0Tv7bklBVpV8NqGZ2exY2%2F85rNmblegE%2FRgpnNHSe5HMDgWfxfi8UGdm5HeMGMmpbMd1bWbFGIUgw%2BLxUKkq4hNAWEw0JCsb7LJXBJqKWV9015zgK%2BP5r4ZCysDfiDpXK9vZkGYO3YQ5ZDt%2F8RLYqXEHQFVE9W0VNteFA0jwp6p8CVwRRDkCOjJyN6qOY7h5D4P%2Bj2CVvS6QkrpszyaIo0yUoheHhGQN4DpWyUvvnMqR%2FesEzThC95KzYgw%2BS4DirkJV1x6qWGWYK%2B82RyUvQ2tXJADcx%2F39iewqVMxr9x7G%2Ft%2B4lqKgbN9FGaJVSH5X%2FzJRJehl%2FjYBWieoAifhSdNdA6940pNT5G%2BW601E%2Bvw5BNsFBw0l3%2Fl2ypAmjMfX59AnQ8ieJnQRJT3ZQ5S1mUjlOkRkxn0jiu8swU0xyyhKoq5oS1IXAR5MNe3UMQ157XRxj%2Fr11hzI8VkCNgL9DWpKpJra36Llky81UQqctTH5f%2BxQRd8SwtJdCArVzCKLhcM6KvmEFetl1IvlHjvazJEw3aUUWbJXs7kDRZvC%2F66FTn9R8bnuTZ5SU7sBFZmo%3D&nvMid=82579653691&catId=50001737
+            - listitem [ref=f6e315]:
+              - generic [ref=f6e316]:
+                - generic [ref=f6e317]: "16"
+                - img "게이밍 컴퓨터 조립 본체 데스크탑 배그 롤 발로란트 블랙 01 사무용PC (윈11포함)" [ref=f6e318]
+              - generic [ref=f6e319]:
+                - generic [ref=f6e320]:
+                  - strong [ref=f6e321]: 229,000
+                  - text: 원
+                  - generic [ref=f6e322]: 무료
+                - generic [ref=f6e325]: 게이밍 컴퓨터 조립 본체 데스크탑 배그 롤 발로란트 블랙 01 사무용PC (윈11포함)
+                - generic [ref=f6e326]: 아고라시스템즈
+              - link "상품자세히보기" [ref=f6e328] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=7cdZVSl61t9WKXnRjMyny%2F%2F%2F%2Fw%3D%3Ds96tXVrmDrp54m9WHgPtY4QZIZEI2y9rXzFwJ%2BcqzMQrm7FOlgr8IzYTMbV16%2BQzbx8Uvdehkj4ogP9QxN7pXzHbId0B4CGjS4%2BiHHlkPlq%2F2PlWBqEXsrC1pd%2FvHobaarFRN%2BLM1yJAr78kyjmQeuVavFoQZioHQNBzgV6NBWA7dRnf%2BuVBT42NMdSkiXbduUUDoPhMxeEJP45g6QeSD81uYrk3HDOZVYNcw%2BV2y2ahhehnATk%2BFHXWQEh1VJViEoJkTQhTmz1JjS2Bhfs%2B9rVa7tnCuJeH3mhLD8WQ0%2BC8wsRcCDI5ab3YXernv%2FDPnpox3KVX1yy0JFOikI82qb0PfqS50%2F%2FxR0TkkI7q%2B5ZAGVJjQOIMS03m13YAnzFDQB9bBgkFY%2FbD7gwgEHC2JthZc%2B5P%2B5udd0Jg9eYhAFKzuR1hF78oOgiq%2BlP8Ra2BnD2ZkICsRRU0cq9usKOkSEjZLBy7zQuEZ%2FXbddak8W3r%2BqbbPRqKOthL4eLLu9Ze%2FNNI%2FmbBAWNBTfY6%2BMpmMXY4ie947vCXsaGQaL6myLXgs7CLkQZxWYMVEQoqdPNLAth41cbqU8GQ0rIs4x3Nchv0QvP1tp5noQaEJpRKdYduORzFO78X4sSZNnvYKEZrHilxdOSGkJAczLweX3x1VZlaRsOtQUnaEEbxBoHxZXOc%3D&nvMid=88105809866&catId=50001738
+            - listitem [ref=f6e329]:
+              - generic [ref=f6e330]:
+                - generic [ref=f6e331]: "17"
+                - img "게이밍 조립 컴퓨터 견적 조립PC 데스크탑 롤 배그 발로란트 로스트아크 아이온2 본체00" [ref=f6e332]
+              - generic [ref=f6e333]:
+                - generic [ref=f6e334]:
+                  - strong [ref=f6e335]: 1,049,000
+                  - text: 원
+                  - generic [ref=f6e336]: 무료
+                - generic [ref=f6e339]: 게이밍 조립 컴퓨터 견적 조립PC 데스크탑 롤 배그 발로란트 로스트아크 아이온2 본체00
+                - generic [ref=f6e340]: 포유컴퓨터
+              - link "상품자세히보기" [ref=f6e342] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=cxZb0FrnXDlAZNkkHYwOz%2F%2F%2F%2Fw%3D%3Dswb2qmVKN0aNLGqH7WnFp8YFUeePLrnS2oubEo%2B2BeZC5IIbaw7HAkXW1GdwXoz6OzeT8brr%2BU55TKP1rT95mE3bId0B4CGjS4%2BiHHlkPlq%2F2PlWBqEXsrC1pd%2FvHobaarFRN%2BLM1yJAr78kyjmQeuVavFoQZioHQNBzgV6NBWA46T%2F8jRwFwji0E6sD8T8%2B15Mm73gFxkG4r3mBcdprFIAVtlBV6hFQKXC1Be%2FtPUZ%2BrCRdUxvA177jl0VodmokhbUaqEVTOJAidJrHTnD%2BBDERecHpw8nRbJwPna%2FeusJSZMS5lWhxxviPrEZT%2B4TuVzBVkfjFsnk8BqS5tgIfVzTYQScImFjjtpddYTMpgesuMHn7BDBNaqXNmoKbAeTMvMnQHzRqwjQSn7Y5HwUaLJLUMwB%2FUvPdyi31GU5OXXXE0d%2FAhZ2uBcL1IW7Rc5PK5O0X5BDbocsMPth2coDeXK%2FK%2F%2B0kPLSwZQBEDDIjSC0647XjEahjtg%2BIONpaTqwe4HUJCS322W1MvTo6XBb3wkJcijKh%2BhsauVmyVHx9i1SFUy7RHeo%2Fpa9K283pB%2BlgmO2QLyjH88AS0xhBA1I7bUrYrZ1Ye27swlBkscDxw9ukXo%2BPaceAVOR8K8C7FvkMrzfNVo1KcSVSazeZg7M%2BAaXDJv0Bfmtx47GcvIC4h%2FZ8%3D&nvMid=82732921891&catId=50001738
+            - listitem [ref=f6e343]:
+              - generic [ref=f6e344]:
+                - generic [ref=f6e345]: "18"
+                - img "에이수스 일체형 PC 8GB 256GB WIN11 올인원 직장인 사무용 인강용" [ref=f6e346]
+              - generic [ref=f6e347]:
+                - generic [ref=f6e348]:
+                  - strong [ref=f6e349]: 759,000
+                  - text: 원
+                  - generic [ref=f6e350]: 무료
+                - generic [ref=f6e353]: 에이수스 일체형 PC 8GB 256GB WIN11 올인원 직장인 사무용 인강용
+                - generic [ref=f6e354]: 카인드스토어몰
+              - link "상품자세히보기" [ref=f6e356] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=U%2FW1L72ntnrhJW3qxMhQE%2F%2F%2F%2Fw%3D%3DsmtWyBwP7WUvtdR1VBfWX1s7p0GjrBBo6uIsL%2B2H4JDugzFg8XtNizzANDEQZsTlx4GFujYK0twurQXr32K73a3MDgWfxfi8UGdm5HeMGMmpbMd1bWbFGIUgw%2BLxUKkq4hNAWEw0JCsb7LJXBJqKWV9015zgK%2BP5r4ZCysDfiDpWF%2FQ%2F4EwmdbCSwOHI2tfZEZCPu5vD8rr7KXrza9FXQx8LRZe7X4sVr7ef%2FZsUKrT7ffisv5tHfoGFh7RH%2BtSaOk0GoVuP50ExALF1kz2IJnOuiOWbhxWpb%2Fyv%2B5rrycvK%2Bx%2FspJeVDA87wNsGElO5E%2F%2FGLzxlB32zKCnyCDjQ27rbt%2FWvubTBm%2FzGUOIU0pQIUIkt5M0yIil13vZMydQVHxKopr9IVBnU3Qxno2QdPxOcMA4VGagKa7AffoyK%2BA0cA6WbOCaFiIuNYNuZdQB9Ci8UHE%2FyuNWxwWYFyuIiY8tFVw3TStZHZ1nrVmZXVOB%2BR7hVk07wIns7X6oUQ4KuU8qkOa9qrzdBitTTaf9SnLOKWwot%2FsOXgcGx%2Bza%2F6irUkixx%2FZFtRdhROxrIiusnF8WBvqDBVUY6uDnIPZdo48MGiN%2Fztd%2BvgQsNxZfO1EAEsi38w6b6XyWciVfJNUvbr&nvMid=91171725002&catId=50001737
+            - listitem [ref=f6e357]:
+              - generic [ref=f6e358]:
+                - generic [ref=f6e359]: "19"
+                - img "초초고사양 7800X3D 5070ti-5080 선택 게이밍 데스크탑 PC HG17" [ref=f6e360]
+              - generic [ref=f6e361]:
+                - generic [ref=f6e362]:
+                  - strong [ref=f6e363]: 4,324,000
+                  - text: 원
+                  - generic [ref=f6e364]: 5,000원
+                - generic [ref=f6e367]: 초초고사양 7800X3D 5070ti-5080 선택 게이밍 데스크탑 PC HG17
+                - generic [ref=f6e368]: 허수아비컴퓨터
+              - link "상품자세히보기" [ref=f6e370] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=KCYcw4CSw51Nh3sQjb%2BlUP%2F%2F%2Fw%3D%3DspAtc4im2PQZwvIt0T5MY1nc3MFbYlaihNEL9zHaX6%2BvUvV7k%2F7FRxHsMqRbXVdBmyPgOTN5lwf74LyuDk7JTw3bId0B4CGjS4%2BiHHlkPlq%2F2PlWBqEXsrC1pd%2FvHobaarFRN%2BLM1yJAr78kyjmQeuVavFoQZioHQNBzgV6NBWA70I2fYDXZ3Ql8eVwCMwjuntVjOq9LZkbsIjEERujpPoFuYrk3HDOZVYNcw%2BV2y2ahhehnATk%2BFHXWQEh1VJViEoJkTQhTmz1JjS2Bhfs%2B9rXVxm4Fg4jl03tpHnLKwmIl5Iyvc0NPgKRae0sZTY2Capox3KVX1yy0JFOikI82qbxCJKCPwbVK1YM51z9i12A5uCX7qfKw3uLKVJPL7EEChpN3R0keO%2BGY7bHE26BeRXONVuPKRsKMkeh6JQoYr%2FrQjXh9aNesHMg%2F0VSota1iOwL3lUhXiIHXcVuuJO1bq9ZGAoIq%2BRCQHMwWuEWFmustJNG%2FTL9RKBBUs255JDGmPKMZCtffHqUB6fE3x8UeqSbYeNXG6lPBkNKyLOMdzXIYJxo%2BIBTGHK4%2F%2BLX%2FiOzC57xbNM0c%2BGmAmqM62v7wf8opcXTkhpCQHMy8Hl98dVWZWkbDrUFJ2hBG8QaB8WVzn&nvMid=88314779504&catId=50001738
+            - listitem [ref=f6e371]:
+              - generic [ref=f6e372]:
+                - generic [ref=f6e373]: "20"
+                - img "코스트코 브랜드PC MSI Mag Codex Z2 게이밍 PC R516G/500GB/RTX5050 Win11" [ref=f6e374]
+              - generic [ref=f6e375]:
+                - generic [ref=f6e376]:
+                  - strong [ref=f6e377]: 1,660,200
+                  - text: 원
+                  - generic [ref=f6e378]: 무료
+                - generic [ref=f6e381]: 코스트코 브랜드PC MSI Mag Codex Z2 게이밍 PC R516G/500GB/RTX5050 Win11
+                - generic [ref=f6e382]: 나우코스트코
+              - link "상품자세히보기" [ref=f6e384] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=IlFfaKInQQ6qAbk9HsYNYP%2F%2F%2Fw%3D%3Ds%2BdGbaDmu1J%2BhLVKB8midYMaEwo0V8l2JOWUedgO%2FOQlIDkmUHdD2%2B3wFHLlxPgfutEmX7d%2BGMk4e6%2BDQxAK61XbId0B4CGjS4%2BiHHlkPlq%2F2PlWBqEXsrC1pd%2FvHobaarFRN%2BLM1yJAr78kyjmQeuVavFoQZioHQNBzgV6NBWA5xISHFTjM030IIXKjj9cz7EoI2xd5fHp83oK3gviJ03FuYrk3HDOZVYNcw%2BV2y2ahhehnATk%2BFHXWQEh1VJViEoJkTQhTmz1JjS2Bhfs%2B9rZ1tUH%2FYq0xuNR66adUcILAgmhrVYp0gAiDBvBapd8AKLzBUolGqm4jWDpSqmbZkMNU4pRGWZ27PLbPBM3GL8si%2FMCCSVfcBdMPwpnGAbXG67CvgGeZ08%2FHgLLjKJ2Puu8MO6e%2Bsd4RIBXt3qk44lZ8Jymt19x%2BDVpAmJe3R%2FNwkrO%2Foo4TBOqUeobmWkjIPDztUQ%2BEy9T1MS9cjqEHKEwtZp%2FbTtfxi5l3GnHygyG2XgFWpzZC%2F07quYN3oNahdgyochvHUKZ5dYufNl4DVqmgsvLKNocdL8l5cAkekyoy76Wj%2BEe5nfOj9vv0%2B6og8VCtmtb2DwK9tz3NN7msQ7OdHlUV0Wex%2BSKqwF5d0WW3Q&nvMid=91218284119&catId=50001737
+            - listitem [ref=f6e385]:
+              - generic [ref=f6e386]:
+                - generic [ref=f6e387]: "21"
+                - img "판다컴 사무용 컴퓨터본체 데스크탑 컴퓨터 윈도우11 조립 업무용 가정용 PC 본체 01" [ref=f6e388]
+              - generic [ref=f6e389]:
+                - generic [ref=f6e390]:
+                  - strong [ref=f6e391]: 399,000
+                  - text: 원
+                  - generic [ref=f6e392]: 무료
+                - generic [ref=f6e395]: 판다컴 사무용 컴퓨터본체 데스크탑 컴퓨터 윈도우11 조립 업무용 가정용 PC 본체 01
+                - generic [ref=f6e396]: 판다컴.
+              - link "상품자세히보기" [ref=f6e398] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=LpZOP5pfsRkY8wIvqGIQAP%2F%2F%2Fw%3D%3DsHHhIyQ4KfHUZVb7CZTXKnfWagCiSz57sM0rK6ON9O94VbyeNPTG17lzNqo%2FqORXLmu6jtn%2FAR6ylYWZ8S9t9TXbId0B4CGjS4%2BiHHlkPlq%2F2PlWBqEXsrC1pd%2FvHobaarFRN%2BLM1yJAr78kyjmQeuVavFoQZioHQNBzgV6NBWA6sIzeRsA6ORQEFqXyve7DQ7twjMwZM0fyKF09pjGiy01uYrk3HDOZVYNcw%2BV2y2ahhehnATk%2BFHXWQEh1VJViEoJkTQhTmz1JjS2Bhfs%2B9rbptPi5tVwfwuAJrh%2F8v%2FjheVPKtHItthG8DJGhfXG%2Fipox3KVX1yy0JFOikI82qb5dkrW%2FpmhPRqymfVjXE%2FMTdcKGS8K3v9HOi3wvF0LzmhlQ6ypg6Ka8N4jUBnkM6QrZApIgF%2FA4tcJOEQs6bT61GZAJWJ3iVN3ANk5wX27HptgBQEgEfOFhXA7%2FQwW3F%2FV8aGoOyNJs3EDZlermNMbgmkiuCTftL9msb7ZsoEnec%2Bvi%2Fnp7iXHcCUP2uBBGLupHuFWTTvAieztfqhRDgq5TOw1Ml69mogkkRyamU8%2BZg4pbCi3%2Bw5eBwbH7Nr%2FqKtdMScwoyMx%2BgncRhcxe%2FwvpnKQCmKXRKFDyOz5jk3C2pwaI3%2FO136%2BBCw3Fl87UQASyLfzDpvpfJZyJV8k1S9us%3D&nvMid=88676024908&catId=50001737
+            - listitem [ref=f6e399]:
+              - generic [ref=f6e400]:
+                - generic [ref=f6e401]: "22"
+                - img "조립PC 게임용 컴퓨터 고사양 피씨 게이밍 RTX5060TI 데스크탑 견적 조립컴 본체 04" [ref=f6e402]
+              - generic [ref=f6e403]:
+                - generic [ref=f6e404]:
+                  - strong [ref=f6e405]: 1,598,000
+                  - text: 원
+                  - generic [ref=f6e406]: 무료
+                - generic [ref=f6e409]: 조립PC 게임용 컴퓨터 고사양 피씨 게이밍 RTX5060TI 데스크탑 견적 조립컴 본체 04
+                - generic [ref=f6e410]: 스탠다드피씨
+              - link "상품자세히보기" [ref=f6e412] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=omNSNvDP1ohV4lfjIf6SZP%2F%2F%2Fw%3D%3Dsrp9ztZ9g055rh9WYS6VITcWQ%2Fsjm2rZ1w6Ey0EqrLSNyGWzY4Nu25rzflI7nZBSyu1Q7C7RcHHbGrZ8cJXJQ0XMDgWfxfi8UGdm5HeMGMmpbMd1bWbFGIUgw%2BLxUKkq4hNAWEw0JCsb7LJXBJqKWV9015zgK%2BP5r4ZCysDfiDpXBRKpOfcnZraZxXKqg%2F5vkZiMRTDKgm1hE3Dn9Ogw5qsLRZe7X4sVr7ef%2FZsUKrT7ffisv5tHfoGFh7RH%2BtSaOk0GoVuP50ExALF1kz2IJnGLs7NaMAXxv4vTs2sBbIdOBSbpZFg%2FobV53kDog4B%2FhzBVkfjFsnk8BqS5tgIfVzVZP5qa9HVAIk9Wv0LQLQdGMHn7BDBNaqXNmoKbAeTMv7%2FtjgE0iXukZ%2FDlx1yy3Sk3Ad5w4yeRNkICz8MSB2NeJ7sL7AkQTyQFuuPFKYh9z%2Fax23NmkaVfep%2BKGGpN8XyEGYyEXJW00fTw%2BC3Bbe7S7EdXAlEo2c3EaUvghmtkMcsxNJVQKMAzKvcSUyJ2CpswleZv3nsDYQCc2PbYOjTsUEh%2FA%2Bv3Ighv%2BXQMx4rPkNPmJI6DN7zv70A0BeX8BSRUqA%2BRAdHc9zHlE8QQi%2FKBwP%2F0Vhb6rHltraL0ClGzXDBo9rmETSOL2HLNfd8PlIw%3D%3D&nvMid=89750214878&catId=50001738
+            - listitem [ref=f6e413]:
+              - generic [ref=f6e414]:
+                - generic [ref=f6e415]: "23"
+                - img "[최대혜택가 139만] LG일체형PC 68.5cm i5 올인원 사무용 컴퓨터 데스크탑 윈도우11" [ref=f6e416]
+              - generic [ref=f6e417]:
+                - generic [ref=f6e418]:
+                  - strong [ref=f6e419]: 1,559,000
+                  - text: 원
+                  - generic [ref=f6e420]: 무료
+                - generic [ref=f6e423]: "[최대혜택가 139만] LG일체형PC 68.5cm i5 올인원 사무용 컴퓨터 데스크탑 윈도우11"
+                - generic [ref=f6e424]: LG전자인증점 영광전자
+              - link "상품자세히보기" [ref=f6e426] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=0DCZl9w35Dcv7n16qH161P%2F%2F%2Fw%3D%3Dsvj1vFiiJ38LobquUI41EtUymnYXCPzTvTN6pyAfaYjsK8HvDNMgnigX2svCNYkWaRomsXclVmZONvsgr0X1%2FhpfiWuNfGamOinqaFVSFq5UPgfCCfZQ%2FVLtQfrYVseSFy7WsjvL6fGBruqRzbSMBoQdLXoybizBOVFY0bnGAXBvtelP8Dd9rWE6TyQKZz2lAUhdjpzb1eDNOy3zUOx9ux9%2BN7HAeJThrSojMes1JOGxAYOjNCKtm4882eWx2mtBXlGLx23a%2FEJNhyy%2Bkb3LCkyOze6n%2B8Yk8Dy%2B37ds1omtM%2BINxdhAPP38mz7E8JQLcLzBUolGqm4jWDpSqmbZkMAAXgcrAmeESdPvOWMYz6vq1XYnVqa53rQyFPJQBniBk0XvTCep8LifYDIK6mXNMrNY%2Fl1YRMDhglETzU8NrEaNPhJGnYDgdmrrnLDXLhpluvexfUA4UnNxjKklAbXkiN2%2BWa7xzNyLPVNQW0F3HjSNoHso2zBOkwNoMdJfxaBgcZlhAVg4dMQg8G1n9AOE168KVK8Gw%2BaNTgWZwtBIavLTjV5UX0UsE84sqfDDqg5w0NPmJI6DN7zv70A0BeX8BSSvts40xdMWXEIPBOxdCHFOxjHn4pV4DkRtMQG66QZgbDBo9rmETSOL2HLNfd8PlIw%3D%3D&nvMid=84963870977&catId=50001737
+            - listitem [ref=f6e427]:
+              - generic [ref=f6e428]:
+                - generic [ref=f6e429]: "24"
+                - img "컴퓨터 데스크탑 사무용 주식용 가정용 LG 본체 기업용 PC 윈도우10 설치 01" [ref=f6e430]
+              - generic [ref=f6e431]:
+                - generic [ref=f6e432]:
+                  - strong [ref=f6e433]: 359,000
+                  - text: 원
+                  - generic [ref=f6e434]: 무료
+                - generic [ref=f6e437]: 컴퓨터 데스크탑 사무용 주식용 가정용 LG 본체 기업용 PC 윈도우10 설치 01
+                - generic [ref=f6e438]: 초이스샵스토어
+              - link "상품자세히보기" [ref=f6e440] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=j%2FmN5KZMsxtOwnsJPhCu7v%2F%2F%2Fw%3D%3DsUsG3vKH%2BQkhpOkKf05OND9XgVfWcfUPjrPk8IkXb19JR%2B1Z9sL0CVEocCesRntkk8yeDOljzbwl2OceAXS%2BEN3bId0B4CGjS4%2BiHHlkPlq%2F2PlWBqEXsrC1pd%2FvHobaarFRN%2BLM1yJAr78kyjmQeuVavFoQZioHQNBzgV6NBWA6jhhwOUxtWNtFmE3wAqtVtvi61gxsS3CRYXV9xUFPTW1uYrk3HDOZVYNcw%2BV2y2ahhehnATk%2BFHXWQEh1VJViEoJkTQhTmz1JjS2Bhfs%2B9rZbLaIqHEFsboeT0hVFctPxVjA%2BlUhRBevn07A7pGtGUbFr6XUE8GYIf2zMKZEKltd3HxfHAHnXqBUrQxQ%2B9hRHN81WjUpxJVJrN5mDsz4BpGovxyyI7%2BFJkaM2DhTMXZ2oIlJyYgqXBjIZjto5YwEll6YL6GmqsiAy55kzZK8WmB2fZ7LI%2BLDO%2FIr7CSocFDV5uINNzqJfyG9pcvQ3azFI%2BaF7XdY84ftmoTP74lXDZwbnlK9zitJXXKxmKScI%2FVEiqwCROQg9LY8ImF0LEXNCaVhGSWt3qshbODWFpgSHV1NM1vS%2Bzm8ZbHOEHbYjCzF0MHClBhzPb7SYbNy5dHt0qHVEaBjWga3OskBmXSIPw5Q0zy9%2Bihgbhgw%2FXMqFGmQ%3D%3D&nvMid=91415725083&catId=50001737
+            - listitem [ref=f6e441]:
+              - generic [ref=f6e442]:
+                - generic [ref=f6e443]: "25"
+                - img "조립 컴퓨터 가정용 매장용 게이밍 본체 고사양 데스크탑 윈11 01 사무용PC" [ref=f6e444]
+              - generic [ref=f6e445]:
+                - generic [ref=f6e446]:
+                  - strong [ref=f6e447]: 249,000
+                  - text: 원
+                  - generic [ref=f6e448]: 무료
+                - generic [ref=f6e451]: 조립 컴퓨터 가정용 매장용 게이밍 본체 고사양 데스크탑 윈11 01 사무용PC
+                - generic [ref=f6e452]: 아고라시스템즈
+              - link "상품자세히보기" [ref=f6e454] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=ZbJRUmqiKEZvFP20y19O4v%2F%2F%2Fw%3D%3Dss7Ext7Q9gHBSuSatZrhvDsDYDdCLmyrBcOAeofSa3pTCHtGF1IuXFnX41Uu8Y9GwXs53OPG2urbvAGhiH415cpfiWuNfGamOinqaFVSFq5UPgfCCfZQ%2FVLtQfrYVseSFy7WsjvL6fGBruqRzbSMBoQdLXoybizBOVFY0bnGAXBvciBLm7R1%2BkPt5B8Zm40iHVBliroTvgHYfEF0%2F8lbwV9%2BN7HAeJThrSojMes1JOGxAYOjNCKtm4882eWx2mtBXlGLx23a%2FEJNhyy%2Bkb3LCkwzHx9dVayHQyVNnJqTY8YlwnKuv%2FIUvUvtaXSRNFQdXUGgMVsfifl8wLtPma3tWB3Of78rr95NNMYoG9sF2b7tKTpA%2Bs7Tw9eV%2BnwCkSuzRdxR0AGR8nJ9OFSCG49AUqgy50bfDEdO7JGmkRBXS8WUjjDsXHiLiy%2BdPPIN1Wcpfis0x4gw51EPNZNQonN6IdJZsHcUVRb%2BTch%2Fs9JEX2GvDGU2trSAK%2FVp8AmH%2BrNwOqALR4W1QMQttDOZAYsEaHi03ULe3Nhad9Bry7d2I77M6cbO32ot30P19gTYT%2Bzzk5NPXy0lnk%2FOsCPPHDejdf5t8qMm5HYn9KzAWG1m%2BFL7cEUMk%2BYg0ZV3bZSl4pTyy6MGWLk2hh8lYWxjvRpLKcg%3D%3D&nvMid=83920623826&catId=50001738
+            - listitem [ref=f6e455]:
+              - generic [ref=f6e456]:
+                - generic [ref=f6e457]: "26"
+                - img "사무용 조립PC 주식용 가정용 업무용 포토샵 조립컴퓨터 데스크탑 롤 견적 본체 옵션01" [ref=f6e458]
+              - generic [ref=f6e459]:
+                - generic [ref=f6e460]:
+                  - strong [ref=f6e461]: 449,000
+                  - text: 원
+                  - generic [ref=f6e462]: 무료
+                - generic [ref=f6e465]: 사무용 조립PC 주식용 가정용 업무용 포토샵 조립컴퓨터 데스크탑 롤 견적 본체 옵션01
+                - generic [ref=f6e466]: 이지컴플러스
+              - link "상품자세히보기" [ref=f6e468] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=yOjzCQxng07juKL6q2RdIv%2F%2F%2Fw%3D%3Dso0IiYjHG%2FBy3tNydniWotTzKhKAfxNAu5NoXwOHZ72A9xzqFvPXBecAwXcAdrDjQyr9hXhBWI9n4fSy81UIkhXMDgWfxfi8UGdm5HeMGMmpbMd1bWbFGIUgw%2BLxUKkq4hNAWEw0JCsb7LJXBJqKWV9015zgK%2BP5r4ZCysDfiDpXHR%2FANApWXr9SzZy5zNhAMZiMRTDKgm1hE3Dn9Ogw5qsLRZe7X4sVr7ef%2FZsUKrT7ffisv5tHfoGFh7RH%2BtSaOk0GoVuP50ExALF1kz2IJnGwLJJC96Oahb06a6qxQ%2BYxyc3aKE90bEIBqwmVMe4FZDnJtfKnkkUPnv7AbCfs%2FcusY33M%2FHmbsnvBl%2BpX7oDyMHn7BDBNaqXNmoKbAeTMv1I7mUqiMbSFoqo3Zz3Kb%2BFRXMZsPeAgZGSHeXbRtm6axeeWlLAN9R%2BCIL6v%2Fta2JjhE4i%2FpOHECFo2JqrHp0W1J47Menx7LoMDEZwoNgm0JR0oNfpALtw6bGZRYp%2BDJmFdxukq1fsROX7Gq%2BSIZglsG55Svc4rSV1ysZiknCP1QyltkVg6dgvpx5pTcKiSjx1aezvNfpyaNTAsy3eC5zM4YSwzgFC%2Bi%2FJN1ZtxVqLBPpUHwgrnAU4sk%2BscNE6dt7Kh1RGgY1oGtzrJAZl0iD8OUNM8vfooYG4YMP1zKhRpk%3D&nvMid=90106276126&catId=50001737
+            - listitem [ref=f6e469]:
+              - generic [ref=f6e470]:
+                - generic [ref=f6e471]: "27"
+                - img "삼성 컴퓨터 게이밍 조립 데스크탑 i5 i7 PC 사무용 슬림 본체만 (윈11설치)" [ref=f6e472]
+              - generic [ref=f6e473]:
+                - generic [ref=f6e474]:
+                  - strong [ref=f6e475]: 209,000
+                  - text: 원
+                  - generic [ref=f6e476]: 무료
+                - generic [ref=f6e479]: 삼성 컴퓨터 게이밍 조립 데스크탑 i5 i7 PC 사무용 슬림 본체만 (윈11설치)
+                - generic [ref=f6e480]: 재원티엔알
+              - link "상품자세히보기" [ref=f6e482] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=OWPtCW8RWDCb1%2FH45xu9if%2F%2F%2Fw%3D%3DseUp0YiGaLtkAHyDly7jt3XU6xwZbzNUvOwXR482hqmwvLiOCYj%2B%2Bkz0JkRdncSY6n%2FolTQBim2T6TYht1zlxlnMDgWfxfi8UGdm5HeMGMmpbMd1bWbFGIUgw%2BLxUKkq4hNAWEw0JCsb7LJXBJqKWV9015zgK%2BP5r4ZCysDfiDpUW6%2FCogJrIZqlpWO2NOuJZSsKKdgkqYPKtfrnTTyE25J8CVwRRDkCOjJyN6qOY7h5D4P%2Bj2CVvS6QkrpszyaIo0yUoheHhGQN4DpWyUvvnMnzIAe1BednRUMpRRpUo3bXkNzOwlhpuvaM321lvWw07VF6hyzOvqt%2FQzMvUG9Lf%2FcNyeBFlqns6mcs9yj3XLFgDeqEwReF0buq5Z3l2WBfBANAtsXQtMs6B2%2BVhPc0PtOCYA%2BH2ZRELXOdpTvXfhxIZqBd3MfiySudsM%2FpsTDX%2BJg4r5D584JDH2UgO3VQ0HNclwcncGhSiY5gaT0toatJvOIMN468n7Wub5s8hzLN%2FyhUbTxE7kRm3XFS324oW2IvcYkqco%2B3OVH10CuOKsDAgGgkXkOOJuC5iYT4EzwI9%2BRDQM7wKHs4soH%2F%2FV0hVI9zq9iL4GRL9UlFhgyUIRjW8iTVM9McmdsagJLX%2FBmgatXyaMb7QIfiClEQudTMzCw%3D%3D&nvMid=82489387854&catId=50001737
+            - listitem [ref=f6e483]:
+              - generic [ref=f6e484]:
+                - generic [ref=f6e485]: "28"
+                - img "삼성 데스크탑 컴퓨터 본체 사무용 인강용 가정용 업무용 PC 윈도우11" [ref=f6e486]
+              - generic [ref=f6e487]:
+                - generic [ref=f6e488]:
+                  - strong [ref=f6e489]: 369,000
+                  - text: 원
+                  - generic [ref=f6e490]: 무료
+                - generic [ref=f6e493]: 삼성 데스크탑 컴퓨터 본체 사무용 인강용 가정용 업무용 PC 윈도우11
+                - generic [ref=f6e494]: 리뉴올컴퓨터
+              - link "상품자세히보기" [ref=f6e496] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=8Zkkdx%2BSUSqziWL0gE7BdP%2F%2F%2Fw%3D%3Ds72GC5OafeSkP2byCTSmWY%2FuZG94MfrMHL%2FO4E5XS83F2LNLvwRgc6bnDWdSWav1LchColTZf5MVJ90E2eAs99XbId0B4CGjS4%2BiHHlkPlq%2F2PlWBqEXsrC1pd%2FvHobaarFRN%2BLM1yJAr78kyjmQeuVavFoQZioHQNBzgV6NBWA66vvgxck6anrQJDMUNZHp%2F992q90L5llorxjxBBcA5cgVtlBV6hFQKXC1Be%2FtPUZ%2BrCRdUxvA177jl0VodmokhbUaqEVTOJAidJrHTnD%2BBDOAl%2FvqrXheA2sDdOo3jYyWT9CghDOlnV55D7q2co6QFbFr6XUE8GYIf2zMKZEKltYAtsQ2GeAJizEh7V2FgyRnN81WjUpxJVJrN5mDsz4BpkLx2%2F3fIUz1%2FFEqLc28kgcXH%2BySpFJbW9YSKZwsGVjGSAQ8nVpkpUdv97mS228cyAGTkayl2Yv1QRo4R39KOYfwGWr%2BlEgvR42HuuJNnncjS%2FezeSgxy7Bh9QwDn5vm1tDL7PYDId7Qh6ak3I1ikj%2FO4LaZpxOMT3cPYq%2BPyjaPFcszzBR2%2BF3kAg2AnRe4bE6HAXlOZb3mvG%2FAXjfpBXbil0REnBthxmosMjOMAOFqedm7nXBL%2B35tmcrSTXK0d&nvMid=85119693244&catId=50001737
+            - listitem [ref=f6e497]:
+              - generic [ref=f6e498]:
+                - generic [ref=f6e499]: "29"
+                - img "레노버 올인원PC 일체형 컴퓨터 RAM 8GB Win11 사무용 업무용 데스크탑" [ref=f6e500]
+              - generic [ref=f6e501]:
+                - generic [ref=f6e502]:
+                  - strong [ref=f6e503]: 829,000
+                  - text: 원
+                  - generic [ref=f6e504]: 무료
+                - generic [ref=f6e507]: 레노버 올인원PC 일체형 컴퓨터 RAM 8GB Win11 사무용 업무용 데스크탑
+                - generic [ref=f6e508]: 유노이아스토어2023
+              - link "상품자세히보기" [ref=f6e510] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=jmcM3BBeaRFh5RHe1H0dp%2F%2F%2F%2Fw%3D%3DsnxVhAg47jfXL9FzCR7Z7In8tvwklaYtDBltdu3SeZmpOyWzH7azRofcwAXK0xUm0JGhuJSlwgQ43aVz0tLg2F3bId0B4CGjS4%2BiHHlkPlq%2F2PlWBqEXsrC1pd%2FvHobaarFRN%2BLM1yJAr78kyjmQeuVavFoQZioHQNBzgV6NBWA502CXSo3Jq5eNJohYO07AplbTo5s8pcRz3lDUSrCuwL1uYrk3HDOZVYNcw%2BV2y2ahhehnATk%2BFHXWQEh1VJViEoJkTQhTmz1JjS2Bhfs%2B9rSgGF4LV%2BsAWLABsreUPxkcZMdvIi54bdzwzX6nQ5WI7pox3KVX1yy0JFOikI82qb4To03wvhpFSqo5HVESbCm9uCX7qfKw3uLKVJPL7EEChivUYepQGGRcFzudmHqprfXqpqKme%2Bx4AGhGi7b2YQkAmrGjWb6fa4td60%2BYNtqakP7jnTrF6bPMJ%2B3PpUCs%2FPAcSbs9474CMYip7mUyl%2BfmjN%2FGxG0Udn47Q8rfbJsFHs4lyyxuRm9XlM%2B5nOvUnFOX7qyQ6jThmaQBwqDegQHA0%2BYkjoM3vO%2FvQDQF5fwFJ9uGfYO0Jl07aOD7Ezg9oVtQtT5YXVze%2FIyJchP7d1a4MGj2uYRNI4vYcs193w%2BUj&nvMid=91232439734&catId=50001737
+            - listitem [ref=f6e511]:
+              - generic [ref=f6e512]:
+                - generic [ref=f6e513]: "30"
+                - img "디클 일체형PC 24형 올인원 PC 오피스365 N95 8G 128G 쿼드코어 컴퓨터 FHD Win11" [ref=f6e514]
+              - generic [ref=f6e515]:
+                - generic [ref=f6e516]:
+                  - strong [ref=f6e517]: 419,000
+                  - text: 원
+                  - generic [ref=f6e518]: 무료
+                - generic [ref=f6e521]: 디클 일체형PC 24형 올인원 PC 오피스365 N95 8G 128G 쿼드코어 컴퓨터 FHD Win11
+                - generic [ref=f6e522]: 디클
+              - link "상품자세히보기" [ref=f6e524] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=ftfgBfp9fNHhVi2cGkwj1%2F%2F%2F%2Fw%3D%3Dsb%2F380KFQHyOmHEv7ABM3KUE%2BmIWIQishlsw0m5u8ZXdLtSQDIJd5C0oZcBmjcD%2BkViLzWiXoYscqFdiZV58R%2FnbId0B4CGjS4%2BiHHlkPlq%2F2PlWBqEXsrC1pd%2FvHobaarFRN%2BLM1yJAr78kyjmQeuVavFoQZioHQNBzgV6NBWA6LBjQqCETd1HomXlextJ2YlxnpuQCMmBXATCh1OM5j9wVtlBV6hFQKXC1Be%2FtPUZ%2BrCRdUxvA177jl0VodmokhbUaqEVTOJAidJrHTnD%2BBDG9pn%2Fmd83ouQwVSnKAREM6pZo%2FZ6TaBrkEif9jW42k8DnJtfKnkkUPnv7AbCfs%2Fcnddl5eav4SkNFsJbdpnC56MHn7BDBNaqXNmoKbAeTMvFj0y22n1OgCMxKuXPRV5k9cbR56C8eX39utlKJiIN3%2BhwdMnnFRk27rjjFszCJrR1htO5fxSeO2HOyyMYlmRNRO5FWgLUMLyWmdz5MZiPjiqEuZpiDIKN9LLz50hF5gKAzFVO6NeRdhXAXKjbS3XyCJtLSEeClDjKnap25G9mKJU4%2Fh6DXy1DC%2FV%2FV20%2BSUYHFJYGYRQ%2Bqcx0Et9abh%2BxbxT3lXnKU5NzEieoQO47DYDfkLIyuldBS3f8m8e6nLmgjVXmHYwJMU9aRAE7D3fQA%3D%3D&nvMid=80137807824&catId=50001737
+            - listitem [ref=f6e525]:
+              - generic [ref=f6e526]:
+                - generic [ref=f6e527]: "31"
+                - img "조립PC 게이밍 컴퓨터 풀세트 데스크탑 컴 본체 발로란트 오버워치 배그 아이온2 PC00" [ref=f6e528]
+              - generic [ref=f6e529]:
+                - generic [ref=f6e530]:
+                  - strong [ref=f6e531]: 984,000
+                  - text: 원
+                  - generic [ref=f6e532]: 무료
+                - generic [ref=f6e535]: 조립PC 게이밍 컴퓨터 풀세트 데스크탑 컴 본체 발로란트 오버워치 배그 아이온2 PC00
+                - generic [ref=f6e536]: 포유컴퓨터
+              - link "상품자세히보기" [ref=f6e538] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=dx8kny0ySOHWoykZrufMgf%2F%2F%2Fw%3D%3Dsj4xM%2BG72uxJUZxvlj7%2B8V%2FvqtQyeN6HEh0AMb%2Bbt%2BRL7zbEHBQqYKbYCEtrAEc0zo2Aww2MOcqZvi6UHZp10cHMDgWfxfi8UGdm5HeMGMmpbMd1bWbFGIUgw%2BLxUKkq4hNAWEw0JCsb7LJXBJqKWV9015zgK%2BP5r4ZCysDfiDpXRxi9ptw6NfbzBVxSaTrEyFaLjnalKUCuy9KzDGTsCUZ8CVwRRDkCOjJyN6qOY7h5D4P%2Bj2CVvS6QkrpszyaIo0yUoheHhGQN4DpWyUvvnMpQ%2BlNqftpnR7kloezRXX3pbQN1h3lc7aHb1U1rFuaVdgbpjrh8FNfdy57LcxrnTGdCjcFE%2BhBO7RW1qKYKwSosMeRdS%2Bt8FapgyNu%2FD519VE6t%2Fn6M7vXaTCykWr9OwXUgww9pzGORUTJX5wATEn6vgxwQn2RGfubf6%2BQ25tRBMD6Dpi%2FShv2K%2F4oLP%2Bt0zhD%2BY%2BY5sbykJjstog6HfDJhOWyg1OgCd3JZc8qX0XKaZEGaA8EqwjWtIzu%2BnPK948%2F6eWvJe6Weh0dLbJTd1%2BwETgoOSXKhT2VvO%2B2cnwjn9xXLM8wUdvhd5AINgJ0XuG7wAA7KtmVgCcOx9BjwDM2nCwuJMwFNWZEw4UvYmuUeknnZu51wS%2Ft%2BbZnK0k1ytHQ%3D%3D&nvMid=82732913700&catId=50001738
+            - listitem [ref=f6e539]:
+              - generic [ref=f6e540]:
+                - generic [ref=f6e541]: "32"
+                - img "한국단독출시 RX9060 7500F 합리적 게임용 작업용 데스크탑 PC HG12" [ref=f6e542]
+              - generic [ref=f6e543]:
+                - generic [ref=f6e544]:
+                  - strong [ref=f6e545]: 1,757,000
+                  - text: 원
+                  - generic [ref=f6e546]: 5,000원
+                - generic [ref=f6e549]: 한국단독출시 RX9060 7500F 합리적 게임용 작업용 데스크탑 PC HG12
+                - generic [ref=f6e550]: 허수아비컴퓨터
+              - link "상품자세히보기" [ref=f6e552] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=p2onjiNQEWygmLNYeNT%2BIv%2F%2F%2Fw%3D%3DsD1K0TqCsjSZJ5JZYw20HBRVNinmFcpwwg2BP%2Ft%2Fye1z9evalNClEZT6YekwKp7mEdm7vy5xVltKKs8GHslNpjHbId0B4CGjS4%2BiHHlkPlq%2F2PlWBqEXsrC1pd%2FvHobaarFRN%2BLM1yJAr78kyjmQeuVavFoQZioHQNBzgV6NBWA5TnTqwqapyzZXxQn%2F4AzTi%2FLuJSEMv3uktV0FkVbLOiluYrk3HDOZVYNcw%2BV2y2ahhehnATk%2BFHXWQEh1VJViEoJkTQhTmz1JjS2Bhfs%2B9rZci8VIV98qf%2B%2F4t48DkFoZ5Iyvc0NPgKRae0sZTY2Capox3KVX1yy0JFOikI82qb0apaEEyxLXS2qmwGqWpE5pKI194O3yVGRkTAKu5NZTnpL8g0BnSLFX2u7SrOmMKRmZ3pIAhwtPL9rLUBrc0s7qP0KO9n8%2BX4xy5bIPR43b7KXhXQl%2BPlmeHf37CRrSF5%2BmSNEl42EdIJc3xKFxO0RjM0OqESn8xMROf7mOQJ74sPSaJkSDHlZ8XxJh%2FRarg%2FIQ6RQpbZy9K%2ByuAA%2FJeCGQNLWRW2LXyueA2x15rFoH36QsYkX6x8Tk9HfsvJ5CJwitmtb2DwK9tz3NN7msQ7OdHlUV0Wex%2BSKqwF5d0WW3Q&nvMid=89764163389&catId=50001738
+            - listitem [ref=f6e553]:
+              - generic [ref=f6e554]:
+                - generic [ref=f6e555]: "33"
+                - img "조립PC 게이밍컴퓨터 배그 32GB 1TB RTX5060Ti 5070Ti 5080 게이밍20" [ref=f6e556]
+              - generic [ref=f6e557]:
+                - generic [ref=f6e558]:
+                  - strong [ref=f6e559]: 999,000
+                  - text: 원
+                  - generic [ref=f6e560]: 무료
+                - generic [ref=f6e563]: 조립PC 게이밍컴퓨터 배그 32GB 1TB RTX5060Ti 5070Ti 5080 게이밍20
+                - generic [ref=f6e564]: 대한컴퓨터샵
+              - link "상품자세히보기" [ref=f6e566] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=YObkuuK7NRYBRb%2BZsZpPH%2F%2F%2F%2Fw%3D%3DsqFCG24ReeYRcrJuZfXAtx893jZ4%2BFF5KWzdn9gY6DrXkrSoOQ4SJH3iX1U7k39JbCWlb5NVdohQSTHqPyKLhMXbId0B4CGjS4%2BiHHlkPlq%2F2PlWBqEXsrC1pd%2FvHobaarFRN%2BLM1yJAr78kyjmQeuVavFoQZioHQNBzgV6NBWA4JUoTW5tF%2F3uAyzm2atRd1U7aPZAHE2QFM9qzQ9SoH7wVtlBV6hFQKXC1Be%2FtPUZ%2BrCRdUxvA177jl0VodmokhbUaqEVTOJAidJrHTnD%2BBDHl4hZGGZDS72DdOqnIMhb0kZ8EhkIcOkSWNLcQqkkDyzBVkfjFsnk8BqS5tgIfVzRZ0b1fpsTimuwZf3G6yDG6MHn7BDBNaqXNmoKbAeTMv6dbCGwPxDadyzHsFhIeoyjqF%2FrCInR6SArCOUJtfR7VReZ0zPyXm8WDTq4VkYKYSQChsfYgi5TZocpIQYTDFo7sSr6%2FXZ9qu31YPDMwRHeL4AXbPmv4bjncs4ry5Vlt0gllca9DUDQWSXYRYWvOCy7YeNXG6lPBkNKyLOMdzXIb2sKtaXTXfrS6WuCywC1aZgU0nXCp3UZCZ%2BVKH620AxopcXTkhpCQHMy8Hl98dVWZWkbDrUFJ2hBG8QaB8WVzn&nvMid=13118203054&catId=50001738
+            - listitem [ref=f6e567]:
+              - generic [ref=f6e568]:
+                - generic [ref=f6e569]: "34"
+                - img "고사양 게임용 9600X 5060 Ti 컴퓨터 데스크탑 PC HG03" [ref=f6e570]
+              - generic [ref=f6e571]:
+                - generic [ref=f6e572]:
+                  - strong [ref=f6e573]: 2,277,000
+                  - text: 원
+                  - generic [ref=f6e574]: 5,000원
+                - generic [ref=f6e577]: 고사양 게임용 9600X 5060 Ti 컴퓨터 데스크탑 PC HG03
+                - generic [ref=f6e578]: 허수아비컴퓨터
+              - link "상품자세히보기" [ref=f6e580] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=ffAJuNNP5q%2Bh9QI7y2lzHv%2F%2F%2Fw%3D%3DsDlQNqtWCtWtz5VXXCH5JLe%2FT8qBaO4CGRlNntca40Kj6%2FZFB2zzPBWIgbPeX%2BBjPD6euHek58FXJExxvujixF3bId0B4CGjS4%2BiHHlkPlq%2F2PlWBqEXsrC1pd%2FvHobaarFRN%2BLM1yJAr78kyjmQeuVavFoQZioHQNBzgV6NBWA4Z5yQHGtQJYWHyxxKbhJ2XDDTgJjlndOasYd2IyROd91uYrk3HDOZVYNcw%2BV2y2ahhehnATk%2BFHXWQEh1VJViEoJkTQhTmz1JjS2Bhfs%2B9rUgeOOpYnfpZKDtpb1s%2BVdt5Iyvc0NPgKRae0sZTY2Capox3KVX1yy0JFOikI82qb5S5o%2FrazCAQjNneS52rYsV6K503jBTFiO%2BslOwbxo4OkuuHVAVl8857CYOLc1UEA%2BEn4EvBdWqMOpM01J7%2FvYzoFy8f3UPRelU84qEruQdPw6yhN8MxOoRHZvbw53OhqbqVqYbSJTeuHq%2F%2BAwTMa9q%2BqSrrZFVDG65E4z33vr5Q%2B9AV1bzdGnJ2a2%2BDcvcsuyZFO%2BabjEnW%2BzqY8b69jvwxUGrzE3rjppsq%2Fh3zJKMxzfNVo1KcSVSazeZg7M%2BAaXDJv0Bfmtx47GcvIC4h%2FZ8%3D&nvMid=87855750397&catId=50001738
+            - listitem [ref=f6e581]:
+              - generic [ref=f6e582]:
+                - generic [ref=f6e583]: "35"
+                - img "Apple 맥 미니 M6 (12CPU 12GPU)" [ref=f6e584]
+              - generic [ref=f6e585]:
+                - generic [ref=f6e586]:
+                  - strong [ref=f6e587]: 2,349,000
+                  - text: 원
+                  - generic [ref=f6e588]: 무료
+                - generic [ref=f6e591]: Apple 맥 미니 M6 (12CPU 12GPU)
+                - generic [ref=f6e592]: 온에디트
+              - link "상품자세히보기" [ref=f6e594] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=wO45FuLl2%2FpItYYvuVUYpf%2F%2F%2Fw%3D%3DsZcBW6j84Vh%2FGjWrvAniS4w8apxILA7FfDIztZlGMJ4u2%2BIrhr0OVc4bYy%2FSREGvQutV6%2F2A8diqx9jYYB6R3NJfiWuNfGamOinqaFVSFq5UPgfCCfZQ%2FVLtQfrYVseSFy7WsjvL6fGBruqRzbSMBoQdLXoybizBOVFY0bnGAXBu%2BZZr%2F9e9bpFR%2FR0LT2BaVngq5ozBYqMU8QjNH%2FwEaexHy47AgT3TI02XHOm69p6P68gxcvGFni6yzLNjjXpY8yTkrJIo7N1pqhIeSv0Lx4l3sBdIP7QLRImirL7npaggL56bf7r%2FXPBKiO1l0JbF7G7f9XAz3A7hpx8UszFLx5Zz17jd571ofpJIh77Wq%2Fd1cZIMH0PtzUVyAweiYv9msSKKf9yMAZcUYUcGp67zyIXbRBZalwX8o1Zin45hte1UwWdq5jRDHtCc2I5RfvMT1VCh1WPeUkyQn71ig%2FXDPm4%2FfoBAoVrsXfS43QDFzxbbByUiopI9Ezrtc8awYcxQKGukA57NLDLvZu49FGaD3HTYdbCddqW7diAna2dbqYboa1v9CgOzt8RfDf3fxSett&nvMid=91294747589&catId=50001737
+            - listitem [ref=f6e595]:
+              - generic [ref=f6e596]:
+                - generic [ref=f6e597]: "36"
+                - img "DELL 컴퓨터 본체 사무용 가정용 기업용 데스크탑 주식용 PC 윈도우11 PRO" [ref=f6e598]
+              - generic [ref=f6e599]:
+                - generic [ref=f6e600]:
+                  - strong [ref=f6e601]: 309,000
+                  - text: 원
+                  - generic [ref=f6e602]: 무료
+                - generic [ref=f6e605]: DELL 컴퓨터 본체 사무용 가정용 기업용 데스크탑 주식용 PC 윈도우11 PRO
+                - generic [ref=f6e606]: 초이스샵스토어
+              - link "상품자세히보기" [ref=f6e608] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=5ra%2F5cBZZ8UmSp5tyM1VHf%2F%2F%2Fw%3D%3DsGIWhbuesHp4DYqwVfPTG7EfInHoHvLrMoTT%2FmUh25cXNb%2F52JW%2BaLHGH%2BNYt4f8l4vF6Zp1GD0MjOvIgBiObIHbId0B4CGjS4%2BiHHlkPlq%2F2PlWBqEXsrC1pd%2FvHobaarFRN%2BLM1yJAr78kyjmQeuVavFoQZioHQNBzgV6NBWA7EaXY4bjpWyrkBHbX5cJK9oB%2FtS0YjHg%2FFNrCGwuuY8VuYrk3HDOZVYNcw%2BV2y2ahhehnATk%2BFHXWQEh1VJViEoJkTQhTmz1JjS2Bhfs%2B9rSt3lFzvDXbOnD%2Fnuh3aPdVVjA%2BlUhRBevn07A7pGtGUbFr6XUE8GYIf2zMKZEKltcft4yg6z1iWYMM2H5IeUc7N81WjUpxJVJrN5mDsz4Bp%2BU4fHg5kcuSUDROcYy9RaQWeyuWKqVdvIoJ2xUnmyzP4vDCvOaHzl7ZqFKR3hG8gxz9NGWCE4UrzkPba7A2VfWnWzJ0rsoouwnjsaBDh33uP1rhJJIVJAv5XMcFsJ5sOyhUbTxE7kRm3XFS324oW2EdrseGjZYrPUVrMBQs6ECxU4%2Fh6DXy1DC%2FV%2FV20%2BSUYl51StYUgHkurhT4dav9nOFg7qGyqXjQpH2wOn9tZylgDfkLIyuldBS3f8m8e6nLmgjVXmHYwJMU9aRAE7D3fQA%3D%3D&nvMid=91325942561&catId=50001737
+            - listitem [ref=f6e609]:
+              - generic [ref=f6e610]:
+                - generic [ref=f6e611]: "37"
+                - img "삼성전자 올인원PC PRO 일체형PC 프로 업무용 데스크탑 윈도우11 탑재 컴퓨터" [ref=f6e612]
+              - generic [ref=f6e613]:
+                - generic [ref=f6e614]:
+                  - strong [ref=f6e615]: 1,999,000
+                  - text: 원
+                  - generic [ref=f6e616]: 무료
+                - generic [ref=f6e619]: 삼성전자 올인원PC PRO 일체형PC 프로 업무용 데스크탑 윈도우11 탑재 컴퓨터
+                - generic [ref=f6e620]: 유노이아스토어2023
+              - link "상품자세히보기" [ref=f6e622] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=NxQfAc0SWAwuEWSk9eTbmf%2F%2F%2Fw%3D%3DsvZ0jX0EFPlWJQ37bNHgXlSUoiuX4DowMBNB8L%2BkbJ7nTcaguasd4SFYE4fZ3nUcsVyuA2ca4gEgui8A3VVkGm3MDgWfxfi8UGdm5HeMGMmpbMd1bWbFGIUgw%2BLxUKkq4hNAWEw0JCsb7LJXBJqKWV9015zgK%2BP5r4ZCysDfiDpU7nmeQYFEa6v802v0qUVBfzljg6rVbpX5u4Uc49ay4E8LRZe7X4sVr7ef%2FZsUKrT7ffisv5tHfoGFh7RH%2BtSaOk0GoVuP50ExALF1kz2IJnBHol6rxgu0IodG%2FEX4PYtF7GGPdTONc10FPkq6FFLyl%2F%2FGLzxlB32zKCnyCDjQ27g3uXNjhtRpzMjo7XKYtTj4UIkt5M0yIil13vZMydQVHlLkMbLzyjXsDk72dXwCf%2Bjxjc%2FYyEdNuKSMaanNM7PsqWhE06vP5cJx9RGVe7DTwoRPa24rU49bCoCqlVmPt3wyET%2Bxsqy%2BO%2B6uTap0e6PO34xBsngqsJo9fkRbM4NagCJSrrksTbvkBOfrDEuwl4LCAvbQ831Gl014KFwmZdENSL9Ec%2BXn%2B8nqS8rDXl6uRU7s16PJsboyIgVX4vdQaZPy%2FvknGaCh5XGffRoT5mULN81WjUpxJVJrN5mDsz4BpcMm%2FQF%2Ba3HjsZy8gLiH9nw%3D%3D&nvMid=90937834397&catId=50001737
+            - listitem [ref=f6e623]:
+              - generic [ref=f6e624]:
+                - generic [ref=f6e625]: "38"
+                - img "HP 컴퓨터 초고속 SSD 장착 본체 사무용 가정용 업무용 데스크탑 윈도우11 탑재" [ref=f6e626]
+              - generic [ref=f6e627]:
+                - generic [ref=f6e628]:
+                  - strong [ref=f6e629]: 439,000
+                  - text: 원
+                  - generic [ref=f6e630]: 무료
+                - generic [ref=f6e633]: HP 컴퓨터 초고속 SSD 장착 본체 사무용 가정용 업무용 데스크탑 윈도우11 탑재
+                - generic [ref=f6e634]: 리뉴올PC 스토어
+              - link "상품자세히보기" [ref=f6e636] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=owboMHSyTmKMfCiF9i9epf%2F%2F%2Fw%3D%3DsWEQs2qRHnzwlJNYITzq8bdrwfvqZD%2B6NzsQOOp4H%2FxlzumwJViLHLKDD3S04LDQ7i5o8go1yyH4zJNjZrfe5OXMDgWfxfi8UGdm5HeMGMmpbMd1bWbFGIUgw%2BLxUKkq4hNAWEw0JCsb7LJXBJqKWV9015zgK%2BP5r4ZCysDfiDpUQDTFdWALyGaqT6RXIkrp9mD0rJ1EekXFHB4L3238Esp8CVwRRDkCOjJyN6qOY7h5D4P%2Bj2CVvS6QkrpszyaIo0yUoheHhGQN4DpWyUvvnMlM8Ic9tuBuZ47jPnBkUckRd2%2B94we%2BNfB2u1al%2BS7deVF6hyzOvqt%2FQzMvUG9Lf%2FX16CSFBzHd1yNsJDpNixl5ATrcQG%2B%2F0m3C1MqkSVaFs6qSfRCoM5kX91k6jEAcHT9%2BKIAnuxxwZx%2B9UqjHjq2QFnsrliqlXbyKCdsVJ5sszfe9QliDg3OmIq2PiOMl1NKTbVz5iiYonD77oZWMZ%2FTeSg2AZr2W8XCaQ%2BLKdx1THSr1wgqsE1cyF2%2B8sxXyNKyboHfi9Stflm4ytBhNyrMMR3vJSrhWPFuHge527sw%2BzG1xBis6w1bPxGTZnLcMQCy%2FzYs8%2B1VcZVFtYwEe%2BD8LN81WjUpxJVJrN5mDsz4BpcMm%2FQF%2Ba3HjsZy8gLiH9nw%3D%3D&nvMid=87217912457&catId=50001737
+            - listitem [ref=f6e637]:
+              - generic [ref=f6e638]:
+                - generic [ref=f6e639]: "39"
+                - img "고사양 조립PC 게임용 게이밍 롤 배그 발로란트 PC 데스크탑 컴퓨터 본체 00 윈도우포함" [ref=f6e640]
+              - generic [ref=f6e641]:
+                - generic [ref=f6e642]:
+                  - strong [ref=f6e643]: 1,129,000
+                  - text: 원
+                  - generic [ref=f6e644]: 무료
+                - generic [ref=f6e647]: 고사양 조립PC 게임용 게이밍 롤 배그 발로란트 PC 데스크탑 컴퓨터 본체 00 윈도우포함
+                - generic [ref=f6e648]: 아이스타피씨
+              - link "상품자세히보기" [ref=f6e650] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=bBVtvBo6BujidqYfGrHpyv%2F%2F%2Fw%3D%3Ds1Fy2F7YBVesmSWYvPLSnIS%2Fz4s7ZIVD46K9UxBYfu6VTNhftXUz545Eo9YuOXX5z8sjwRWG9vi5DKhSjdFqhFnbId0B4CGjS4%2BiHHlkPlq%2F2PlWBqEXsrC1pd%2FvHobaarFRN%2BLM1yJAr78kyjmQeuVavFoQZioHQNBzgV6NBWA41EUJdW7wvkDPzNSFzFVgUAfRbVNqXnBPKuPHXfUo5IAVtlBV6hFQKXC1Be%2FtPUZ%2BrCRdUxvA177jl0VodmokhbUaqEVTOJAidJrHTnD%2BBDN5cBHH587Ih24HbrGQdQ9J2Zv1u5v4w0ptrhagR53LjzBVkfjFsnk8BqS5tgIfVzTgS6MfPshcDDWRgVH%2BBYpaMHn7BDBNaqXNmoKbAeTMvDZr5Ki3uQm4guc7QvOO6W47MdS33NQzgdklHcNpLrJT%2BU%2B3DI%2Fr47bPvhYbYbaxYf1ggUiQUUHIZYZv2y5VGTwtN98pMjrKQUY9DtxQU692j19DqtrBdNYO46nx91XUYWbZMVpXAoRKiNr13xrimBj8cJKAfm3hHRhEauQey%2FvFt4NT%2Fw6z0uo6%2FPU3KWxCghIIwE2Wc3tYtZ%2FVCTCLUoRmn5oCbeiAdRa6vvKe89LhyXDFXxUd5Yd7j9%2BIn8CrCKh1RGgY1oGtzrJAZl0iD8OUNM8vfooYG4YMP1zKhRpk%3D&nvMid=86000997802&catId=50001738
+            - listitem [ref=f6e651]:
+              - generic [ref=f6e652]:
+                - generic [ref=f6e653]: "40"
+                - img "AMD 라이젠 6600H 램 16G 용량 256G 고성능 사무용 미니PC 본체" [ref=f6e654]
+              - generic [ref=f6e655]:
+                - generic [ref=f6e656]:
+                  - strong [ref=f6e657]: 587,000
+                  - text: 원
+                  - generic [ref=f6e658]: 무료
+                - generic [ref=f6e661]: AMD 라이젠 6600H 램 16G 용량 256G 고성능 사무용 미니PC 본체
+                - generic [ref=f6e662]: 미니마이트
+              - link "상품자세히보기" [ref=f6e664] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=QAPebgNG37AHbYEfc%2FErPf%2F%2F%2Fw%3D%3DshjqJpgRH%2F9FPbZW%2BnRDmsR%2BQvtM88Ilk6Y9ZvvzKGkRvR%2BIMGDWt0nWQw2gSVtIl7P1deWwhzWqBbo3pTIncHXbId0B4CGjS4%2BiHHlkPlq%2F2PlWBqEXsrC1pd%2FvHobaarFRN%2BLM1yJAr78kyjmQeuVavFoQZioHQNBzgV6NBWA67u65O3gGDNWB%2FaGp5gAyOClxownAXqvHf71N%2F6SKDd1uYrk3HDOZVYNcw%2BV2y2ahhehnATk%2BFHXWQEh1VJViEoJkTQhTmz1JjS2Bhfs%2B9rQ59OdWLQQYjo9D5I4kmzor%2Bm0Lm4Xn0u0FsvKmSHz4CLzBUolGqm4jWDpSqmbZkMPSkJqWMpBTWLUfRo9Mx2l6lGXHELi94da0ol6jQm5weJUPaOK3B%2Brx5zf0%2FT6HBcclWOtcjI49B26BckwIGirIGUoEdmsxj7s2ba9hV4pB3P%2F0kmXdwiWqXJ1fzhR736nYAJ0VtEwdSs%2BvEREf3Cvy5kbCttCuC%2FoyleWWQcd4fXccGMnLgrx6T7BNoJD34MVTj%2BHoNfLUML9X9XbT5JRhpP%2F3Vs%2B07KoD94Nqk9SO9nObbY8IUGT3Li9GHHJhgvAN%2BQsjK6V0FLd%2Fybx7qcuaCNVeYdjAkxT1pEATsPd9A&nvMid=89724052773&catId=50001738
+            - listitem [ref=f6e665]:
+              - generic [ref=f6e666]:
+                - generic [ref=f6e667]: "41"
+                - img "삼성전자 PC 데스크탑 본체 모니터 사무용 업무용 주식용 가정 인강용 유튜브 윈도우 포함" [ref=f6e668]
+              - generic [ref=f6e669]:
+                - generic [ref=f6e670]:
+                  - strong [ref=f6e671]: 1,399,000
+                  - text: 원
+                  - generic [ref=f6e672]: 무료
+                - generic [ref=f6e675]: 삼성전자 PC 데스크탑 본체 모니터 사무용 업무용 주식용 가정 인강용 유튜브 윈도우 포함
+                - generic [ref=f6e676]: 삼성온라인닷컴
+              - link "상품자세히보기" [ref=f6e678] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=89Z9akD0TWkC0OKLVWOkdv%2F%2F%2Fw%3D%3DsMcC3b4bokIQ4xmPflQKF%2FpLbKMXJv18%2BmU9pnzx7ShkSASxQ7tk3H%2B96CnSSe994kTooXMAb8BnIBvLksfph1HbId0B4CGjS4%2BiHHlkPlq%2F2PlWBqEXsrC1pd%2FvHobaarFRN%2BLM1yJAr78kyjmQeuVavFoQZioHQNBzgV6NBWA5%2FI4ZhGTkQ9JT2uRS1wUKPZ26shG%2FmkppVQ4qm4WeneFuYrk3HDOZVYNcw%2BV2y2ahhehnATk%2BFHXWQEh1VJViEoJkTQhTmz1JjS2Bhfs%2B9rUa%2Bsm3io9mEn77YsST69nqYkxKHlDPlOKWEOTcr259WbFr6XUE8GYIf2zMKZEKltRhU5OFCkje4Jqc3BLzVh%2FvN81WjUpxJVJrN5mDsz4Bp73YpOPYqPFcF2%2B34PK5jbCXBRIHgHBy%2BnaWZZpwJncpPCv2fhbw7OTFe31omdQ1EqRuHW6ffsE5b3S4WFec%2BqEA423XphXDO4nwWc46iJeXLZMRQ6OG8oZhmnw1e48Ra5B6rTPbtS%2Fwr63wwy%2F7tDfekaeitoFH9%2BggihEGh4EG7Elf5%2Bl%2FaUP0ec6RdQli%2Fti8VRKb7%2Fk7ECqsyeh5f%2Fk8dr7tpcDnt36Pvfh24tGm3hw7p1%2B%2BNVkyfWCh4WOaOp6jOa6SXFi%2BLJKtPlCxS0QO8G3%2FfEytdH3aWR35IIxM%3D&nvMid=91039584790&catId=50001737
+            - listitem [ref=f6e679]:
+              - generic [ref=f6e680]:
+                - generic [ref=f6e681]: "42"
+                - img "조립PC 게이밍 컴퓨터 고사양 본체 게임용 피씨 데스크탑 견적 롤 배그 아이온2 EX1" [ref=f6e682]
+              - generic [ref=f6e683]:
+                - generic [ref=f6e684]:
+                  - strong [ref=f6e685]: 1,128,500
+                  - text: 원
+                  - generic [ref=f6e686]: 무료
+                - generic [ref=f6e689]: 조립PC 게이밍 컴퓨터 고사양 본체 게임용 피씨 데스크탑 견적 롤 배그 아이온2 EX1
+                - generic [ref=f6e690]: 오마이피씨
+              - link "상품자세히보기" [ref=f6e692] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=ZF%2FHkuPI7ghqLgKs7DXImP%2F%2F%2Fw%3D%3DseLL6MRR3SBJK6%2Bsjqbzuopcq1wyoQ%2BrKI1EmgSkcCSDhtlVVet6bER42toZlt4e8ceK7jljqWFXnM%2BQ%2BCCbmmXbId0B4CGjS4%2BiHHlkPlq%2F2PlWBqEXsrC1pd%2FvHobaarFRN%2BLM1yJAr78kyjmQeuVavFoQZioHQNBzgV6NBWA57DkmDeWMW%2BfV9sbQD3KU7gR5xeTxdHvz8arQUEcN991uYrk3HDOZVYNcw%2BV2y2ahhehnATk%2BFHXWQEh1VJViEoJkTQhTmz1JjS2Bhfs%2B9rbs3WKLDs7K%2BhWechFFlvZewWA1FoslHVZUC09PYy2TKpox3KVX1yy0JFOikI82qb0DlUzTa9SzRORb229e1M89KI194O3yVGRkTAKu5NZTnhz%2B9jp9uo07Z6XWF3spd1%2Bo2Em%2FYPlEuUsoG9Imh1pEtnv3JZOwhr%2FDvjJCi4t8se3jjrVUiLtjJFfPiTqMNCKXmhQMuHCJLmz9UV0Rv6ID7F5IX4TBF7zoL0DOscKZH%2F4%2BD4N36L7iawWC5%2BesFb7mRsK20K4L%2BjKV5ZZBx3h9ENFfZKRGvQxoJigHbiE9crLRjf%2FwVZXTC2WUPscYWR%2F7MByDMQU0n9cDPUKJF0HrgHrmrTbTRUBi68uT80epRb1NmOoRBMBsXNQGXzjfbC86LfqlGfylaKh6NFpUwyd8%3D&nvMid=88011115979&catId=50001738
+            - listitem [ref=f6e693]:
+              - generic [ref=f6e694]:
+                - generic [ref=f6e695]: "43"
+                - img "intel i5 14450HX 램 16G 용량 256G 고사양 파이어뱃 미니PC 본체" [ref=f6e696]
+              - generic [ref=f6e697]:
+                - generic [ref=f6e698]:
+                  - strong [ref=f6e699]: 765,000
+                  - text: 원
+                  - generic [ref=f6e700]: 무료
+                - generic [ref=f6e703]: intel i5 14450HX 램 16G 용량 256G 고사양 파이어뱃 미니PC 본체
+                - generic [ref=f6e704]: 미니마이트
+              - link "상품자세히보기" [ref=f6e706] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=lnskytt9lFenc6WkKs6wP%2F%2F%2F%2Fw%3D%3DseRogUwnEuczbjC6goFHdHPEyPLf4FtGXCQKsjlRPGHBclrD9ALMMAMyGArpsKs5buy0SC%2B48UDZBwtBwmmP9FXMDgWfxfi8UGdm5HeMGMmpbMd1bWbFGIUgw%2BLxUKkq4hNAWEw0JCsb7LJXBJqKWV9015zgK%2BP5r4ZCysDfiDpX2ihHTfY6QFLfOuTFnNh07C1aAUQz7pvBFmxHpGa%2Btt8LRZe7X4sVr7ef%2FZsUKrT7ffisv5tHfoGFh7RH%2BtSaOk0GoVuP50ExALF1kz2IJnLThmzomgvU6%2BK%2B2kvdSSqjzNNeCq6lPX3Sg8xLDm5eszBVkfjFsnk8BqS5tgIfVzdhtmQCY%2FvQvI6%2FI%2BiU6EfCMHn7BDBNaqXNmoKbAeTMvyrMEuQ3Epu71BbS7q4vOC13jOMYnhK8%2FgOG6QGOtTxerosNT8pn4cznhEwBpnsgeIIRG7rXHIj2dNdagAPxujOCNnh%2Bg%2BK4dO8nV0uo3tLkDIrbKjc3JzLfFO5lJtSn4Sk0DvpIAVi00valx5TMsOcVyzPMFHb4XeQCDYCdF7huDjSnw%2B8%2Ft6O2Jzjvm%2BsvaGnyRLR13zTfuhUBzE%2BgzYZ52budcEv7fm2ZytJNcrR0%3D&nvMid=88141836249&catId=50001738
+            - listitem [ref=f6e707]:
+              - generic [ref=f6e708]:
+                - generic [ref=f6e709]: "44"
+                - img "Apple 맥 미니 2024년 M4 (10CPU 10GPU)" [ref=f6e710]
+              - generic [ref=f6e711]:
+                - generic [ref=f6e712]:
+                  - strong [ref=f6e713]: 1,194,230
+                  - text: 원
+                  - generic [ref=f6e714]: 무료
+                - generic [ref=f6e717]: Apple 맥 미니 2024년 M4 (10CPU 10GPU)
+                - generic [ref=f6e718]:
+                  - text: 판매처
+                  - emphasis [ref=f6e719]: "22"
+              - link "상품자세히보기" [ref=f6e720] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=jdjoMsxaxtlTiNbnKZAwXP%2F%2F%2Fw%3D%3Dslsx0jnwMaxCE92dqc3tEPxDUiwKihL2lc22eM2vni5c9XN8OJ0bMo07b%2B0tj7a4e%2F%2FBDbLbVC7C2iXzkt%2BY5gHbId0B4CGjS4%2BiHHlkPlq%2F2PlWBqEXsrC1pd%2FvHobaaRsCh5GS%2BklokEzA%2FJ0VszxCGSQdcrj%2BZJHLmJxgT%2FbvHvUxZ1Wz%2BcK9rh6Ktki2cmTChDYvMlh3nwKKAfeqtqAVtlBV6hFQKXC1Be%2FtPUZ%2BrCRdUxvA177jl0VodmokhbUaqEVTOJAidJrHTnD%2BBDOzI0FBzHxSWeBQHjsxbOTjg4v7B65hdvbhc%2FSvw59Bp%2F%2FGLzxlB32zKCnyCDjQ27tSxMSFmzhL0tseD8%2BTv%2FKNLQe74TsdJ8UiO2Ys4UCfLYaeyzUIXSWzQrpJnmSfkLKz4Pbu6Rhx%2Bz7SZhCkOzgLstcT6ReYFSoT0um%2FTiC%2BKowE72UCq0ICFA1Coi5Pxe5Q80%2BRXtov2IE20Adn7TVFfqscFzoxwzx1GH%2FIG5hhlxsEjvIYY4%2B%2Fin36kjbtLUpqRYJq74tfvc30JY6nPACsTuIeS3Z2xTBusS5%2F41whW&nvMid=58826514616&catId=50001737
+            - listitem [ref=f6e721]:
+              - generic [ref=f6e722]:
+                - generic [ref=f6e723]: "45"
+                - img "[대여]조립게이밍 i7-9세대 RTX3060 개인 법인 게이밍컴퓨터 데스크탑 렌탈 15일" [ref=f6e724]
+              - generic [ref=f6e725]:
+                - generic [ref=f6e726]:
+                  - strong [ref=f6e727]: 55,000
+                  - text: 원
+                  - generic [ref=f6e728]: 6,000원
+                - generic [ref=f6e731]: "[대여]조립게이밍 i7-9세대 RTX3060 개인 법인 게이밍컴퓨터 데스크탑 렌탈 15일"
+                - generic [ref=f6e732]: 킹프라이스
+              - link "상품자세히보기" [ref=f6e734] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=Tue2jtRdYR2MYEP97J5FIP%2F%2F%2Fw%3D%3DsAowvuNEtfut2fB8zB19%2BwZYSHzgY9E1UMxDRN0ruTiBnM1vUvu8Kp9DidFJiRYTNleBcnohZBE%2FqkU3l9W1lZz4FjH%2Buo1Ss1on%2BMzLhYQ6c%2FkGZJj9zmDcouOyiBZeiyaxxRm4H8HcYDi0B3B3iQmfQT7uWwvxdz8nMvhXCKF1a2kdWxN2Tl00UbqP6b10u04kxTL5mU2MubxA6mNUomW6xn5COEDewmfCWnNQKO8fDpmNu2Rs3tEPrV0ZTODsbqgLeMPA%2BwxxPwhUZ%2BhTUlH2bDvJuOmXSI8UX3LI8sHpV8lej%2BRnVhBVScACMx19%2F3s3fEpSP0%2FKl7BSDZSeqthyLMOTBASbfy470ogPXtoBUGeezUI7RlvrChQnDgEYNmgrXBKrjObsttV1bPaGP2HPJPxcqGnobt%2FuOrx2c%2BiX5MvHvi%2BK%2FG6oLFNBHQ%2FWfKoVpAAamflRGxwld7lQlUU%2BhK3fyAgcUN2ciwMjpNgvpzZJz7evgcXAVvLUP16%2F%2BEF%2BraZGe9daJk8Wa8W9e4knDaEujAliatc3geWrDczwgGgkXkOOJuC5iYT4EzwI9ySgHEQEYlgEQ2kuxmHLTmqUCNPtCsBv%2F6eGbBVML7yu8iTVM9McmdsagJLX%2FBmgatXyaMb7QIfiClEQudTMzCw%3D%3D&nvMid=86149956656&catId=50001738
+            - listitem [ref=f6e735]:
+              - generic [ref=f6e736]:
+                - generic [ref=f6e737]: "46"
+                - img "N150 미니PC ASUS NUC14MNK15 고성능 사무용 산업용 N100 후속 미니컴퓨터" [ref=f6e738]
+              - generic [ref=f6e739]:
+                - generic [ref=f6e740]:
+                  - strong [ref=f6e741]: 319,000
+                  - text: 원
+                  - generic [ref=f6e742]: 무료
+                - generic [ref=f6e745]: N150 미니PC ASUS NUC14MNK15 고성능 사무용 산업용 N100 후속 미니컴퓨터
+                - generic [ref=f6e746]: 마이크로박스
+              - link "상품자세히보기" [ref=f6e748] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=IgFB8ZXeV1vjT2%2FUkqejnP%2F%2F%2Fw%3D%3DsP3SnuZen0VvCsNcKTOL22Vmt1tToHkqSh%2BNYYBnvzCSWZbL75nsP6C3IUxh8w5FkYG2IX%2BV2wCuvWDaEiLSaXpfiWuNfGamOinqaFVSFq5UPgfCCfZQ%2FVLtQfrYVseSFy7WsjvL6fGBruqRzbSMBoQdLXoybizBOVFY0bnGAXBuAa7F2NR4mdGz4mUhGAxoGyhqjOokGKSjFX%2B%2F3EKJa%2Ft%2BN7HAeJThrSojMes1JOGxAYOjNCKtm4882eWx2mtBXlGLx23a%2FEJNhyy%2Bkb3LCk%2BAGpkWsIx7H5uycXmNcQ466CXJ1oU5OhAc%2BKsX8X0nJUGgMVsfifl8wLtPma3tWB0gu02nTThTKhwZ%2BiRPXy7rMgmjcIyena82JFOxw0mwnyzHAhdA%2Fzzuj6keTtKUMYsAwXxuYMuVkqBXDdWO7PSqEaMPVXYe9mP2HWh%2FxUaXqMWGCh1OhmeNPr%2Bt7aij%2BSq51GZAOKXBOIUKZ5kzXs%2FP0s4Z9YV8VD9p2ZJtFOmzt1JBNScOwC3nhBluwiME0OzQvAY%2Bb9%2B3WX%2BRUZK%2FqG4g0%2BYkjoM3vO%2FvQDQF5fwFJtE5OH87gUrPVZYWSZQDx235aiMlOC1KrOdV2DBNNfbAMGj2uYRNI4vYcs193w%2BUj&nvMid=84362883438&catId=50001738
+            - listitem [ref=f6e749]:
+              - generic [ref=f6e750]:
+                - generic [ref=f6e751]: "47"
+                - img "ASUS NUC 15 Pro 인텔 AI 울트라 15세대 고사양 사무용 산업용 미니PC 컴퓨터" [ref=f6e752]
+              - generic [ref=f6e753]:
+                - generic [ref=f6e754]:
+                  - strong [ref=f6e755]: 670,000
+                  - text: 원
+                  - generic [ref=f6e756]: 무료
+                - generic [ref=f6e759]: ASUS NUC 15 Pro 인텔 AI 울트라 15세대 고사양 사무용 산업용 미니PC 컴퓨터
+                - generic [ref=f6e760]: 디지탈프리미엄
+              - link "상품자세히보기" [ref=f6e762] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=9ZZ3EMzKcocOX9baxC5kQf%2F%2F%2Fw%3D%3DsoQojhD7o2YwTc%2F4gyiKVFUvqVhczpDJEa5jCXnNJMknptAWU8Ff0QA4ftUfU9MW9xWgOQmJoNqSGLqaAtilDrnbId0B4CGjS4%2BiHHlkPlq%2F2PlWBqEXsrC1pd%2FvHobaarFRN%2BLM1yJAr78kyjmQeuVavFoQZioHQNBzgV6NBWA5EgFfxlm%2FjCWcjD6ePQHdcpHl%2Bb14zZWD4HFr2un4w3AVtlBV6hFQKXC1Be%2FtPUZ%2BrCRdUxvA177jl0VodmokhbUaqEVTOJAidJrHTnD%2BBDErHDts22DiYaZAT1M3V2UN%2FKCr4t5zlhpWW2i1ODWd9zBVkfjFsnk8BqS5tgIfVzbTI8PLTBVYveo0HdCeSihiMHn7BDBNaqXNmoKbAeTMvtVb6rzLj%2BxGmIBFch%2FKEbk8T6EVrZFIpxoxT0eVZMwwd503gC%2BAX2YaxXkhPpontKxVVDviWyCekIJpuJvYH%2FfxoEvVc1MtgRmHn9UsAzJ5sA7c16YUwYW9eKxeXweotLQvckYFbVNf8O3hqkkc4jhvl7dG44V8w2ZyPjUmXelq2HjVxupTwZDSsizjHc1yGPsbv9xnZY9pU4S9%2BjAyRBuTX5RK68PqjHGQxnA46yRWKXF05IaQkBzMvB5ffHVVmVpGw61BSdoQRvEGgfFlc5w%3D%3D&nvMid=85981337122&catId=50001738
+            - listitem [ref=f6e763]:
+              - generic [ref=f6e764]:
+                - generic [ref=f6e765]: "48"
+                - img "라이젠5 7500F RTX5060Ti 500GB 게이밍컴퓨터 조립PC 본체 견적 롤 배그" [ref=f6e766]
+              - generic [ref=f6e767]:
+                - generic [ref=f6e768]:
+                  - strong [ref=f6e769]: 1,778,000
+                  - text: 원
+                  - generic [ref=f6e770]: 무료
+                - generic [ref=f6e773]: 라이젠5 7500F RTX5060Ti 500GB 게이밍컴퓨터 조립PC 본체 견적 롤 배그
+                - generic [ref=f6e774]: 포유컴퓨터
+              - link "상품자세히보기" [ref=f6e776] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=KeYd6DBzVfwbz%2FdgV%2B7OLP%2F%2F%2Fw%3D%3DsW3b%2BC%2BDJk1E2BVBolmlIApn05AWHJVldoEbUcoafy3Di3OH5EGkZ4oK%2FSuKEbx43xjnRiUJkDApuW7fBGPqF5pfiWuNfGamOinqaFVSFq5UPgfCCfZQ%2FVLtQfrYVseSFy7WsjvL6fGBruqRzbSMBoQdLXoybizBOVFY0bnGAXBu9RxA71yyYUuxGs1bWc9sf2DAOhH2bzJxuucHQ4Rtfod%2BN7HAeJThrSojMes1JOGxAYOjNCKtm4882eWx2mtBXlGLx23a%2FEJNhyy%2Bkb3LCk3Zu1T8EWWfj8e56mZSnphnJ5dfaWRu5T%2F%2B9Gnxsis4PLzBUolGqm4jWDpSqmbZkMFziRQGGGDA6KEtCyfBkP7cmimQIpMuc2leX25Feml2b%2FKW8AaDL%2BFrdLKpEiv5CU3h%2F69FyAVd4EbXxwEHcU%2BMt%2FlcxaPxxGODFkZBsO2a%2F1SH2NVW4QRnDiJYdmZWk7UDyYym2LpJ5sgVMBSJ6y5YPwptREVFDrEthxK8VA0gQhL4tn28wBOKrNMfAKwg5yvO%2FW1mKaYWMi8KiWeZRnUd%2BX%2FsUEXfEsLSXQgK1cwiinniAI71FpU%2FumyvhHTHm0SC2KVTvsh5hGsMhOP3f17ehU5%2FUfG57k2eUlO7ARWZq&nvMid=87140072297&catId=50001738
+            - listitem [ref=f6e777]:
+              - generic [ref=f6e778]:
+                - generic [ref=f6e779]: "49"
+                - img "HP 컴퓨터 본체 사무용 가정용 기업용 데스크탑 윈도우 설치후 발송" [ref=f6e780]
+              - generic [ref=f6e781]:
+                - generic [ref=f6e782]:
+                  - strong [ref=f6e783]: 349,000
+                  - text: 원
+                  - generic [ref=f6e784]: 무료
+                - generic [ref=f6e787]: HP 컴퓨터 본체 사무용 가정용 기업용 데스크탑 윈도우 설치후 발송
+                - generic [ref=f6e788]: 초이스샵스토어
+              - link "상품자세히보기" [ref=f6e790] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=euMNPKNi%2Fcp1qgTx8uWkaP%2F%2F%2Fw%3D%3Ds8EFTqmIqBKtQT2S3yTnnixG1TCY432I1h8aFMcWYV7XA7qL%2F9P1TZ3iAo5v3uA2yDJVgKTgmDykCo5ChOq9UFD4FjH%2Buo1Ss1on%2BMzLhYQ6c%2FkGZJj9zmDcouOyiBZeiyaxxRm4H8HcYDi0B3B3iQmfQT7uWwvxdz8nMvhXCKF0VN%2BTAJxFAJWZcyXydMzqy%2FNuu5eOgfPRbw9XPKlvKOoAmKQOKIipDNrv3liXA3UDL%2Fowdnq7%2Fmfq67OVRzok0tnFVS8nPim2QNaPTqG5kiF1WU84JMRLZNWHNuiJteWsBdZ6N4Jl5vmaaToklpLTnBLQlVLMY91w%2FQOscaRa%2FdS%2F0sRck2tE4qRwvlk8mImL5ouAS45FWVI9f2pEwgQyr58ePsFYz%2FOKT5gmMDrRHGEp0hPvAeDRtBw5Lfu4N%2BtxJFJ8R8K3kzu%2BKs6M1gmpklkrb4nI7sEtVwJLHV84JYXhiV6i46l11uh5aA%2Fa6G0SuXF4Yid0Mbq98qW%2BZaDzG%2BemZkVMwbwURWcJZoPyfM%2FTo0d4iZG9O%2Frk%2FHcM8CHxdrzqbiMyWDqEe0x%2BOBZrArPzJsEhNG2JkL3c2saj6ktwRQyT5iDRlXdtlKXilPLLowZYuTaGHyVhbGO9Gkspy&nvMid=87815053559&catId=50001737
+            - listitem [ref=f6e791]:
+              - generic [ref=f6e792]:
+                - generic [ref=f6e793]: "50"
+                - img "라이젠7 7800X3D RTX5060Ti 게이밍컴퓨터 조립PC 고사양 배그 몬스터헌터" [ref=f6e794]
+              - generic [ref=f6e795]:
+                - generic [ref=f6e796]:
+                  - strong [ref=f6e797]: 2,208,000
+                  - text: 원
+                  - generic [ref=f6e798]: 무료
+                - generic [ref=f6e801]: 라이젠7 7800X3D RTX5060Ti 게이밍컴퓨터 조립PC 고사양 배그 몬스터헌터
+                - generic [ref=f6e802]: 포유컴퓨터
+              - link "상품자세히보기" [ref=f6e804] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=X8tiUU0VHLV0WsDjzJr76%2F%2F%2F%2Fw%3D%3Dsrt4ubU5LjN%2FAPGUxx3QwG%2BEQOpC70KCKRZYNZsdw7%2BHZLsYiks0%2Fd4JyXJ%2F06hyASSdqZF49%2F7cA466fAnOQgHMDgWfxfi8UGdm5HeMGMmpbMd1bWbFGIUgw%2BLxUKkq4hNAWEw0JCsb7LJXBJqKWV9015zgK%2BP5r4ZCysDfiDpXCWQ9Iq%2BJ0fj0Ku66G7qDllBnOF%2B8fQwyHgTRDN4oOcsLRZe7X4sVr7ef%2FZsUKrT7ffisv5tHfoGFh7RH%2BtSaOk0GoVuP50ExALF1kz2IJnA7VxBip8ItL8gPlu1xt9cFUR2z8BAxxcHeAREK3a2UcwKUk0wX0wmBIRTqI8bsg7OSAiIoQ5LZvQfiKw2bkNaiL9Nke2ABkdPAvWULIsap9yC3pPKyeWykGRGni1wbrMXClwDBT3FrkRpMtcn67Bor3HcYbn3SoRXvh6vw%2BzPKFLGKfZ%2BiRsrmosbtoIBFOor7HNR0w3wNyYfhQ8jYYS9Ot%2BIqiZez6cGYWdu%2FoA9HzHo9j9g6e9NMWaiH0K%2FXDX3N7mMYu5w3VVIKaAZVHzcN%2BX%2FsUEXfEsLSXQgK1cwiinniAI71FpU%2FumyvhHTHm0fakr7c7urEb2oiOXcN9fTKhU5%2FUfG57k2eUlO7ARWZq&nvMid=88552294117&catId=50001738
+            - listitem [ref=f6e805]:
+              - generic [ref=f6e806]:
+                - generic [ref=f6e807]: "51"
+                - img "조립PC 게임용 컴퓨터 고사양 피씨 본체 게이밍 아이온2 견적 조립컴 본체 02" [ref=f6e808]
+              - generic [ref=f6e809]:
+                - generic [ref=f6e810]:
+                  - strong [ref=f6e811]: 1,118,000
+                  - text: 원
+                  - generic [ref=f6e812]: 무료
+                - generic [ref=f6e815]: 조립PC 게임용 컴퓨터 고사양 피씨 본체 게이밍 아이온2 견적 조립컴 본체 02
+                - generic [ref=f6e816]: 스탠다드피씨
+              - link "상품자세히보기" [ref=f6e818] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=9izRxb79nlK8bswiQ8VvXv%2F%2F%2Fw%3D%3DsjSuT%2B0f%2B5QCgaPu4CfN8KgHSQhz4bRgDwKXTWH%2Bdfubg4fKqEPrDwDQWH7q49sPIEtiSv7SdjP9YEsIGftirhz4FjH%2Buo1Ss1on%2BMzLhYQ6c%2FkGZJj9zmDcouOyiBZeiyaxxRm4H8HcYDi0B3B3iQmfQT7uWwvxdz8nMvhXCKF3zgdJEaH4RQYwT%2FCSp99EV%2FNuu5eOgfPRbw9XPKlvKOoAmKQOKIipDNrv3liXA3UDL%2Fowdnq7%2Fmfq67OVRzok0tnFVS8nPim2QNaPTqG5kiOAk0m7ell1XiIHA6e05az%2BRymynW5Rf%2BLVL3Ofc2aGsgbpjrh8FNfdy57LcxrnTGfPLaCK%2F8Fo3NBRm%2FjRt4XAMeRdS%2Bt8FapgyNu%2FD519V%2F6bheUjYByXITpAqJdj1cIZIAIpOnxgU2Q5f8myauxLxf0I6nyqR8O2xN1vOzUfZ7UkT0lHmqqBf8gR%2BhN0phaZqINjV44XhGcsxa9mYIXdQDvN0jpYbQILkfETMGWwHpfY2w50WlQQi%2F5qqwTim8ZYxaqzizz0AtHzQkduxRRHUbgTN7xrSWODPJbOxLG1JlfG5Mr70VqlI61yK5tIP8jz6Idl9q3CurMjJ23x4RmAqHVEaBjWga3OskBmXSIPw5Q0zy9%2Bihgbhgw%2FXMqFGmQ%3D%3D&nvMid=89562149538&catId=50001738
+            - listitem [ref=f6e819]:
+              - generic [ref=f6e820]:
+                - generic [ref=f6e821]: "52"
+                - img "조립PC 게이밍 컴퓨터 게임용 고사양 피씨 RTX5060 아이온2 견적 조립컴 본체 00" [ref=f6e822]
+              - generic [ref=f6e823]:
+                - generic [ref=f6e824]:
+                  - strong [ref=f6e825]: 1,627,000
+                  - text: 원
+                  - generic [ref=f6e826]: 무료
+                - generic [ref=f6e829]: 조립PC 게이밍 컴퓨터 게임용 고사양 피씨 RTX5060 아이온2 견적 조립컴 본체 00
+                - generic [ref=f6e830]: 스탠다드피씨
+              - link "상품자세히보기" [ref=f6e832] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=gpO7E7ne0QI60TAU%2FUuwW%2F%2F%2F%2Fw%3D%3DsV6nsti40GIR3SKSgd4RmqHaqKY%2Fko4PGyPg4osvATlYxX75f5IX6I3oDoymNNJJQQYSahM%2FaVjSQeodtzkQgq3bId0B4CGjS4%2BiHHlkPlq%2F2PlWBqEXsrC1pd%2FvHobaarFRN%2BLM1yJAr78kyjmQeuVavFoQZioHQNBzgV6NBWA4RXDo45TDOgOH3PItGAGivGWu8JRerX53huBjiBCBMCVuYrk3HDOZVYNcw%2BV2y2ahhehnATk%2BFHXWQEh1VJViEoJkTQhTmz1JjS2Bhfs%2B9rdelJLHWcXVl4bCmSvti3kTkxmWqdxlHBFbLtXfxREGSLzBUolGqm4jWDpSqmbZkMHRbl157fhp3fgRuYEObRIbJyrMG5bEGCYZJW9e3fZflDxiSeQrwCl23w0muqSpUS7gkHm1C7BcgQZ4W2WUdz0XvHYPGaux%2B3xtxrB0pyGe0gYU8N7mnd6CpeEUpRGlC%2BxgjAc4cCFk4nBjA29LrD%2BJjcUOc70o1T6aCKcsQ5wLcosqio%2B3BazQP4FFrBIqqo1slPrdLlivonm2OV0O%2FH7q%2BjbFOlgKZ9mRisKYqU3%2BRTx2vu2lwOe3fo%2B9%2BHbi0aYf6mEsePbgFieFLUyajD80MDc9HZ1QsKie1n5MUzm0YA7wbf98TK10fdpZHfkgjEw%3D%3D&nvMid=88219047613&catId=50001738
+            - listitem [ref=f6e833]:
+              - generic [ref=f6e834]:
+                - generic [ref=f6e835]: "53"
+                - img "Apple 맥미니 M6 (CPU 12코어/GPU 12코어)" [ref=f6e836]
+              - generic [ref=f6e837]:
+                - generic [ref=f6e838]:
+                  - strong [ref=f6e839]: 1,824,000
+                  - text: 원
+                  - generic [ref=f6e840]: 무료
+                - generic [ref=f6e843]: Apple 맥미니 M6 (CPU 12코어/GPU 12코어)
+                - generic [ref=f6e844]:
+                  - text: 판매처
+                  - emphasis [ref=f6e845]: "1"
+              - link "상품자세히보기" [ref=f6e846] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=CBDU1yZv26CsqF39e54frP%2F%2F%2Fw%3D%3Ds%2BLbvvtu1MDjPGmzyeyBwQYTuc0yOpK7HL0TPP7kETm1l0ttjdPgtrr%2BIngDGamJCwTR9HrA1inyNY4N%2B%2BOLBV3MDgWfxfi8UGdm5HeMGMmpbMd1bWbFGIUgw%2BLxUKkq42h%2FqNbmMd3P9tE5jamCbKQuIB8ncdehaYvLTVmrbJlFBD3yJDNKckh8NiXoZj5CNZDR1cDJ6pgqWi40Q3CwGEp8CVwRRDkCOjJyN6qOY7h5D4P%2Bj2CVvS6QkrpszyaIo0yUoheHhGQN4DpWyUvvnMoMeO%2FTDlyEROy6dQDgnqsul%2FZRVGHRTr1w4FlX7bQguh2viQTjyvabyEQeg3RfPiiB767Z0i6wO8Dps0gyqNvnUl1Mb6CmDxR1AktcPJbKn%2BQM5p%2BsEA3xZh30QZK74xud7jF2wk3jyJK%2FTeYmtcGCJzEZsPk5V3G6n05v5ul8dNLfv%2F68kMFQ%2BGHp9QWbvkEaGb59s9at%2BrE8CPloXu%2FrPpRHvfi4x7cpEtocETx5i1u7S8cZpJ8SbfFq5eHSGB83zVaNSnElUms3mYOzPgGlwyb9AX5rceOxnLyAuIf2f&nvMid=62174419800&catId=50001737
+            - listitem [ref=f6e847]:
+              - generic [ref=f6e848]:
+                - generic [ref=f6e849]: "54"
+                - img "ASUS Ascent GX10 AI 슈퍼컴퓨터" [ref=f6e850]
+              - generic [ref=f6e851]:
+                - generic [ref=f6e852]:
+                  - strong [ref=f6e853]: 9,359,460
+                  - text: 원
+                  - generic [ref=f6e854]: 무료
+                - generic [ref=f6e857]: ASUS Ascent GX10 AI 슈퍼컴퓨터
+                - generic [ref=f6e858]:
+                  - text: 판매처
+                  - emphasis [ref=f6e859]: "25"
+              - link "상품자세히보기" [ref=f6e860] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=nvGrvElMCi4sete8RL%2Bpz%2F%2F%2F%2Fw%3D%3Ds0I%2BYJ0MWoak7pK4Bjexnz%2BEaEG2kxAz8HNOPlzOeLIwzbpcMLiYBAdJ9WFExSxKEzSfVjKHybm2NcCIXk0HcnnbId0B4CGjS4%2BiHHlkPlq%2F2PlWBqEXsrC1pd%2FvHobaaRsCh5GS%2BklokEzA%2FJ0VszxCGSQdcrj%2BZJHLmJxgT%2FbvUnIQhQfZVIs2Yv3%2FMjNZPUZ3mnJYjJ895hBV6YsPAVgVtlBV6hFQKXC1Be%2FtPUZ%2BrCRdUxvA177jl0VodmokhbUaqEVTOJAidJrHTnD%2BBDLDs%2Bi5fHN2rUbVu%2FzXUnKLg4v7B65hdvbhc%2FSvw59Bp%2F%2FGLzxlB32zKCnyCDjQ27qs561dhWcseDqyd70bVwrFLQe74TsdJ8UiO2Ys4UCfLd%2BMGsbVUEMHrBMHzWWvxVV%2FfW7JtqhzXqLsSDWsp4CzQ2449gMT11IXGlNQCrqmQdZoxga4WkvGhLUpqLrYv5eJ%2BT%2F9uXp2xigVyrPVvM13Ga64Wku0dQrPY8MO6rwfl%2FFlhKJPXbjL0UBSkEh0T8QN%2BQsjK6V0FLd%2Fybx7qcuaCNVeYdjAkxT1pEATsPd9A&nvMid=59065137373&catId=50001737
+            - listitem [ref=f6e861]:
+              - generic [ref=f6e862]:
+                - generic [ref=f6e863]: "55"
+                - img "조립PC 게임용 컴퓨터 고사양 데스크탑 조립식 본체 피씨 조립컴 롤 견적 NX1" [ref=f6e864]
+              - generic [ref=f6e865]:
+                - generic [ref=f6e866]:
+                  - strong [ref=f6e867]: 1,028,500
+                  - text: 원
+                  - generic [ref=f6e868]: 무료
+                - generic [ref=f6e871]: 조립PC 게임용 컴퓨터 고사양 데스크탑 조립식 본체 피씨 조립컴 롤 견적 NX1
+                - generic [ref=f6e872]: 오마이피씨
+              - link "상품자세히보기" [ref=f6e874] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=qH3uRyqsGLIJ2L5ZqBXQof%2F%2F%2Fw%3D%3DsxLIOomKbPFjBu5ClZPUxKJgkZo%2F62IUVwAe%2BfPCCvnMyrEkAqVccrrADHYegm0bleRrTEm4sd1VKrkaeVT1kxXbId0B4CGjS4%2BiHHlkPlq%2F2PlWBqEXsrC1pd%2FvHobaarFRN%2BLM1yJAr78kyjmQeuVavFoQZioHQNBzgV6NBWA6XX0Tv3cqqBM60svaWWHWS6iZZi24IjsxX26%2Bk2ITbnluYrk3HDOZVYNcw%2BV2y2ahhehnATk%2BFHXWQEh1VJViEoJkTQhTmz1JjS2Bhfs%2B9rVHRI%2FYeEqBPmh0%2FKV47whywWA1FoslHVZUC09PYy2TKpox3KVX1yy0JFOikI82qb8QlWrTJMbc%2BQrpmoFFsn%2Fp6K503jBTFiO%2BslOwbxo4OpVs4PzxsbRXOKXM%2BDjH2kenn%2BJBQFRbjA23TC0kvYvQnmmNkjaGmmmeIDpLqNX53j84ocHmaAvQD15f3lZNg2eMfFhlS%2FeSGl4Z0LEuNz%2B2XzTm2S64CKoPO8cIPP9C7kX4USIXtgvHrsE%2BxOHVt%2BAnthBzsUoC9RwLImTntnW%2BBWIvU%2FlmhtTSuao0wD4arwclIqKSPRM67XPGsGHMUCn%2B56odHCxGzMbN%2BA71BvcA2HWwnXalu3YgJ2tnW6mG6Gtb%2FQoDs7fEXw3938UnrbQ%3D%3D&nvMid=88122680997&catId=50001738
+            - listitem [ref=f6e875]:
+              - generic [ref=f6e876]:
+                - generic [ref=f6e877]: "56"
+                - img "고사양 게임용 컴퓨터 7500F 5060ti 데스크탑 PC HG04" [ref=f6e878]
+              - generic [ref=f6e879]:
+                - generic [ref=f6e880]:
+                  - strong [ref=f6e881]: 2,144,000
+                  - text: 원
+                  - generic [ref=f6e882]: 5,000원
+                - generic [ref=f6e885]: 고사양 게임용 컴퓨터 7500F 5060ti 데스크탑 PC HG04
+                - generic [ref=f6e886]: 허수아비컴퓨터
+              - link "상품자세히보기" [ref=f6e888] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=yPuFz%2FP7RD98oDU4%2Bllcg%2F%2F%2F%2Fw%3D%3DsWj624VlrxVoHYy14oGkP5nX9IeFusxaROFIA5EwSJ8Crze3BZH6eN5kNvyJvgb8Aas7woTvwNgHT05ZzIpDu%2F5fiWuNfGamOinqaFVSFq5UPgfCCfZQ%2FVLtQfrYVseSFy7WsjvL6fGBruqRzbSMBoQdLXoybizBOVFY0bnGAXBt5WQPImqZaagYfJPckQIg0G2VSoiwxejcv4xA5zbUvvBHy47AgT3TI02XHOm69p6P68gxcvGFni6yzLNjjXpY8yTkrJIo7N1pqhIeSv0Lx4ifCq2jjc7f647s3n%2FgF9vEyZL8wF8Qhr517KCPeO61fG7f9XAz3A7hpx8UszFLx5bsIoqtqyTwYTY3hueIlvhzA5Q5%2B0ps7%2FwtnlsT7h61Kjq5mcOI5KwhgGGiGq2SktPXEj9syIEmDSMETwtHyvH4c2gV2aa7GLb4e2Z7B6EIF6ZI0SXjYR0glzfEoXE7RGPIdRoGO14Q2EmRiOioT%2FIEBzUvrn%2BlpLMCFm8CjL8fGpLPvFYn5Pqxkg7JphoIl%2FA0tZFbYtfK54DbHXmsWgfegwMyLo3w93spMZShjLjxNK2a1vYPAr23Pc03uaxDs50eVRXRZ7H5IqrAXl3RZbdA%3D&nvMid=87843516027&catId=50001738
+            - listitem [ref=f6e889]:
+              - generic [ref=f6e890]:
+                - generic [ref=f6e891]: "57"
+                - img "AMD 라이젠7 H255 램16GB SSD256GB 게임 및 사무용컴퓨터 미니PC 본체" [ref=f6e892]
+              - generic [ref=f6e893]:
+                - generic [ref=f6e894]:
+                  - strong [ref=f6e895]: 835,000
+                  - text: 원
+                  - generic [ref=f6e896]: 무료
+                - generic [ref=f6e899]: AMD 라이젠7 H255 램16GB SSD256GB 게임 및 사무용컴퓨터 미니PC 본체
+                - generic [ref=f6e900]: 미니마이트
+              - link "상품자세히보기" [ref=f6e902] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=VuYcBMzuvBgFwykrUPuZ%2F%2F%2F%2F%2Fw%3D%3DsSiCQTIsvYnPwKhzhYZH%2F9Q1%2FjcrqrSq6g8x4ltW7MexNXYjh%2BDU9Jqg6s6XM1IteKa2fHCS9oIlFWCMrVEKcA3bId0B4CGjS4%2BiHHlkPlq%2F2PlWBqEXsrC1pd%2FvHobaarFRN%2BLM1yJAr78kyjmQeuVavFoQZioHQNBzgV6NBWA6N%2FE89lv2GfNu1l1iTaTXWj8i7f6%2FhMsfsNlKoVeSlVVuYrk3HDOZVYNcw%2BV2y2ahhehnATk%2BFHXWQEh1VJViEoJkTQhTmz1JjS2Bhfs%2B9rTMd4OeU4R1ICsI6XhcwNz3%2Bm0Lm4Xn0u0FsvKmSHz4CLzBUolGqm4jWDpSqmbZkMB17p2WO40VeZzVnFMtUC7uLogdNjHPDvQ2K78OwHHFRJUPaOK3B%2Brx5zf0%2FT6HBcSJUkN0j3dYRfQcAh67bGVs7FW8ESSSVZXNp%2Fju9sDnuHsgw0t7KfHzr5vW%2FoRDIQIFU8r0Gq0YvqyZPaPq7hBMbXXgXcRjbdcnvo1DUOpA%2By9j6GO%2FUtbAnOsJQL646XqZovTp6kDH%2FNZwenAxXFnkNLWRW2LXyueA2x15rFoH331Af7Onp3MHgtW%2BU3Ba4xytmtb2DwK9tz3NN7msQ7OdHlUV0Wex%2BSKqwF5d0WW3Q&nvMid=91373869866&catId=50001738
+            - listitem [ref=f6e903]:
+              - generic [ref=f6e904]:
+                - generic [ref=f6e905]: "58"
+                - img "포유컴퓨터 포유컴 3D 퍼포먼스 PC" [ref=f6e906]
+              - generic [ref=f6e907]:
+                - generic [ref=f6e908]:
+                  - strong [ref=f6e909]: 1,949,760
+                  - text: 원
+                  - generic [ref=f6e910]: 무료
+                - generic [ref=f6e913]: 포유컴퓨터 포유컴 3D 퍼포먼스 PC
+                - generic [ref=f6e914]:
+                  - text: 판매처
+                  - emphasis [ref=f6e915]: "18"
+              - link "상품자세히보기" [ref=f6e916] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=DDXFPzHhPwK9qyM5TjQ0ev%2F%2F%2Fw%3D%3DsQ8%2F547O2D1Lj7Whsjskeu0UIhMGGHXx4RZUdjZwHyOyDDy7RVKc5lDijsWzVBnmj22P%2BfTxaQW06hhtE74hVJ5fiWuNfGamOinqaFVSFq5UPgfCCfZQ%2FVLtQfrYVseSFHinNrx5sg4hc%2Bs%2BwYZL3l6Tq%2FbD2MGowZHhNOyBhpCeds6QW2qNF9GihzRa%2FYKkzSlRP4Jl5XwZtxXtSQ7I96d%2BN7HAeJThrSojMes1JOGxAYOjNCKtm4882eWx2mtBXlGLx23a%2FEJNhyy%2Bkb3LCk5K%2BRyu9RE3yTTzH1J97x16GtrWmm7nBswfl5opKQHyqpox3KVX1yy0JFOikI82qbz8G9j1ofvP%2BmgsXqr6Frqd6K503jBTFiO%2BslOwbxo4OwCTXxITZ9RcfzKXEyr9SMMXJQEKV6B6KwzZ5eXA3JihFOq5FEOw1cxlww1AX%2FXEeuZGwrbQrgv6MpXllkHHeH14CrVSUbN2TT3B1sixRHhj2p6oNGrRQEr0q8YBqRjH8Fp1mSbo7MOhXxCIvgGEq6%2B9Yj4YtoOYtqZF8nnngqDca1v9CgOzt8RfDf3fxSett&nvMid=59386484307&catId=50001738
+            - listitem [ref=f6e917]:
+              - generic [ref=f6e918]:
+                - generic [ref=f6e919]: "59"
+                - img "Apple 맥미니 M5 Pro (CPU 15코어/GPU 16코어)" [ref=f6e920]
+              - generic [ref=f6e921]:
+                - generic [ref=f6e922]:
+                  - strong [ref=f6e923]: 2,840,500
+                  - text: 원
+                  - generic [ref=f6e924]: 무료
+                - generic [ref=f6e927]: Apple 맥미니 M5 Pro (CPU 15코어/GPU 16코어)
+                - generic [ref=f6e928]:
+                  - text: 판매처
+                  - emphasis [ref=f6e929]: "34"
+              - link "상품자세히보기" [ref=f6e930] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=bmAKLKAwKXRFHjWFgjLfPv%2F%2F%2Fw%3D%3DsEuNGDUBAGSh%2BCIKVFD%2BNfyJBJjAibdj7u5gGBS9%2FTWWk2VJqLqlmOjJa1wvPSAHzqEwkN8LykdczGHSpqk1%2F2ZfiWuNfGamOinqaFVSFq5UPgfCCfZQ%2FVLtQfrYVseSFHinNrx5sg4hc%2Bs%2BwYZL3l6Tq%2FbD2MGowZHhNOyBhpCf90pzN%2F9ioEZ2D9U6F7baOYSk8IQ1JuF23vqunTPP379%2BN7HAeJThrSojMes1JOGxAYOjNCKtm4882eWx2mtBXlGLx23a%2FEJNhyy%2Bkb3LCk13Oak%2Bx2%2FrAcreACQNis%2F8s%2B2S2tjzrhW37e5T7NhUjpox3KVX1yy0JFOikI82qbwn4RSkBWMsZ4%2BD0WaWuoYp8xFiiHki%2FIAhpKNJriFwEyIur67bzYhH%2BZKSbo1Y2I%2F2l%2FYFHdp4YlPMRQerElV3RjPIkijXRIDLbTCKDQEASmUkni4kwXksssCpNN3gceB%2FBA3Natpwvawr6CcKYybLsz0Ei0NOJTGJnvIDGsaKywryfhK%2BSbhW63C7Lsk%2B4OfV7E7Cbpy91gN1EOhp%2FdpK8iTVM9McmdsagJLX%2FBmgatXyaMb7QIfiClEQudTMzCw%3D%3D&nvMid=61540307301&catId=50001737
+            - listitem [ref=f6e931]:
+              - generic [ref=f6e932]:
+                - generic [ref=f6e933]: "60"
+                - img "24인치 일체형 올인원PC 인텔 i5 7세대 윈도우11 NVMe +키보드마우스 데스크탑컴퓨터세트" [ref=f6e934]
+              - generic [ref=f6e935]:
+                - generic [ref=f6e936]:
+                  - strong [ref=f6e937]: 399,000
+                  - text: 원
+                  - generic [ref=f6e938]: 무료
+                - generic [ref=f6e941]: 24인치 일체형 올인원PC 인텔 i5 7세대 윈도우11 NVMe +키보드마우스 데스크탑컴퓨터세트
+                - generic [ref=f6e942]: 뷰라이프공식몰
+              - link "상품자세히보기" [ref=f6e944] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=egC9hQbpgq41kPHEufTDFP%2F%2F%2Fw%3D%3DsaVrBoB2O86EJYPpqfEnKWo0YSsuIF14yDwer8rn6zCRr1EVCT0Wu0mJAQkdUzEUpc55t0BEdSVVy1w2yMp0q43bId0B4CGjS4%2BiHHlkPlq%2F2PlWBqEXsrC1pd%2FvHobaarFRN%2BLM1yJAr78kyjmQeuVavFoQZioHQNBzgV6NBWA6daX5yqQ1HVbr6XQ1ZwmqUyHavxrO18rJtyRmWEQEJbVuYrk3HDOZVYNcw%2BV2y2ahhehnATk%2BFHXWQEh1VJViEoJkTQhTmz1JjS2Bhfs%2B9rUtYllwzlk6MeTMa380U%2BWEQg1SMqkDPSVWWES10IC6Wpox3KVX1yy0JFOikI82qb2ajPs9yNyhpgAkALRBeBDN8xFiiHki%2FIAhpKNJriFwECjIeG9sIIGHjm9SUU4Jow0wnJ3jARqn5BNuCQXO047gj5VQoWnOLy1Khwd1rquAys%2BeTLiFtpi7sIv0VuepndwEudC0pkTnV5fy63bVPQb%2BeICKUloDHhm0ZMUSc%2F3PFudHWQZL%2FCov4ANhhAKj%2FkwyNjJ%2BUqwmyKY0jQE84v9dF6ZkLiG7ZXgut4T7Oh5candXbyELw8tTWy5bRDjaEbdKyrE6zIoQJWQCEoWfCSrShKaJBvqWvZjQ9MbCP6uLQzfNVo1KcSVSazeZg7M%2BAaXDJv0Bfmtx47GcvIC4h%2FZ8%3D&nvMid=90841139291&catId=50001737
+            - listitem [ref=f6e945]:
+              - generic [ref=f6e946]:
+                - generic [ref=f6e947]: "61"
+                - img "(공식수입원+AS 3년) ASUS Ascent GX10 AI 슈퍼컴퓨터 2TB 128GB (NVIDIA DGX Spark 기반 / 개발자 / AI 도구 교육 서비스)" [ref=f6e948]
+              - generic [ref=f6e949]:
+                - generic [ref=f6e950]:
+                  - strong [ref=f6e951]: 10,870,000
+                  - text: 원
+                  - generic [ref=f6e952]: 무료
+                - generic [ref=f6e955]: (공식수입원+AS 3년) ASUS Ascent GX10 AI 슈퍼컴퓨터 2TB 128GB (NVIDIA DGX Spark 기반 / 개발자 / AI 도구 교육 서비스)
+                - generic [ref=f6e956]: ASUS 브랜드스토어
+              - link "상품자세히보기" [ref=f6e958] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=tqs14hfso7CgG87oDG8ACv%2F%2F%2Fw%3D%3DsRKgVoYGVP1tFQOG2ZrQoBfkTMDB2ZYGjcE9SyvP6jehS2BAJ%2FwQeHrQJ3o%2FSfY3SMCoTecjpx096V3UfxcAzonbId0B4CGjS4%2BiHHlkPlq%2F2PlWBqEXsrC1pd%2FvHobaarFRN%2BLM1yJAr78kyjmQeuVavFoQZioHQNBzgV6NBWA5aP6RoZSlMqe%2FlLIYSsD%2BrdSlAFPQbDzM65tGPCyyaC1uYrk3HDOZVYNcw%2BV2y2ahhehnATk%2BFHXWQEh1VJViEoJkTQhTmz1JjS2Bhfs%2B9rcNZpYxnSMD6cQMvVjyTlPWlQEG%2FdRps6ujIqLgRomWapox3KVX1yy0JFOikI82qb6toDK1Pq5ZeflcDWIOTuvg%2BhVEYoTr1TSuvmq6LxRF2icRXddAG3gNQ71W5c9A10bbvXL9EHaDWDd66nOJE7mVTZMY49wO%2BfkZ449uqg%2FNSIq54AC1CZBzBYK2ftGMg5msbXRC9OK5IzgO16R32YirsHTivVWiDAvzfVE2QZeV4BKh0ENFPqyKLWRN0dBVmn2ae42uH4UA2sCS3g51kqBit4a%2FImS2kijBYtS17nw0qehGa9OpIY4CwEqgpvQ%2FPtPxpZQ%2FdsAvRI6tftP4nodciin7FmSwD%2FiGB2n7knvFh&nvMid=91299843343&catId=50001739
+            - listitem [ref=f6e959]:
+              - generic [ref=f6e960]:
+                - generic [ref=f6e961]: "62"
+                - img "비링크 BEELINK SER8 8745HS 라이젠7 미니 PC 컴퓨터 베어본 관세포함" [ref=f6e962]
+              - generic [ref=f6e963]:
+                - generic [ref=f6e964]:
+                  - strong [ref=f6e965]: 480,500
+                  - text: 원
+                  - generic [ref=f6e966]: 무료
+                - generic [ref=f6e969]: 비링크 BEELINK SER8 8745HS 라이젠7 미니 PC 컴퓨터 베어본 관세포함
+                - generic [ref=f6e970]: 크로스보더 랩
+              - link "상품자세히보기" [ref=f6e972] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=yKoDh4z9olaj%2Fg9eM5czCf%2F%2F%2Fw%3D%3DsWgsLiJd%2BzQA1cWBCOP7C7SAUjgjJfHaBzWu5G2y5kf9oT3zYXmyQZ00K6oKCPsFE2MYgDl0jTP8iCCn8yHsy9HbId0B4CGjS4%2BiHHlkPlq%2F2PlWBqEXsrC1pd%2FvHobaarFRN%2BLM1yJAr78kyjmQeuVavFoQZioHQNBzgV6NBWA6NdbyKgzqf%2Fbzti64v502K%2F%2FlxOGOPK1a6T30d%2FVKWNVuYrk3HDOZVYNcw%2BV2y2ahhehnATk%2BFHXWQEh1VJViEoJkTQhTmz1JjS2Bhfs%2B9re6xEs9rCil3NI0jZHcgk0t%2BLX2wrJ07miCGPcFUDA99LzBUolGqm4jWDpSqmbZkMCE7bH7MRnxq70mXkDsW%2FbOhaurlTdS9Rsf%2FQB4bACkUDynmSYOYdDUSTi46pjoaL7RBf5CF96qwkpQwC%2FOFR6j112%2BFJ%2Bwycjy%2FzYWLQ3cu%2FRwsMpcmww5TeOC6UOz%2FHG1kHNmWizXTF2FYOseMeP0hmz8EOOm1v5PsdxXq91dMrEKte4jUHPSd3U9V4t0Pa6H0LhtdO0BUpWTX2jAAKh%2Bt4a%2FImS2kijBYtS17nw0qTWmtajUjDkYzzJQRQAQV2PxpZQ%2FdsAvRI6tftP4nodciin7FmSwD%2FiGB2n7knvFh&nvMid=91277317949&catId=50001738
+            - listitem [ref=f6e973]:
+              - generic [ref=f6e974]:
+                - generic [ref=f6e975]: "63"
+                - img "조립PC 윈도우 FPP정품 7500F 7800X3D 배그 롤 발로란트 게이밍 윈도우01" [ref=f6e976]
+              - generic [ref=f6e977]:
+                - generic [ref=f6e978]:
+                  - strong [ref=f6e979]: 699,000
+                  - text: 원
+                  - generic [ref=f6e980]: 무료
+                - generic [ref=f6e983]: 조립PC 윈도우 FPP정품 7500F 7800X3D 배그 롤 발로란트 게이밍 윈도우01
+                - generic [ref=f6e984]: 대한컴퓨터샵
+              - link "상품자세히보기" [ref=f6e986] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=%2BaXeFNUJSWM1dx5K%2FKMriP%2F%2F%2Fw%3D%3Ds1dc6z1lxPtctTFa8bSPiyzPu%2Fg8FpALjsi%2FMiO%2F%2Bbclx66JP7PYkT3kV4oncpTXP71uLdWVc27M2eLZgW4m2WaeQhxLSluFNfo%2FbeT2N2NIsvmQs%2Bt5PvfBIUcqQHDMvhliDAjZ%2BzjRdH8RGr8Y3J9Yrh%2BJXf3WHIps3ONNOY0iOJUThaafs7SnueCDmx6gH04kxTL5mU2MubxA6mNUomW6xn5COEDewmfCWnNQKO8fDpmNu2Rs3tEPrV0ZTODsbqgLeMPA%2BwxxPwhUZ%2BhTUlKs5pSpOB4qwOmHGT3bgE6MAzhz8HoYOcqTa%2Bet32McwErNhZk6N7FmqHdHi7nE3t%2Bdqh5whQZ0sR59DUGmSTYLPNGxwt5CsKUVCSUdJ%2Fd38%2BrFzgACtrRy2hvvHpryiwRTFRMes89ZRGmWgEPyaY469%2F9iRt3shaPwRIm7Lh5piacYHF%2F6UlHY6xks178LJzRYL75tjNUdSZ%2FelsCCGFJ%2FBueUr3OK0ldcrGYpJwj9UfqwQp73fmYfp9gV4XouSD%2BKWwot%2FsOXgcGx%2Bza%2F6irWEHCiEgBmk03WZBxbhMuMHo0UWT0fzv7%2Fy6IYqUtKu6sGiN%2Fztd%2BvgQsNxZfO1EAEsi38w6b6XyWciVfJNUvbr&nvMid=9877651754&catId=50001738
+            - listitem [ref=f6e987]:
+              - generic [ref=f6e988]:
+                - generic [ref=f6e989]: "64"
+                - img "기가바이트 고성능 워크스테이션 엔비디아 DGX SPARK 기반 RAM128G/SSD 2TB" [ref=f6e990]
+              - generic [ref=f6e991]:
+                - generic [ref=f6e992]:
+                  - strong [ref=f6e993]: 9,990,000
+                  - text: 원
+                  - generic [ref=f6e994]: 무료
+                - generic [ref=f6e997]: 기가바이트 고성능 워크스테이션 엔비디아 DGX SPARK 기반 RAM128G/SSD 2TB
+                - generic [ref=f6e998]: 기가바이트노트북 판매점
+              - link "상품자세히보기" [ref=f6e1000] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=JINVoLiBF4Om4OKxv4h4If%2F%2F%2Fw%3D%3Ds6SX%2FcSxO2xTgN9iPutg4qY1pzma5OuROBzBF0%2BbqTCJSi1GjCvYlcv07R7y6cZFG7Jgi%2B1qS0YVSTtFduHaGEpfiWuNfGamOinqaFVSFq5UPgfCCfZQ%2FVLtQfrYVseSFy7WsjvL6fGBruqRzbSMBoQdLXoybizBOVFY0bnGAXBsQDMDHt%2FWkrtlc8ooJoFgACbjwF2%2B8mxm5SUTabEYSFBHy47AgT3TI02XHOm69p6P68gxcvGFni6yzLNjjXpY8yTkrJIo7N1pqhIeSv0Lx4jrVrAM4SwK0N2vI1ckQ1budQiLjuswTt42MAqAiGL2KUGgMVsfifl8wLtPma3tWB2wPawy3QIxMgpqbD7xbReIWGPfiCUKUkRX6vvW06O8s75SGrWA4aZ01KNn3r0%2FuLJGJj5m9GgDHCzC5qEXtTzBYLE9kuAEqIs%2BvlNCms1kUhL0yEY1q5WI69n1HNotzK6vgBcONiXp60D00eoqijHZr6v9t%2FmLqTMvOC7ljjQ0DXoOUfFVEdmF1ZtFH7NkJZqAS6P78uOT20ANouvhFuD6D%2FUTvmUERGgfQgCC7TtZx9HVGmbS99QMOC19dJ06mwlDpUSziAB%2FcnK%2Bo3JlAUQ5vU2Y6hEEwGxc1AZfON9sLzot%2BqUZ%2FKVoqHo0WlTDJ3w%3D%3D&nvMid=90534610360&catId=50001739
+            - listitem [ref=f6e1001]:
+              - generic [ref=f6e1002]:
+                - generic [ref=f6e1003]: "65"
+                - img "MSI Mag Codex Z2 게이밍 데스크탑R5/16G/1TB/RTX5060Ti" [ref=f6e1004]
+              - generic [ref=f6e1005]:
+                - generic [ref=f6e1006]:
+                  - strong [ref=f6e1007]: 2,446,770
+                  - text: 원
+                  - generic [ref=f6e1008]: 무료
+                - generic [ref=f6e1011]: MSI Mag Codex Z2 게이밍 데스크탑R5/16G/1TB/RTX5060Ti
+                - generic [ref=f6e1012]: 인천 코스트코
+              - link "상품자세히보기" [ref=f6e1014] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=hP0eQcyiU1cU8IT0LQOm4P%2F%2F%2Fw%3D%3DsTrOfbpMwSXx80Bzj42b7rMuoNGrz6eKIWKDQBSqsKsYwmtnF6lmWpwVT0%2BxwctLmHvoqnYjMlOUWsRk6HSZXMnMDgWfxfi8UGdm5HeMGMmpbMd1bWbFGIUgw%2BLxUKkq4hNAWEw0JCsb7LJXBJqKWV9015zgK%2BP5r4ZCysDfiDpUOdBgA%2FYyu264rHIasX2SHThmnmSpxhtAcmIawrCCjmcLRZe7X4sVr7ef%2FZsUKrT7ffisv5tHfoGFh7RH%2BtSaOk0GoVuP50ExALF1kz2IJnGKGzO5livDvOhssVTbR8ulEN1h4rt6rT2odHfe9T4cNDnJtfKnkkUPnv7AbCfs%2Fcl0w%2FOPVgk8whGs8Skj3kx%2BMHn7BDBNaqXNmoKbAeTMv8EakPXczMcTYuWjW8fLHjzeMCuaV5IfnjkDaWGzatGrkC6zAY95fUwHOLSpJrabQWzigBuV512cmvHbp4RFECiHo26zTPpmzmiTbGBTEdKFBS46GaQvNJpEsA5FQzMtFth41cbqU8GQ0rIs4x3NchtUcO46%2B4KBPeZIhL5rkn35aBB8SP6OHwyy6G7HB7SomvIk1TPTHJnbGoCS1%2FwZoGrV8mjG%2B0CH4gpRELnUzMws%3D&nvMid=91232150369&catId=50001737
+            - listitem [ref=f6e1015]:
+              - generic [ref=f6e1016]:
+                - generic [ref=f6e1017]: "66"
+                - img "맥 스튜디오 M5 ULTRA (36CPU 80GPU) 96GB 1TB 기본형 주문제작형" [ref=f6e1018]
+              - generic [ref=f6e1019]:
+                - generic [ref=f6e1020]:
+                  - strong [ref=f6e1021]: 11,700,000
+                  - text: 원
+                  - generic [ref=f6e1022]: 무료
+                - generic [ref=f6e1025]: 맥 스튜디오 M5 ULTRA (36CPU 80GPU) 96GB 1TB 기본형 주문제작형
+                - generic [ref=f6e1026]: 애 플 에 관 한 모든것
+              - link "상품자세히보기" [ref=f6e1028] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=RbV%2B57qWgHkIS8HDiFw8cv%2F%2F%2Fw%3D%3DsYp2aOLHhdHVfixC4ufjDY9G0dV9l3KBiuWWr9IzbvG%2BWZbL75nsP6C3IUxh8w5FkQ4yR9quoY%2B8HAI4bSdPamZfiWuNfGamOinqaFVSFq5UPgfCCfZQ%2FVLtQfrYVseSFy7WsjvL6fGBruqRzbSMBoQdLXoybizBOVFY0bnGAXBttWxJtil%2BE%2FMvAYDP05FUA2C6z5sAP3Aulj3j1Fy%2BoLBHy47AgT3TI02XHOm69p6P68gxcvGFni6yzLNjjXpY8yTkrJIo7N1pqhIeSv0Lx4i1M58etG9aAMGY4637MteU%2FE0BkVXD4rjjdv5Wo4svfUGgMVsfifl8wLtPma3tWB2PogcUBR0V7fM3nFVxFKom3ebp4v64qg5NHgqUsbzhLvyyGChxLTW7K%2F6gX7FzwFmZgfauKRg32QDbY2sPdO%2FSeNPPuqfegT6ZoDcLaSzwuQG%2FbMWCBzko1EaeQKm78g718avjvk55TW7v%2Bx8DWTfHKFRtPETuRGbdcVLfbihbY7umgr6revvCz2V3LxrkwfZJI%2FWKk9WMM4llZr5FQCcUxfGifUW4rdDJVCtFpO7O68%2FvmsRrktIlkbGqMsuWW2sGiN%2Fztd%2BvgQsNxZfO1EAEsi38w6b6XyWciVfJNUvbr&nvMid=91287018944&catId=50001737
+            - listitem [ref=f6e1029]:
+              - generic [ref=f6e1030]:
+                - generic [ref=f6e1031]: "67"
+                - img "올인원PC DB531ABE 8세대i5 램16G SSD 256GB 무선 WiFi 일체형PC 한컴오피스 2024 사무용 학원용" [ref=f6e1032]
+              - generic [ref=f6e1033]:
+                - generic [ref=f6e1034]:
+                  - strong [ref=f6e1035]: 525,400
+                  - text: 원
+                  - generic [ref=f6e1036]: 무료
+                - generic [ref=f6e1039]: 올인원PC DB531ABE 8세대i5 램16G SSD 256GB 무선 WiFi 일체형PC 한컴오피스 2024 사무용 학원용
+                - generic [ref=f6e1040]: 11번가
+              - link "상품자세히보기" [ref=f6e1042] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=2cRbrozZGSg5n7iyLdDepP%2F%2F%2Fw%3D%3DsY%2FVV1%2FfZyXbjOlexo7hzJAvbhfr6%2BhqXjzoqJIRH9HHE9n3JXGEF%2BNJeXM2bXkn8S4dhlbVGIAQ8Xa3X6I2hSHbId0B4CGjS4%2BiHHlkPlq%2F2PlWBqEXsrC1pd%2FvHobaaT8%2FzZHoIk0lN37lsbvmBSrbwU3Q6%2FjFe1Gs3ei7zsOyK7BH4kPl28YeuXPIkcJdRzEbKCv3LTdCWIlXJZmOUqKywypRWEZyjP1xspGI%2FRsv9SiqhBmPGAfOQs3nF4rUws9tIRuLE8SBlZKVgS3Uvm3fD%2FHz1%2F0UFcdkyEw8ZFeB1n%2BeVkid0ySRYRHHov3qz9LcQo1mKR7qr0JNha%2Bo7GQgBrKP7xJ75bSZDp9SmnrQvMFSiUaqbiNYOlKqZtmQw%2FJiTUuFAtpTkLPhJeK7GrcWWbb05SbQEX8UH3uZnTW1BFu3uWfc6H3scdzVIIvJwL%2FB%2Bds%2By4veFDZpVU7ROQsnkIOtLHIaNzQaebUbzvdh%2BM09PKYqaSXLMz5I7yRhtvX7UclMvk9K339lR%2FE9tuXqkWw6Cohr5i5rRgRhxyFwDMVU7o15F2FcBcqNtLdfIXOmKswZ9VMszkJ0eMIp%2BIlTj%2BHoNfLUML9X9XbT5JRhQe%2Fuixb0is%2B3jc0BwS1VM%2FGllD92wC9Ejq1%2B0%2Fieh1yKKfsWZLAP%2BIYHafuSe8WE%3D&nvMid=62068594870&catId=50001737
+            - listitem [ref=f6e1043]:
+              - generic [ref=f6e1044]:
+                - generic [ref=f6e1045]: "68"
+                - img "N150 미니PC ASUS NUC14MNK15 고성능 사무용 기업용 산업용 컴퓨터" [ref=f6e1046]
+              - generic [ref=f6e1047]:
+                - generic [ref=f6e1048]:
+                  - strong [ref=f6e1049]: 319,000
+                  - text: 원
+                  - generic [ref=f6e1050]: 무료
+                - generic [ref=f6e1053]: N150 미니PC ASUS NUC14MNK15 고성능 사무용 기업용 산업용 컴퓨터
+                - generic [ref=f6e1054]: 마이크로박스
+              - link "상품자세히보기" [ref=f6e1056] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=S2h%2Fd41isbKyvimBj88X3v%2F%2F%2Fw%3D%3DsKgr6skn9kLs6gh%2BSJjhKW%2BmXKASLoe9y0ZTjx1XMaJQpRpz11pHxYZLJA6jLRO1pooRcBGQe9mxyklNVPbIW9pfiWuNfGamOinqaFVSFq5UPgfCCfZQ%2FVLtQfrYVseSFy7WsjvL6fGBruqRzbSMBoQdLXoybizBOVFY0bnGAXBslFnBxD1rqSpdW82M9MqmoJL4W7AJRcidATexWEW363N%2BN7HAeJThrSojMes1JOGxAYOjNCKtm4882eWx2mtBXlGLx23a%2FEJNhyy%2Bkb3LCk3W79ajrLKSJyPWBtZCwoKqn4aBSzwbjvnHr1wNTwL6PUGgMVsfifl8wLtPma3tWB%2Bk9vGaiBeyexspqpZvNz8mwV1Q4%2FCXSu5FJ28IctDbkyzHAhdA%2Fzzuj6keTtKUMYsAwXxuYMuVkqBXDdWO7PSqEaMPVXYe9mP2HWh%2FxUaXqFIC9HsgQf327rcFF87hz%2BXONrNo%2BMbGk9uRr%2BUrmBWd5HayToM%2BlM91UFqSPxIZJ%2FqxlvBgf70PkUBR2sYOHvzaxPYRtnS70HpsikO7YlgbbFm85VwaO6YYMX4qKih4Ei8FOAcLsA%2FDRwExJjWaySSodURoGNaBrc6yQGZdIg%2FDlDTPL36KGBuGDD9cyoUaZ&nvMid=84505334325&catId=50001738
+            - listitem [ref=f6e1057]:
+              - generic [ref=f6e1058]:
+                - generic [ref=f6e1059]: "69"
+                - img "스피드컴퓨터 조립PC 영상편집 게이밍 데스크탑 9800x3d 아이온2 5080 5070ti" [ref=f6e1060]
+              - generic [ref=f6e1061]:
+                - generic [ref=f6e1062]:
+                  - strong [ref=f6e1063]: 2,550,000
+                  - text: 원
+                  - generic [ref=f6e1064]: 20,000원
+                - generic [ref=f6e1067]: 스피드컴퓨터 조립PC 영상편집 게이밍 데스크탑 9800x3d 아이온2 5080 5070ti
+                - generic [ref=f6e1068]: SpeedCom
+              - link "상품자세히보기" [ref=f6e1070] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=bc9bAzAgWCYHygPEeTir3%2F%2F%2F%2Fw%3D%3Ds7lAzhjzb6NNiKPKNm9H8KeW6G5EOBtJ14wOB6ivpDiU1AFZSz3XidBTzMvwKrZwrhm1FCJOYcIkjSr9UYGbzqXbId0B4CGjS4%2BiHHlkPlq%2F2PlWBqEXsrC1pd%2FvHobaarFRN%2BLM1yJAr78kyjmQeuVavFoQZioHQNBzgV6NBWA4UzNnE9fbOHbpgij8LoJjx0%2BrUPnmEZYzbEoOkPjgwiAVtlBV6hFQKXC1Be%2FtPUZ%2BrCRdUxvA177jl0VodmokhbUaqEVTOJAidJrHTnD%2BBDFQ0%2FD%2FaD%2Fi8vxpBgVIZj7HSYrbh6%2FW3%2FuxS7XUqyR8ydcMmApRmrX9IVl4pZ%2BOHLovTUAzd1QS7VPVNBWvIpN%2FN81WjUpxJVJrN5mDsz4Bp7Imek7EoijxqfMEYO0W3hMyL0x6%2BfWH%2BSKYFDxqfvZi7Wncw54u85tL6F75eE%2BGCi89riCpgV%2FAeq3YmJI54w2kJsKPkV61DkF3gi%2FoZmqyVCJ9%2FFhRsa7TKXpjHqfm8EF%2BraZGe9daJk8Wa8W9e4mD1rGB1wO7aNswXCsX43uuD%2FUTvmUERGgfQgCC7TtZxTLOGILlTsjo2UfQyxEF7jQtdYaVgVRR6JQL8hExdegVvU2Y6hEEwGxc1AZfON9sLzot%2BqUZ%2FKVoqHo0WlTDJ3w%3D%3D&nvMid=86629871047&catId=50001738
+            - listitem [ref=f6e1071]:
+              - generic [ref=f6e1072]:
+                - generic [ref=f6e1073]: "70"
+                - img "게이밍 컴퓨터 게임용 조립PC 데스크탑 조립식 본체 고사양 피씨 아이온2 견적 EX2" [ref=f6e1074]
+              - generic [ref=f6e1075]:
+                - generic [ref=f6e1076]:
+                  - strong [ref=f6e1077]: 1,628,000
+                  - text: 원
+                  - generic [ref=f6e1078]: 무료
+                - generic [ref=f6e1081]: 게이밍 컴퓨터 게임용 조립PC 데스크탑 조립식 본체 고사양 피씨 아이온2 견적 EX2
+                - generic [ref=f6e1082]: 오마이피씨
+              - link "상품자세히보기" [ref=f6e1084] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=LGkYcjj2er%2BGskxX%2FP8kaP%2F%2F%2Fw%3D%3DseYuTEyEEj8mqxWWaqT8EDeNmviBwbEXLH3hB7mkK%2FLssyhnJraIP%2FKXfnsezYxHHBNo%2BqM8Misi2ll6qbjB0ppfiWuNfGamOinqaFVSFq5UPgfCCfZQ%2FVLtQfrYVseSFy7WsjvL6fGBruqRzbSMBoQdLXoybizBOVFY0bnGAXBt7IBGeT6gE428NbtchMCnac6K7lloD5LI%2BSHWwyLUpIxHy47AgT3TI02XHOm69p6P68gxcvGFni6yzLNjjXpY8yTkrJIo7N1pqhIeSv0Lx4pDRZhr1p9nL%2F0XJ%2Bj6cxu1xfGknQXsyyzaRxBU0swvlG7f9XAz3A7hpx8UszFLx5bdge9kBj6huWBy1p7WrIjrJBoX5bwWyNlWrHayPK0Mqa60fvOObgr5TtQRM%2B3QZFUXBq9DE1ON8XJEibmnIqvBcUzXcHEOr05rhMYO4KRPOtFu0RPBVJfAnNDRzkL8iKZiUOgYxcQoI7KCQvIstrqWYAl8PJa0VXLap27L%2BqPpSjC40lefT9JZ%2FIM1EL%2FQ4fZHuFWTTvAieztfqhRDgq5RJspWs6%2B2x9RMs5flLyG1buJCcOkaYVGraNu4SXuQ3VOKRJwRb074%2BxnbRYuFv48p742ullgC%2FDgHhli8yAID0mpFgmrvi1%2B9zfQljqc8AKxO4h5LdnbFMG6xLn%2FjXCFY%3D&nvMid=88051764690&catId=50001738
+            - listitem [ref=f6e1085]:
+              - generic [ref=f6e1086]:
+                - generic [ref=f6e1087]: "71"
+                - img "ASUS ROG 20주년 LIMITED EDITION [ VGA / BOARD / CASE / COOLER ] 4종 세트" [ref=f6e1088]
+              - generic [ref=f6e1089]:
+                - generic [ref=f6e1090]:
+                  - strong [ref=f6e1091]: 22,000,000
+                  - text: 원
+                  - generic [ref=f6e1092]: 무료
+                - generic [ref=f6e1095]: ASUS ROG 20주년 LIMITED EDITION [ VGA / BOARD / CASE / COOLER ] 4종 세트
+                - generic [ref=f6e1096]: 시온스퀘어
+              - link "상품자세히보기" [ref=f6e1098] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=%2FsWSo88vwcvHf2qYvA7w9%2F%2F%2F%2Fw%3D%3Ds79xWNud56PsNQoPV6hwCJmPQ9aufXgeNvWXLKicojXQK8HvDNMgnigX2svCNYkWaHQ3WTH0iONPE723LWztQypfiWuNfGamOinqaFVSFq5UPgfCCfZQ%2FVLtQfrYVseSFy7WsjvL6fGBruqRzbSMBoQdLXoybizBOVFY0bnGAXBtDeokKSZpx1es7%2Fw0%2Bd0RiMks2U2pmvgGj%2BMUOzLfJ1BHy47AgT3TI02XHOm69p6P68gxcvGFni6yzLNjjXpY8yTkrJIo7N1pqhIeSv0Lx4sdO3DiDabB6dlDc2ladZnBRF%2Bi2keM7U0b0Ocgqf%2B6xe%2FHVE9Q9Zr7SqKl%2BfQttHCLHfMgwvp2%2FIMeuzWrhizjqBR0El8x1j%2BjYTrCQAlsMn9Je5BYOvIctqVNpKnSHAKr2lHec%2B7yyAReOh%2FfU5wnPWy4Xx%2B7C9aD8dwgABX828wZ6gpUFHxXZh5NiibYkbmmNdHWociJs5QPKBjinzelSLUeGeouTW%2BDO4MGxOgEzXLwV3vq5TxiucF9DX%2Flb%2Bn5f%2BxQRd8SwtJdCArVzCKJ%2Fv6qGGbOaQgi2A%2FiJcefrUf7J5RXpyDH2Uy8f4pVACwO8G3%2FfEytdH3aWR35IIxM%3D&nvMid=91426811410&catId=50001738
+            - listitem [ref=f6e1099]:
+              - generic [ref=f6e1100]:
+                - generic [ref=f6e1101]: "72"
+                - img "애플 맥 스튜디오 2026 M5 ULTRA 36코어 CPU 80코어 GPU 512GB RAM 16TB SSD" [ref=f6e1102]
+              - generic [ref=f6e1103]:
+                - generic [ref=f6e1104]:
+                  - strong [ref=f6e1105]: 61,460,000
+                  - text: 원
+                  - generic [ref=f6e1106]: 무료
+                - generic [ref=f6e1109]: 애플 맥 스튜디오 2026 M5 ULTRA 36코어 CPU 80코어 GPU 512GB RAM 16TB SSD
+                - generic [ref=f6e1110]: coreART
+              - link "상품자세히보기" [ref=f6e1112] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=KM51JXvGM2KbWAdCJtkR1f%2F%2F%2Fw%3D%3DsZr9KrlxZlhnd99Q496KUX63pZ%2BhiTWZdb1EeeWTI%2FKMuOLBiE8M9pPcKy5m7xvw7t%2Fma3cS58%2B2tCTUmc7SYkXMDgWfxfi8UGdm5HeMGMmpbMd1bWbFGIUgw%2BLxUKkq4hNAWEw0JCsb7LJXBJqKWV9015zgK%2BP5r4ZCysDfiDpVfKol1exCqZZ7xL45RePPEv5Coi9EYfTxKrx%2FhknMYDsLRZe7X4sVr7ef%2FZsUKrT7ffisv5tHfoGFh7RH%2BtSaOk0GoVuP50ExALF1kz2IJnL9c69Y5kY9RGVL%2FQcs%2Fny8HKoDXKzFlN%2Fm9dp3slYyRVF6hyzOvqt%2FQzMvUG9Lf%2FdIKWTNFpKag4NzEfqTmT%2FRIa%2FIDcyjh15RQN5IM5zaTZpUkR6m9RUhyFhLRJ7Y43g6VKKvD8UZQt91OYsljgtL1wB8dj10%2BlYZcWWaMImcptdYfIBYYcbEhhxjEFtekjWafoAtpG0hrh5tVf8pIJASR7hVk07wIns7X6oUQ4KuUar9JADSqcg%2B2C3VQlkC5SOFbi2aqWlUZt2pebtFIUR3Mp8MsFvfS7g8lzeuj%2BbSDpxDY%2BAUqbOHbgLCidNV4biodURoGNaBrc6yQGZdIg%2FDlDTPL36KGBuGDD9cyoUaZ&nvMid=91384354317&catId=50001737
+            - listitem [ref=f6e1113]:
+              - generic [ref=f6e1114]:
+                - generic [ref=f6e1115]: "73"
+                - img "코스트코 브랜드PC MSI Mag Codex Z2 게이밍 PC R516G/500GB/RTX5050 Win11" [ref=f6e1116]
+              - generic [ref=f6e1117]:
+                - generic [ref=f6e1118]:
+                  - strong [ref=f6e1119]: 1,635,700
+                  - text: 원
+                  - generic [ref=f6e1120]: 무료
+                - generic [ref=f6e1123]: 코스트코 브랜드PC MSI Mag Codex Z2 게이밍 PC R516G/500GB/RTX5050 Win11
+                - generic [ref=f6e1124]: 정직코코
+              - link "상품자세히보기" [ref=f6e1126] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=d7ZApEP1DqrZWbDIsXC05P%2F%2F%2Fw%3D%3DsS9hMcevFHlNItdw4Ylr0ArROIjjIM63Wgq5MLwTDT1nN4E6RMA1nSZ0fKkRrmJsRGWGAlOWw5j%2Bvvtir2xTxwXMDgWfxfi8UGdm5HeMGMmpbMd1bWbFGIUgw%2BLxUKkq4hNAWEw0JCsb7LJXBJqKWV9015zgK%2BP5r4ZCysDfiDpWZdBOQVOMbcrZZWTXL60JLHVLIGBZoqL1X%2BQeV3uqJdsLRZe7X4sVr7ef%2FZsUKrT7ffisv5tHfoGFh7RH%2BtSaOk0GoVuP50ExALF1kz2IJnKYWzcVFF0CGZKl%2BcOg9r4HN1%2B%2FrzxC8J2YTw%2FPHhEzLDnJtfKnkkUPnv7AbCfs%2FcmXx%2BLtjLmfg0Lafkxf2NWSMHn7BDBNaqXNmoKbAeTMvWnF1kZTo89Re2h2COVmj2IwtwzLOljMXbPWwiaPZD7zEfOIZBNHs3QNj3LvZnJwrZnnRkAGarwvEtI87YPcuC4n0eHalQrPwz00DFLIBG%2BmR7hVk07wIns7X6oUQ4KuUnx9yot%2FFVbd2i1Jln6BmmPpi1Zy8j3Jq0OIUtgr1ADe8MRnAJ1V0%2FqE24E9wYhw%2Bcj41kMcrj95Pg6PC5CKXWiodURoGNaBrc6yQGZdIg%2FDlDTPL36KGBuGDD9cyoUaZ&nvMid=91218272545&catId=50001737
+            - listitem [ref=f6e1127]:
+              - generic [ref=f6e1128]:
+                - generic [ref=f6e1129]: "74"
+                - img "AMD 라이젠 5500GT 5600 G T 내장그래픽 본체 사무용 컴퓨터 롤 피파 데스크탑 조립PC 1" [ref=f6e1130]
+              - generic [ref=f6e1131]:
+                - generic [ref=f6e1132]:
+                  - strong [ref=f6e1133]: 479,000
+                  - text: 원
+                  - generic [ref=f6e1134]: 무료
+                - generic [ref=f6e1137]: AMD 라이젠 5500GT 5600 G T 내장그래픽 본체 사무용 컴퓨터 롤 피파 데스크탑 조립PC 1
+                - generic [ref=f6e1138]: 컴엔더 COMENDER
+              - link "상품자세히보기" [ref=f6e1140] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=UtSppEGR0CBr%2Blb8NI9OSf%2F%2F%2Fw%3D%3DsQuocOjkiElF22QeLjsDKU5P5lgu2df202HofKjZ6BW0043QQ81MRCDJj2QFeYvdUSRV%2FZcLGU%2FvCRgD02q0copfiWuNfGamOinqaFVSFq5UPgfCCfZQ%2FVLtQfrYVseSFy7WsjvL6fGBruqRzbSMBoQdLXoybizBOVFY0bnGAXBtj0qgvExKI1WvbOa50fEWBbsg2CHv2fs3awxQPjkihhhHy47AgT3TI02XHOm69p6P68gxcvGFni6yzLNjjXpY8yTkrJIo7N1pqhIeSv0Lx4jYF3DXAz0Bg%2Fogu2PC3kFIWTCEqyTbgXc1Mt7SRYDCGe%2FHVE9Q9Zr7SqKl%2BfQttHCUrCIyzY4RP7c5FQtw%2BGpf%2BmOKj76l2XulSR%2Fs%2Bt8GDtOyBPpaCfln0enebhbvwECurNc8fJefKTo%2FieHEvmWEnZ4p6raL1nC8tQXmmo%2BynifUqDf3pyHOIFpYT7XKd5V8%2BI3puOpIfA%2BVYLmqgw0OOik2XsEA4T27WWaQ%2ByTYapDtZtZWThA8yRPpEFh1o1NeDOMb2Aqb2ESn4jSROaLFFD06DtBSZ8QeQWoAswux%2FElmLF3%2FGT%2FwTTqwwHpuXOwsZWDrHPbzJRf2rkN0T6aR8aljoHY5OTkBe7j5FJc3vmpFgmrvi1%2B9zfQljqc8AKxO4h5LdnbFMG6xLn%2FjXCFY%3D&nvMid=89597424511&catId=50001738
+            - listitem [ref=f6e1141]:
+              - generic [ref=f6e1142]:
+                - generic [ref=f6e1143]: "75"
+                - img "NVIDIA DGX Spark Grace Blackwell 128GB 4TB 엑스디노드" [ref=f6e1144]
+              - generic [ref=f6e1145]:
+                - generic [ref=f6e1146]:
+                  - strong [ref=f6e1147]: 12,000,000
+                  - text: 원
+                  - generic [ref=f6e1148]: 무료
+                - generic [ref=f6e1151]: NVIDIA DGX Spark Grace Blackwell 128GB 4TB 엑스디노드
+                - generic [ref=f6e1152]: 엑스디노드
+              - link "상품자세히보기" [ref=f6e1154] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=NH%2F9a2JK8ETR1epGJYaw6f%2F%2F%2Fw%3D%3DsG2LFs4cRAXDP8PWBn1C9NrRZQOiTPcfPmYAGdnknNy0DveI7JaYz1stc49eL1hBXnETduC9d9eidRbwfbSec5HMDgWfxfi8UGdm5HeMGMmpbMd1bWbFGIUgw%2BLxUKkq4hNAWEw0JCsb7LJXBJqKWV9015zgK%2BP5r4ZCysDfiDpVl8hpMtK2XWVOoPeMlHz%2BnpjKVHiYazAcMu34lQBa2p8LRZe7X4sVr7ef%2FZsUKrT7ffisv5tHfoGFh7RH%2BtSaOk0GoVuP50ExALF1kz2IJnBCoP%2BGcgV5HnH7n3A1K6Utb%2FLN6qy80pkEcr3KDhVYy2Sy%2B0lJ2nQEnbt7RU6twdNCX%2FeofT4Vea%2FgVi%2Fvf3%2B4ALxTdky%2F5%2Bh7JtddVIDGc76ddQZrGbLqAf56txy3zDwFqApYusmh03AgBbvMyu6%2Fkg6YGYcWSt6HxlbbvJNU0dM20tRVvze1S%2BA2R%2BV6vce4v8Us3CDQmQtJSTM7FSl%2FAj2aFMBLw%2B1WDIoGBAUAjxXLM8wUdvhd5AINgJ0XuG4fVlmfvQsfKAsrNwaxsw0yPjZvxKlt0Ie3DTHmLkYewnnZu51wS%2Ft%2BbZnK0k1ytHQ%3D%3D&nvMid=89519338129&catId=50001739
+            - listitem [ref=f6e1155]:
+              - generic [ref=f6e1156]:
+                - generic [ref=f6e1157]: "76"
+                - img "삼성전자 일체형 컴퓨터 삼성 일체형 PC DM500A2J 8G SSD 256 인강 업무용PC 삼성 올인원 PC 와이파이가능" [ref=f6e1158]
+              - generic [ref=f6e1159]:
+                - generic [ref=f6e1160]:
+                  - strong [ref=f6e1161]: 205,000
+                  - text: 원
+                  - generic [ref=f6e1162]: 무료
+                - generic [ref=f6e1165]: 삼성전자 일체형 컴퓨터 삼성 일체형 PC DM500A2J 8G SSD 256 인강 업무용PC 삼성 올인원 PC 와이파이가능
+                - generic [ref=f6e1166]: G마켓
+              - link "상품자세히보기" [ref=f6e1168] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=3hopdgOti0UydqdqfyJRyP%2F%2F%2Fw%3D%3DsFuSPameXpWxRzy6FWzzIyuI6dzPcvHrLNC8NGZK1P3cMdtw%2FVd6A32cC%2B6wsKvl6iA5cq4jcSKw%2Bwh%2BTpxzIK5fiWuNfGamOinqaFVSFq5UPgfCCfZQ%2FVLtQfrYVseSFrwYokBuLL%2FZuvLPQ%2Bxbf1UdI659YK5bNENH9GwQaTOH1DSfnfYBnRFVWCZIskS71VGx0WKYv4QoXmmC7kRLSbVWOlEcSWmY6kKSStNoUjRSCU9JemgDLHI35j0FGytojUPQYAE9%2Fu03T1UQ%2FFpsVuRHy47AgT3TI02XHOm69p6P68gxcvGFni6yzLNjjXpY8yTkrJIo7N1pqhIeSv0Lx4sINsrnIcAa1BV2%2BYLRNiryP0%2BF9ZbDkHOWSYxTM5f%2FWDnJtfKnkkUPnv7AbCfs%2Fco61ls15QETT2ScXKR2Q6WeMHn7BDBNaqXNmoKbAeTMvroxwTSW1jztG7kPd4ooD%2BtwUhYP4dkNLY%2FC35gtT8EceV4RIqPV%2Bk6xUHKREFnASDgHRFDE1IjO%2BX%2BYHj2JrdpseSn314PVQCxL7Q68gvx1T3GkzupWxQYEMzccYLp6hxU11az3oqzvzUe9TY9TWg8oVG08RO5EZt1xUt9uKFtgosHOsLZt%2Fq8vsg%2Bv%2FoSV2IBoJF5DjibguYmE%2BBM8CPVrbzU25cPxYRrHbemL%2B9K4rZrW9g8Cvbc9zTe5rEOznR5VFdFnsfkiqsBeXdFlt0A%3D%3D&nvMid=61876885768&catId=50001737
+            - listitem [ref=f6e1169]:
+              - generic [ref=f6e1170]:
+                - generic [ref=f6e1171]: "77"
+                - img "사무용 컴퓨터 세트 데스크탑 조립 업무용 풀세트 기업용pc 견적 본체 AI 0번 24인치" [ref=f6e1172]
+              - generic [ref=f6e1173]:
+                - generic [ref=f6e1174]:
+                  - strong [ref=f6e1175]: 553,000
+                  - text: 원
+                  - generic [ref=f6e1176]: 무료
+                - generic [ref=f6e1179]: 사무용 컴퓨터 세트 데스크탑 조립 업무용 풀세트 기업용pc 견적 본체 AI 0번 24인치
+                - generic [ref=f6e1180]: 메가컴퓨터
+              - link "상품자세히보기" [ref=f6e1182] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=j1LVt2gNS%2BplKMORRAoRK%2F%2F%2F%2Fw%3D%3Ds2DDbWNRpby6VBPzlWaREaKZU%2Fd0qwHAGb2ZVoarQPATfO28T7tL9qS0CHqxm4nMf0tLP%2F88FyfuHC3Tz9EUsS3bId0B4CGjS4%2BiHHlkPlq%2F2PlWBqEXsrC1pd%2FvHobaarFRN%2BLM1yJAr78kyjmQeuVavFoQZioHQNBzgV6NBWA60DgYt1lWIhMqGE7NKC2ydHz16tHop3eJYF%2B0uHO%2FEvAVtlBV6hFQKXC1Be%2FtPUZ%2BrCRdUxvA177jl0VodmokhbUaqEVTOJAidJrHTnD%2BBDNmu2vHDRbxM7suoPmDAgwnxFVbDZORnveNrEHci5yQEDnJtfKnkkUPnv7AbCfs%2FcseFtfXH3lMjEf4c2DhqD1aMHn7BDBNaqXNmoKbAeTMvxJ6jTJ8VhQra6aXnA8rTbeSxs692L3EHT7lI9QanPJvEX1I28z0PkQKGFiOrU9PWHiJAg1ubVbbSm267TaRvtTeYHA1%2BFxl%2BQ%2Bv2iVFOW1evZPLY4oZdkBZKG6hOF0ywUBb0VrgXfok0DdfIygcITbnHQn8bNqjMmBB8oxi1rHUYPLOLVhFDkf5ePpv%2FvU1ath41cbqU8GQ0rIs4x3NchqX%2BVPTbZY2Phbw%2F5ahIcwz1qea70OMvfBm%2BtRKk851RilxdOSGkJAczLweX3x1VZlaRsOtQUnaEEbxBoHxZXOc%3D&nvMid=84426400874&catId=50001737
+            - listitem [ref=f6e1183]:
+              - generic [ref=f6e1184]:
+                - generic [ref=f6e1185]: "78"
+                - img "Apple Apple Mac Studio M5 Max (CPU 18코어/GPU 32코어) RAM 36GB SSD 512GB MHL64KH/A" [ref=f6e1186]
+              - generic [ref=f6e1187]:
+                - generic [ref=f6e1188]:
+                  - strong [ref=f6e1189]: 4,032,600
+                  - text: 원
+                  - generic [ref=f6e1190]: 무료
+                - generic [ref=f6e1193]: Apple Apple Mac Studio M5 Max (CPU 18코어/GPU 32코어) RAM 36GB SSD 512GB MHL64KH/A
+                - generic [ref=f6e1194]:
+                  - text: 판매처
+                  - emphasis [ref=f6e1195]: "21"
+              - link "상품자세히보기" [ref=f6e1196] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=7zZRC8Y0r2eOh2aAE3kzcf%2F%2F%2Fw%3D%3DszSjXbB6kuEIt5hX5g8RLxteYy3n0awp78Fy%2FTR1wk3pZoll2DUejlyNrf2zCMypxYzhcCvK33uUfogfX7mqRGZfiWuNfGamOinqaFVSFq5UPgfCCfZQ%2FVLtQfrYVseSFHinNrx5sg4hc%2Bs%2BwYZL3l6Tq%2FbD2MGowZHhNOyBhpCdNvvBrzdNYnW6uOQFJTQvS9hC729PVEeXwuBYnAp2q%2Fd%2BN7HAeJThrSojMes1JOGxAYOjNCKtm4882eWx2mtBXlGLx23a%2FEJNhyy%2Bkb3LCk6RU3U3JEO5zmH3wfNENJO6WQ1AoFvwDVp0SWnwXfH2Ppox3KVX1yy0JFOikI82qbx9USZ%2BH%2FYNwFR530FoMEZKy%2Fg%2B%2FSRal1BwobMCCgGuXYAuT7a%2FdUUUifttRJ3VmdLlyTEYxNzhf1psBemQuCANCY6pOr7%2FTGTgoXLd7S8p%2FA5nhSkHflBq5imFdHcHY0FwxdFpxxLKZoXN5tfH3mXtoke1eGWDRl2HaMI6PH3t7kAXB3EsJ%2F7rHKibVTsJZjFogivz444zc21SsM%2FhG44b6N3Bq5J5Zld5TBnRwX34Mb1NmOoRBMBsXNQGXzjfbC86LfqlGfylaKh6NFpUwyd8%3D&nvMid=61457830202&catId=50001737
+            - listitem [ref=f6e1197]:
+              - generic [ref=f6e1198]:
+                - generic [ref=f6e1199]: "79"
+                - img "컴퓨터렌탈 컴퓨터대여 임대 방송용 게이밍 조립 컴퓨터 JS01 30일" [ref=f6e1200]
+              - generic [ref=f6e1201]:
+                - generic [ref=f6e1202]:
+                  - strong [ref=f6e1203]: 50,000
+                  - text: 원
+                  - generic [ref=f6e1204]: 무료
+                - generic [ref=f6e1207]: 컴퓨터렌탈 컴퓨터대여 임대 방송용 게이밍 조립 컴퓨터 JS01 30일
+                - generic [ref=f6e1208]: "-저스트필-"
+              - link "상품자세히보기" [ref=f6e1210] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=9q5g7ApAkgM8DSzFsBf9yv%2F%2F%2Fw%3D%3Ds9pfgROu8JFzsTbU7QJpiCXJoOsOTdFzPlJgopMfAp%2BRpziTDtk3Pm4qTic38voYsdYlcXpeRlQRn0%2F6TaiHEZnMDgWfxfi8UGdm5HeMGMmpbMd1bWbFGIUgw%2BLxUKkq4hNAWEw0JCsb7LJXBJqKWV9015zgK%2BP5r4ZCysDfiDpWI4kdDrmQmj86ZSvoUI3nSXEHQFVE9W0VNteFA0jwp6p8CVwRRDkCOjJyN6qOY7h5D4P%2Bj2CVvS6QkrpszyaIo0yUoheHhGQN4DpWyUvvnMuGx%2BysDg7931yNPGh%2FncHMzkq%2FTT7oJT7bGA9DGZJV4wKUk0wX0wmBIRTqI8bsg7KQpbqWbg2H0zd4NzFIusiecFnua7mAwjyOWDjsmk0tdm4jANemHsxvVY6BBOZDFKB7dTyxedKm5L3ie6E6NX95J5pQrghcsUOC%2Bv37BWHLt4JgD4fZlEQtc52lO9d%2BHEim4dapG%2FSvjLPkYecBQS0BVj3cInGPqZygg9SUy1nIETPfd7vNTzPoURCzXvBuXCGTuqxLP3m%2B7hRvoqt7Fq7v8sD9vuFof9QcGkRdvpY%2FmxIVo2pwJRMTUFxY7SKOT%2FiodURoGNaBrc6yQGZdIg%2FDlDTPL36KGBuGDD9cyoUaZ&nvMid=84371628941&catId=50001738
+            - listitem [ref=f6e1211]:
+              - generic [ref=f6e1212]:
+                - generic [ref=f6e1213]: "80"
+                - img "코스트코 MSI (FREEDOS) 게이밍 데스크탑 R 5/32GB/1TB/5060 TI" [ref=f6e1214]
+              - generic [ref=f6e1215]:
+                - generic [ref=f6e1216]:
+                  - strong [ref=f6e1217]: 2,650,680
+                  - text: 원
+                  - generic [ref=f6e1218]: 무료
+                - generic [ref=f6e1221]: 코스트코 MSI (FREEDOS) 게이밍 데스크탑 R 5/32GB/1TB/5060 TI
+                - generic [ref=f6e1222]: 더베스트코스트코
+              - link "상품자세히보기" [ref=f6e1224] [cursor=pointer]:
+                - /url: https://cr.shopping.naver.com/adcr?x=NOLsRDl5V5NbFbP9JuoCyP%2F%2F%2Fw%3D%3DsbMyzH4eQW4wCn17VlSlBYT4BP9Bjg4%2F6fL%2Fu%2FATjfCFB9WVBgc%2F8DUx27%2BKf6qHE%2BFUgTzEtqjYK%2BQY3gN%2B%2F7XbId0B4CGjS4%2BiHHlkPlq%2F2PlWBqEXsrC1pd%2FvHobaarFRN%2BLM1yJAr78kyjmQeuVavFoQZioHQNBzgV6NBWA4tDFflYsVF3jntPlMO%2B5wvaWf%2B2Cft8aQzU7QWrOevyluYrk3HDOZVYNcw%2BV2y2ahhehnATk%2BFHXWQEh1VJViEoJkTQhTmz1JjS2Bhfs%2B9rZpxXaxQSPxd05er1Rb7e2%2FEoqpmoEXEIT7RpY4KN9gfpox3KVX1yy0JFOikI82qb19qfmMVQJUFLMXrZiGFiVfcEUMk%2BYg0ZV3bZSl4pTyylS1Bd7jZBEDY%2FbRkU2uBD5DqcWBHB1%2FXTJZ5zVJ0VfLAveVSFeIgddxW64k7Vur1O5UUuiFV3vefLZwN7u3UzV5nvSQ4tTo8oJj8yg2DU9FfMXFoaTukXLY%2BrU1aApQrRwDzea145RugbetAX%2Bgn2E8dr7tpcDnt36Pvfh24tGnQPHxmFa4D1Hq5yWiHd2jCGSyrNnORpst6XWtMFbO%2B1QO8G3%2FfEytdH3aWR35IIxM%3D&nvMid=91438616570&catId=50001737
+    - generic [ref=f6e1226]:
+      - generic [ref=f6e1227]:
+        - heading "하위영역" [level=2] [ref=f6e1228]
+        - generic [ref=f6e1229]:
+          - link "네이버 이용약관" [ref=f6e1230] [cursor=pointer]:
+            - /url: http://www.naver.com/rules/service.html
+          - link "네이버페이 이용약관" [ref=f6e1231] [cursor=pointer]:
+            - /url: https://new-m.pay.naver.com/member/terms-policy/npay-usage
+          - link [ref=f6e1232] [cursor=pointer]:
+            - /url: http://www.naver.com/rules/privacy.html
+            - strong [ref=f6e1233]: 개인정보처리방침
+          - link "법적고지 및 주의사항" [ref=f6e1234] [cursor=pointer]:
+            - /url: https://shopping.naver.com/help/legal-basis
+          - link "입점안내" [ref=f6e1235] [cursor=pointer]:
+            - /url: http://join.shopping.naver.com/index.nhn
+          - link "쇼핑윈도 노출안내" [ref=f6e1236] [cursor=pointer]:
+            - /url: https://sell.smartstore.naver.com/#/home/about?tipModal=WINDOW_EXPOSURE&tap=search
+          - link "쇼핑파트너센터" [ref=f6e1237] [cursor=pointer]:
+            - /url: https://center.shopping.naver.com/
+          - link "스마트스토어센터" [ref=f6e1238] [cursor=pointer]:
+            - /url: https://sell.storefarm.naver.com/#/home/about
+          - link "안전거래센터" [ref=f6e1239] [cursor=pointer]:
+            - /url: https://safety.shopping.naver.com
+          - link "전자금융거래약관" [ref=f6e1240] [cursor=pointer]:
+            - /url: https://new-m.pay.naver.com/member/terms-policy/finance
+          - link "쇼핑&페이 고객센터" [ref=f6e1241] [cursor=pointer]:
+            - /url: https://help.pay.naver.com/
+        - paragraph [ref=f6e1242]: 네이버㈜는 통신판매중개자이며, 통신판매의 당사자가 아닙니다. 상품, 상품정보, 거래에 관한 의무와 책임은 판매자에게 있습니다.
+        - generic [ref=f6e1243]:
+          - generic [ref=f6e1244]:
+            - generic [ref=f6e1245]: "사업자등록번호 : 220-81-62517"
+            - generic [ref=f6e1246]: "통신판매업신고번호 : 제2006-경기성남-0692호"
+            - generic [ref=f6e1247]: "대표이사 : 최수연"
+            - link "사업자등록정보확인" [ref=f6e1248] [cursor=pointer]:
+              - /url: http://www.ftc.go.kr/bizCommPop.do?wrkr_no=2208162517
+            - generic [ref=f6e1249]:
+              - text: "이메일 :"
+              - link "helpcustomer@naver.com" [ref=f6e1250] [cursor=pointer]:
+                - /url: mailto:helpcustomer@naver.com
+          - generic [ref=f6e1251]:
+            - generic [ref=f6e1252]: "주소 : 경기도 성남시 분당구 정자일로 95, NAVER 1784, 13561"
+            - link [ref=f6e1254] [cursor=pointer]:
+              - /url: https://help.pay.naver.com/mail/form.help
+              - strong [ref=f6e1255]: 1:1 문의 바로가기
+            - generic [ref=f6e1256]: "호스팅 서비스 제공 : NAVER Cloud"
+          - generic [ref=f6e1257]:
+            - generic [ref=f6e1258]: 쇼핑&페이 구매자 고객센터 1588-3819
+            - generic [ref=f6e1259]: 네이버 대표전화 1588-3820
+            - generic [ref=f6e1260]: 네이버플러스 멤버십 전용 고객센터 1599-1399
+        - paragraph [ref=f6e1261]:
+          - link "NAVER" [ref=f6e1262] [cursor=pointer]:
+            - /url: http://www.naver.com
+          - text: Copyright ©
+          - strong [ref=f6e1264]:
+            - link "NAVER Corp." [ref=f6e1265] [cursor=pointer]:
+              - /url: http://www.navercorp.com/ko/index.nhn
+          - text: All Rights Reserved.
+      - button "맨위로가기" [ref=f6e1268] [cursor=pointer]
+  - alert [ref=f6e1272]
